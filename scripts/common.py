@@ -15,7 +15,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-USER_AGENT = "BibliotecaLumenTV/2.0 (https://github.com/krnsubmundoclan-web/biblioteca-lumentv)"
+USER_AGENT = "BibliotecaLumenTV/2.0 (https://github.com/lumentvoficial-creator/biblioteca-lumentv)"
 XTREAM_USER_AGENT = "VLC/3.0.20 LibVLC/3.0.20"
 HTML_TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
