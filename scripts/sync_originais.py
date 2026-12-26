@@ -144,8 +144,10 @@ def titulos_wiki() -> dict[str, set[str]]:
     out: dict[str, set[str]] = {}
     for plat in sync_extras.PLATFORM_DEFS:
         nomes: set[str] = set()
-        for cat in plat["ptwiki_categories"]:
+        for cat in plat.get("ptwiki_categories") or ():
             nomes |= sync_extras._fetch_ptwiki_category_titles(cat)
+        for cat in plat.get("enwiki_categories") or ():
+            nomes |= sync_extras._fetch_enwiki_category_titles(cat)
         out[plat["id"]] = {n for n in nomes if len(n) >= MIN_NOME_WIKI}
     return out
 
@@ -208,7 +210,7 @@ def classificar(
         if emissoras & proprias:
             da_casa = emissoras <= proprias or pid in BASTA_UMA or na_wiki
         else:
-            da_casa = na_wiki and not emissoras
+            da_casa = na_wiki and not (emissoras - proprias - parceiras)
         if tipo == "movie":
             if ano and ano < FILMES_DESDE[pid]:
                 continue

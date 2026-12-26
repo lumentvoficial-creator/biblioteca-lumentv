@@ -140,13 +140,26 @@ def main(tradutor=None) -> int:
                 common.atomic_write_json(guardadas / f"{letra}.json", parte)
         common.atomic_write_json(guardadas / "historia.json", dict(sorted(historia.items())))
 
+    originais_keys: set[str] = set()
+    orig_doc = common.load_json_file(data / "originais.json", {})
+    for sec in orig_doc.get("sections") or []:
+        for it in (sec.get("items") or []) + (sec.get("famous") or []):
+            if isinstance(it, dict) and it.get("key"):
+                originais_keys.add(str(it["key"]))
+
     shards = []
     for pasta, tipo in (("filmes", "movie"), ("series", "series")):
         for arq in sorted((data / pasta).glob("*.json")):
             shards.append((arq, tipo, common.load_json_file(arq, {})))
 
     titulos = [(t, o) for _, t, d in shards for o in d.get("items", [])]
-    titulos.sort(key=lambda x: prioridade(x[1]))
+    titulos.sort(
+        key=lambda x: (
+            0 if str(x[1].get("key") or "") in originais_keys else 1,
+            prioridade(x[1])[0],
+            prioridade(x[1])[1],
+        )
+    )
     faltam = [(t, o) for t, o in titulos if o.get("imdbId") not in mao and not serve(str(o.get("summary") or ""))]
 
     # Ficha tecnica ou vazio: pede a historia em ingles (uma vez por titulo).
@@ -166,7 +179,11 @@ def main(tradutor=None) -> int:
 
     textos = list(dict.fromkeys(x for x in (origem(o) for _, o in faltam) if x and marca(x) not in auto))
     episodios = [
-        e for _, _, d in shards for o in d.get("items", []) for s in o.get("seasons") or [] for e in s.get("episodes") or []
+        e
+        for tipo, o in titulos
+        if tipo == "series"
+        for s in o.get("seasons") or []
+        for e in s.get("episodes") or []
         if em_ingles(str(e.get("summary") or ""))
     ]
     textos += [x for x in dict.fromkeys(str(e["summary"]) for e in episodios) if marca(x) not in auto]

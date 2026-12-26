@@ -23,6 +23,7 @@ except ImportError:
 USER_AGENT = common.USER_AGENT
 WIKIDATA_SPARQL_URL = "https://query.wikidata.org/sparql"
 WIKIPEDIA_PT_API_URL = "https://pt.wikipedia.org/w/api.php"
+WIKIPEDIA_EN_API_URL = "https://en.wikipedia.org/w/api.php"
 ANILIST_URL = "https://graphql.anilist.co"
 CINEMETA_TOP_MOVIES_URL = "https://v3-cinemeta.strem.io/catalog/movie/top.json"
 CINEMETA_TOP_SERIES_URL = "https://v3-cinemeta.strem.io/catalog/series/top.json"
@@ -114,7 +115,9 @@ PLATFORM_DEFS: tuple[dict[str, Any], ...] = (
             "Categoria:Séries originais do Globoplay",
             "Categoria:Filmes originais do Globoplay",
             "Categoria:Telenovelas originais do Globoplay",
+            "Categoria:Programas do Globoplay",
         ),
+        "enwiki_categories": ("Category:Globoplay original programming",),
         "tmdb_network": 3437,
         "tmdb_provider_br": 307,
     },
@@ -127,6 +130,7 @@ PLATFORM_DEFS: tuple[dict[str, Any], ...] = (
             "Categoria:Animes da Crunchyroll",
             "Categoria:Originais da Crunchyroll",
         ),
+        "enwiki_categories": ("Category:Crunchyroll Originals",),
         "tmdb_network": 1112,
         "tmdb_provider_br": 283,
     },
@@ -178,8 +182,8 @@ SELECT DISTINCT ?imdb WHERE {{
     return out
 
 
-def _fetch_ptwiki_category_titles(category_title: str, limit: int = 500) -> set[str]:
-    """Lista titulos normalizados de uma categoria da Wikipedia PT."""
+def _fetch_wiki_category_titles(api_url: str, category_title: str, limit: int = 500) -> set[str]:
+    """Lista titulos normalizados de uma categoria da Wikipedia (PT ou EN)."""
     titles: set[str] = set()
     cmcontinue = ""
     while len(titles) < limit:
@@ -193,7 +197,7 @@ def _fetch_ptwiki_category_titles(category_title: str, limit: int = 500) -> set[
         }
         if cmcontinue:
             params["cmcontinue"] = cmcontinue
-        data = common.fetch_json(f"{WIKIPEDIA_PT_API_URL}?{urllib.parse.urlencode(params)}", timeout=20)
+        data = common.fetch_json(f"{api_url}?{urllib.parse.urlencode(params)}", timeout=20)
         if not isinstance(data, dict):
             break
         members = ((data.get("query") or {}).get("categorymembers") or [])
@@ -208,6 +212,16 @@ def _fetch_ptwiki_category_titles(category_title: str, limit: int = 500) -> set[
             break
         cmcontinue = str(cont)
     return titles
+
+
+def _fetch_ptwiki_category_titles(category_title: str, limit: int = 500) -> set[str]:
+    """Lista titulos normalizados de uma categoria da Wikipedia PT."""
+    return _fetch_wiki_category_titles(WIKIPEDIA_PT_API_URL, category_title, limit=limit)
+
+
+def _fetch_enwiki_category_titles(category_title: str, limit: int = 500) -> set[str]:
+    """Lista titulos normalizados de uma categoria da Wikipedia EN."""
+    return _fetch_wiki_category_titles(WIKIPEDIA_EN_API_URL, category_title, limit=limit)
 
 
 def _fetch_github_netflix_titles() -> set[str]:
@@ -437,12 +451,13 @@ def build_trending_payload(
 
 
 def clean_review_text(raw: Any, max_len: int = 360) -> str:
-    """Limpa HTML/markdown basico e limita tamanho de um comentario/avaliacao."""
+    """Limpa HTML/markdown/dominios promocionais e limita tamanho de um comentario."""
     txt = str(raw or "")
     txt = re.sub(r"<[^>]+>", " ", txt)
     txt = re.sub(r"!\[[^\]]*\]\([^)]*\)|\[([^\]]+)\]\([^)]*\)", r"\1", txt)
     txt = re.sub(r"[*_`~#>]+", " ", txt)
     txt = re.sub(r"https?://\S+", "", txt)
+    txt = re.sub(r"\bwww\.\s*[a-z0-9-]+(?:\s*\.\s*[a-z]{2,3})+", "", txt, flags=re.I)
     txt = re.sub(r"\s+", " ", txt).strip()
     if len(txt) <= max_len:
         return txt

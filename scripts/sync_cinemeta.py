@@ -43,19 +43,14 @@ def normalize_search_query(title: str) -> str:
     return cleaned or (title or "").strip()
 
 
-def search_cinemeta(media_type: str, title: str) -> dict[str, Any] | None:
-    """Busca IMDb ID e ano no catalogo publico do Cinemeta pelo titulo (aceita PT/EN)."""
-    clean = normalize_search_query(title)
-    if not clean:
-        return None
-    kind = "movie" if media_type == "movie" else "series"
-    url = f"{CINEMETA_BASE}/catalog/{kind}/top/search={urllib.parse.quote(clean)}.json"
+def _query_cinemeta_search(kind: str, query_text: str, exact_only: bool = False) -> dict[str, Any] | None:
+    url = f"{CINEMETA_BASE}/catalog/{kind}/top/search={urllib.parse.quote(query_text)}.json"
     data = common.fetch_json(url, timeout=12, retries=1)
     metas = (data or {}).get("metas") if isinstance(data, dict) else None
     if not isinstance(metas, list) or not metas:
         return None
 
-    target_key = common.title_key(clean)
+    target_key = common.title_key(query_text)
     best: dict[str, Any] | None = None
     for item in metas[:5]:
         if not isinstance(item, dict):
@@ -65,9 +60,26 @@ def search_cinemeta(media_type: str, title: str) -> dict[str, Any] | None:
             continue
         if common.title_key(item.get("name")) == target_key:
             return item
-        if best is None:
+        if best is None and not exact_only:
             best = item
     return best
+
+
+def search_cinemeta(media_type: str, title: str) -> dict[str, Any] | None:
+    """Busca IMDb ID e ano no catalogo publico do Cinemeta pelo titulo (aceita PT/EN e subtitulo)."""
+    clean = normalize_search_query(title)
+    if not clean:
+        return None
+    kind = "movie" if media_type == "movie" else "series"
+    hit = _query_cinemeta_search(kind, clean, exact_only=False)
+    if hit:
+        return hit
+
+    # Fallback sem subtitulo ("Filme: Subtitulo" -> "Filme") exigindo match exato do titulo base
+    base = re.split(r"\s*(?::|\s+[-–]\s+)\s*", clean, maxsplit=1)[0].strip()
+    if base and base != clean and len(common.title_key(base)) >= 5:
+        return _query_cinemeta_search(kind, base, exact_only=True)
+    return None
 
 
 def batch_search_cinemeta(

@@ -30,8 +30,10 @@ VLC_UA = "VLC/3.0.20 LibVLC/3.0.20"
 OPEN_SOURCES: tuple[tuple[str, str], ...] = (
     ("cattv", "https://raw.githubusercontent.com/SamuelSantos-R/cattv-playlist/main/playlist/br.m3u"),
     ("free-tv", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8"),
+    ("iptv-com", "https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u"),
     ("iptv-org", "https://iptv-org.github.io/iptv/countries/br.m3u"),
 )
+POR_FALLBACK_URL = "https://iptv-org.github.io/iptv/languages/por.m3u"
 
 PLUTO_API_URL = (
     "https://api.pluto.tv/v2/channels?start=2026-01-01T00:00:00Z&stop=2026-01-01T04:00:00Z"
@@ -40,6 +42,10 @@ PLUTO_API_URL = (
 EXTINF_ATTR_RE = re.compile(r'([a-zA-Z0-9_-]+)="([^"]*)"')
 RAW_IP_RE = re.compile(r"^https?://\d+\.\d+\.\d+\.\d+(?::\d+)?(?:/|$)")
 BAD_TAG_RE = re.compile(r"(?i)\[(?:geo-blocked|not 24/7)\]")
+FOREIGN_TVGID_RE = re.compile(
+    r"(?i)\.(?:bo|ar|cl|uy|py|pe|ec|co|ve|mx|es|pt|fr|it|de|gb|us|ao|mz)(?:@|$)"
+)
+BR_TVGID_HINT_RE = re.compile(r"(?i)(?:\.br(?:@|$)|@(?:brazil|br)\b)")
 QUALITY_TAG_RE = re.compile(r"(?i)\s*\(\d{3,4}p\)|\s*\[[^\]]+\]")
 SPACE_RE = re.compile(r"\s+")
 
@@ -181,6 +187,9 @@ def parse_m3u_entries(raw_text: str, source_name: str) -> list[dict[str, str]]:
             continue
         if RAW_IP_RE.match(url):
             continue
+        tvg_id = attrs.get("tvg-id", "")
+        if tvg_id and FOREIGN_TVGID_RE.search(tvg_id) and not BR_TVGID_HINT_RE.search(tvg_id):
+            continue
 
         entries.append(
             {
@@ -188,7 +197,7 @@ def parse_m3u_entries(raw_text: str, source_name: str) -> list[dict[str, str]]:
                 "rawName": raw_name,
                 "name": clean_channel_name(raw_name),
                 "quality": extract_resolution_label(raw_name),
-                "tvgId": attrs.get("tvg-id", ""),
+                "tvgId": tvg_id,
                 "logo": attrs.get("tvg-logo", ""),
                 "group": attrs.get("group-title", ""),
                 "url": url,
@@ -258,23 +267,53 @@ def fetch_pluto_br_entries() -> list[dict[str, str]]:
 
 
 def verify_stream_live(candidate: dict[str, str], timeout: int = 7) -> dict[str, Any]:
-    """Valida se o stream responde 200/3xx com playlist HLS ou fluxo de video valido."""
+    """Valida stream HLS (incluindo variante master se houver) e mede latencia."""
     url = candidate["url"]
     req = urllib.request.Request(
         url,
         headers={"User-Agent": VLC_UA, "Accept": "*/*"},
     )
+    t0 = time.monotonic()
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             code = int(resp.getcode() or 0)
+            final_url = resp.geturl() or url
             ct = str(resp.headers.get("Content-Type") or "").lower()
-            chunk = resp.read(768).decode("utf-8", errors="replace")
+            chunk = resp.read(2048).decode("utf-8", errors="replace")
             valid_hls = "#EXTM3U" in chunk or "#EXT-X-" in chunk
             valid_media = any(tok in ct for tok in ("mpegurl", "video/", "octet-stream", "mp2t"))
             ok = (200 <= code < 400) and (valid_hls or valid_media)
-            return {**candidate, "ok": ok, "status": code}
+            if ok and "#EXT-X-STREAM-INF" in chunk:
+                variant_rel = next(
+                    (
+                        ln.strip()
+                        for ln in chunk.splitlines()
+                        if ln.strip() and not ln.strip().startswith("#")
+                    ),
+                    "",
+                )
+                if variant_rel:
+                    variant_url = urllib.parse.urljoin(final_url, variant_rel)
+                    req2 = urllib.request.Request(
+                        variant_url, headers={"User-Agent": VLC_UA, "Accept": "*/*"}
+                    )
+                    try:
+                        with urllib.request.urlopen(req2, timeout=timeout) as resp2:
+                            c2 = int(resp2.getcode() or 0)
+                            ch2 = resp2.read(768).decode("utf-8", errors="replace")
+                            ct2 = str(resp2.headers.get("Content-Type") or "").lower()
+                            ok = (200 <= c2 < 400) and (
+                                "#EXTM3U" in ch2
+                                or "#EXTINF" in ch2
+                                or "#EXT-X-" in ch2
+                                or "mpegurl" in ct2
+                            )
+                    except Exception:
+                        ok = False
+            latency_ms = int((time.monotonic() - t0) * 1000)
+            return {**candidate, "ok": ok, "status": code, "latencyMs": latency_ms}
     except Exception:
-        return {**candidate, "ok": False, "status": 0}
+        return {**candidate, "ok": False, "status": 0, "latencyMs": 99999}
 
 
 def load_epg_channel_meta(data_dir: Path) -> dict[str, dict[str, str]]:
@@ -365,6 +404,7 @@ def build_curated_channels(
                     "source": item["source"],
                     "quality": item["quality"],
                     "https": url.startswith("https://"),
+                    "latencyMs": int(item.get("latencyMs") or 9999),
                 }
             )
 
@@ -381,7 +421,9 @@ def build_curated_channels(
     pluto_list: list[dict[str, Any]] = []
     for rec in grouped.values():
         rec.pop("_seen_urls", None)
-        rec["streams"].sort(key=lambda s: (0 if s["https"] else 1, 0 if s["quality"] == "FHD" else 1))
+        rec["streams"].sort(
+            key=lambda s: (0 if s["https"] else 1, 0 if s["quality"] == "FHD" else 1, s.get("latencyMs", 9999))
+        )
         if rec["isPluto"]:
             pluto_list.append(rec)
         else:
@@ -407,6 +449,13 @@ def main() -> int:
         parsed = parse_m3u_entries(raw, src_name)
         for p in parsed:
             if p["url"] not in seen_urls:
+                seen_urls.add(p["url"])
+                candidates.append(p)
+
+    por_raw = _fetch_text(POR_FALLBACK_URL, timeout=25)
+    if por_raw:
+        for p in parse_m3u_entries(por_raw, "iptv-org-por"):
+            if BR_TVGID_HINT_RE.search(p.get("tvgId") or "") and p["url"] not in seen_urls:
                 seen_urls.add(p["url"])
                 candidates.append(p)
 

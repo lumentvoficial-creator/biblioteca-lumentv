@@ -1362,18 +1362,34 @@ def write_shards(
     return shard_meta
 
 
+REVIEW_RETRY_COOLDOWN_SECONDS = 14 * 86400
+
+
 def attach_open_reviews(
     movies: list[dict[str, Any]],
     series_list: list[dict[str, Any]],
     max_lookups: int = 120,
+    data_dir: Path | None = None,
 ) -> int:
-    """Completa reviews em PT-BR sem chave via Filmow + Wikipedia PT (Recepcao/Critica)."""
+    """Completa reviews em PT-BR sem chave via Filmow + Wikipedia PT usando cache negativo."""
+    now_ts = int(time.time())
+    cache_path = (data_dir / "traducoes" / "reviews_tentados.json") if data_dir else None
+    attempted: dict[str, int] = (
+        common.load_json_file(cache_path, {}) if cache_path and cache_path.exists() else {}
+    )
+    if not isinstance(attempted, dict):
+        attempted = {}
+
     candidates: list[dict[str, Any]] = []
     for doc in movies + series_list:
         if doc.get("reviews"):
             continue
         cats = common.normalize_ascii(" ".join(doc.get("categories") or []))
         if "doramas curtos" in cats or "reels shorts" in cats:
+            continue
+        tkey = f"{doc.get('contentType')}:{doc.get('key')}"
+        last_try = common.to_int(attempted.get(tkey), 0) or 0
+        if last_try and (now_ts - last_try) < REVIEW_RETRY_COOLDOWN_SECONDS:
             continue
         candidates.append(doc)
 
@@ -1419,15 +1435,28 @@ def attach_open_reviews(
         elif doc.get("ptwiki"):
             wiki_need_titles.append(str(doc["ptwiki"]))
             wiki_need_docs.append(doc)
+        else:
+            attempted[tkey] = now_ts
 
     added_wiki = 0
     if wiki_need_titles:
         wiki_revs = sync_extras.fetch_wikipediapt_critique_batch(wiki_need_titles)
         for doc in wiki_need_docs:
+            tkey = f"{doc.get('contentType')}:{doc.get('key')}"
             revs = wiki_revs.get(str(doc.get("ptwiki") or ""))
             if revs:
                 doc["reviews"] = revs
                 added_wiki += 1
+            else:
+                attempted[tkey] = now_ts
+
+    if cache_path:
+        pruned = {
+            k: v
+            for k, v in attempted.items()
+            if isinstance(v, int) and (now_ts - v) < REVIEW_RETRY_COOLDOWN_SECONDS
+        }
+        common.atomic_write_json(cache_path, dict(sorted(pruned.items())), compact=True)
 
     print(
         f"[OK] Reviews em PT-BR sem chave adicionados: Filmow={added_filmow}, Wikipedia PT={added_wiki}."
@@ -1691,6 +1720,7 @@ def main() -> int:
             final_movies if movies_ok else [],
             final_series if series_ok else [],
             max_review_lookups,
+            data_dir=data_dir,
         )
 
     if movies_ok:
