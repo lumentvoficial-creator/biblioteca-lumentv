@@ -15,9 +15,10 @@ import urllib.request
 from typing import Any
 
 try:
-    from . import common, sync_open_meta
+    from . import common, filme_certo, sync_open_meta
 except ImportError:
     import common
+    import filme_certo
     import sync_open_meta
 
 USER_AGENT = common.USER_AGENT
@@ -646,6 +647,41 @@ def query_tmdb_by_imdb(imdb_id: str, api_key: str, media_type: str = "movie") ->
         "year": common.extract_year(date_field),
         "rating": common.to_float(hit.get("vote_average")),
     }
+
+
+def fetch_tmdb_movie_facts(movie_id: Any, api_key: str) -> dict[str, Any] | None:
+    """Le ano, duracao e codigo IMDb de um filme no TMDB, pelo id do TMDB ou pelo codigo IMDb."""
+    if not api_key or not movie_id:
+        return None
+    data = common.fetch_json(
+        f"https://api.themoviedb.org/3/movie/{urllib.parse.quote(str(movie_id))}"
+        f"?api_key={urllib.parse.quote(api_key)}&language=pt-BR",
+        timeout=15,
+    )
+    if not isinstance(data, dict) or not data.get("id"):
+        return None
+    return {
+        "imdbId": str(data.get("imdb_id") or ""),
+        "year": common.extract_year(data.get("release_date")),
+        "runtime": common.to_int(data.get("runtime")),
+    }
+
+
+def search_tmdb_movie(title: str, year: int | None, api_key: str) -> dict[str, Any] | None:
+    """Acha um filme no TMDB pelo nome em portugues e ano; sem certeza, nao devolve nada."""
+    if not api_key or not title:
+        return None
+    query = urllib.parse.urlencode({"api_key": api_key, "language": "pt-BR", "query": title})
+    data = common.fetch_json(f"https://api.themoviedb.org/3/search/movie?{query}", timeout=15)
+    found = (data or {}).get("results") if isinstance(data, dict) else None
+    options = [
+        {"id": f"tt{r['id']}", "name": r.get("title"), "releaseInfo": r.get("release_date")}
+        for r in found or []
+        if isinstance(r, dict) and r.get("id")
+    ]
+    hit = filme_certo.escolher_resultado(title, year, options)
+    facts = fetch_tmdb_movie_facts(hit["id"][2:], api_key) if hit else None
+    return facts if facts and facts["imdbId"].startswith("tt") else None
 
 
 FILMOW_SEARCH_HIT_RE = re.compile(r'href="(/(?:[a-z0-9-]+)-t\d+/)"')

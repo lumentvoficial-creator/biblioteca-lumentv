@@ -1,3 +1,5 @@
+import gzip
+import io
 import json
 import os
 import sys
@@ -11,6 +13,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
 import common
+import filme_certo
 import sinopses_pt
 import sync_cinemeta
 import sync_epg
@@ -21,6 +24,128 @@ import sync_lista_gratuita
 import sync_open_meta
 import sync_originais
 import sync_vod
+
+
+def _filme(titulo, ano, categorias=None):
+    tk = common.title_key(titulo)
+    return {"key": f"{tk}|{ano}" if ano else tk, "titleKey": tk, "title": titulo, "year": ano, "rating": None,
+            "genres": [], "categories": categorias or ["Ação"], "tags": [], "poster": "https://img.test/lista.jpg", "streams": []}
+
+
+def _ficha(titulo, ano, codigo, **extra):
+    f = {"key": f"{common.title_key(titulo)}|{ano}", "contentType": "movie", "title": titulo, "year": ano, "rating": 7.0,
+         "imdbId": codigo, "ptwiki": "Artigo", "genres": ["Terror"], "categories": ["Ação"], "tags": [],
+         "summary": "Historia salva em portugues.", "image": {"poster": "https://img.test/p.jpg", "backdrop": "https://img.test/b.jpg", "logo": ""}}
+    f.update(extra)
+    return f
+
+
+def _enriquecer(lista, fichas, meta=None, fatos=None, lookup=None, buscas=None):
+    with patch.object(common, "fetch_json", side_effect=buscas or (lambda *a, **k: None)) as rede, patch("time.sleep"):
+        r = sync_vod.enrich_movies(lista, {f["key"]: f for f in fichas}, lookup or {}, {}, {}, {}, {},
+                                   {("movie", k): v for k, v in (meta or {}).items()}, {}, "", "", True, 0, fatos=fatos)
+    return {d["key"]: d for d in r}, rede
+
+
+class FilmeCertoTests(unittest.TestCase):
+    META_2022 = {"tt1798632": {"name": "Firestarter", "releaseInfo": "2022", "runtime": "94 min"}}
+    FATO_2022 = {"tt1798632": {"years": (2022, 2022), "runtime": 94}}
+
+    def test_filme_nao_herda_de_outro_ano(self):
+        r, _ = _enriquecer([_filme("Chamas da Vingança", 2004)], [_ficha("Chamas da Vingança", 2022, "tt1798632")])
+        f = r["chamasdavinganca|2004"]
+        self.assertEqual((f["imdbId"], f["summary"], f["ptwiki"], f["image"]["backdrop"]), ("", "", "", ""))
+        self.assertEqual(f["image"]["poster"], "https://img.test/lista.jpg")
+
+    def test_sem_ano_acha_a_propria_ficha_e_nao_adivinha(self):
+        r, _ = _enriquecer([_filme("Duna", None)], [_ficha("Duna", 2021, "tt1160419")])
+        self.assertEqual(r["duna|2021"]["imdbId"], "tt1160419")
+        indice = filme_certo.indexar({f["key"]: f for f in (_ficha("Duna", 2021, "tt1"), _ficha("Duna", 1984, "tt2"))})
+        self.assertEqual(filme_certo.ficha_salva(indice, _filme("Duna", None)), {})
+        fichas = [_ficha("Anaconda", 2025, "tt2025"), _ficha("Anaconda", 1997, "tt1997")]
+        r, _ = _enriquecer([_filme("Anaconda", None), _filme("Anaconda", 2025)], fichas)
+        self.assertEqual((r["anaconda|1997"]["imdbId"], r["anaconda|2025"]["imdbId"]), ("tt1997", "tt2025"))
+
+    def test_imdb_por_nome_e_ano(self):
+        lookup = {"movie:opacto": {"imdbId": "tt1", "year": 2006}, "movie:opacto:2006": {"imdbId": "tt1", "year": 2006},
+                  "series:opacto": {"imdbId": "tt9", "year": 1990}}
+        self.assertIsNone(filme_certo.achar_no_imdb(lookup, _filme("O Pacto", 2021), {}))
+        self.assertEqual(filme_certo.achar_no_imdb(lookup, _filme("O Pacto", 2007), {})["imdbId"], "tt1")
+        self.assertEqual(sync_vod.imdb_find(lookup, "series", "opacto", 2021)["imdbId"], "tt9")
+
+    def test_codigo_errado_sai_e_nao_volta(self):
+        ruim = _ficha("Chamas da Vingança", 2004, "tt1798632", platforms=["netflix"], reviews=[{"t": "x"}])
+        r, _ = _enriquecer([_filme("Chamas da Vingança", 2004)], [ruim], self.META_2022, self.FATO_2022)
+        f = r["chamasdavinganca|2004"]
+        self.assertEqual((f["imdbId"], f["summary"], f["imdbRejected"]), ("", "", ["tt1798632"]))
+        self.assertNotIn("runtime", f)
+        self.assertNotIn("reviews", f)
+        volta = {"movie:chamasdavinganca": {"imdbId": "tt1798632", "year": 2004}}
+        r, _ = _enriquecer([_filme("Chamas da Vingança", 2004)], [f], self.META_2022, self.FATO_2022, volta)
+        self.assertEqual(r["chamasdavinganca|2004"]["imdbId"], "")
+        self.assertEqual(r["chamasdavinganca|2004"]["imdbRejected"], ["tt1798632"])
+
+    def test_so_rejeita_com_certeza(self):
+        j = filme_certo.julgar
+        self.assertEqual(j("Belzebuth", 2017, {"name": "Belzebuth", "releaseInfo": "2019"}, None), "duvida")
+        self.assertEqual(j("Acqua Movie", 2019, {"releaseInfo": "2019"}, {"years": (2021, 2021)}), "certo")
+        self.assertEqual(j("Shangri-la", 2019, {"name": "X", "releaseInfo": "2022"}, None), "duvida")
+        self.assertEqual(j("Shangri-la", 2019, {"name": "X", "releaseInfo": "2022"}, {"years": (2022, 2022)}), "errado")
+        self.assertEqual(j("Shangri-la", 2019, {"name": "X", "releaseInfo": "2022"}, {"years": None, "imdbFileYear": 2019}), "certo")
+        self.assertEqual(j("Cinderela", 1950, {"name": "Cinderela", "releaseInfo": "2011"}, None), "errado")
+        self.assertEqual(j("1992", 1992, {"name": "1992", "releaseInfo": "2024"}, {"years": (2024, 2024)}), "duvida")
+
+    def test_fontes_fora_do_ar_nao_apagam_nada(self):
+        antes = _ficha("Ben-Hur", 1959, "tt0052618", runtime=212, imdbYear=1959, confirmed=True)
+        r, _ = _enriquecer([_filme("Ben-Hur", 1959)], [antes])
+        for campo in ("imdbId", "summary", "ptwiki", "rating", "image", "runtime", "imdbYear", "confirmed"):
+            self.assertEqual(r["benhur|1959"][campo], antes[campo], campo)
+
+    def test_duracao(self):
+        self.assertEqual([filme_certo.minutos(t) for t in ("123 min", "2h 3min", "2h", "", None, "5 min")], [123, 123, 120, None, None, None])
+        meta = {"tt1": {"name": "A", "releaseInfo": "2020", "runtime": "101 min"}}
+        r, _ = _enriquecer([_filme("Aurora", 2020)], [_ficha("Aurora", 2020, "tt1")], meta)
+        self.assertEqual((r["aurora|2020"]["runtime"], r["aurora|2020"]["confirmed"]), (101, True))
+        r, _ = _enriquecer([_filme("Aurora", None)], [_ficha("Aurora", 2020, "tt1")], meta)
+        self.assertNotIn("confirmed", r["aurora|2020"])
+
+    def test_drama_curto_nao_gasta_busca(self):
+        r, rede = _enriquecer([_filme("Marido Bilionário", 2023, ["Dramas Curtos"])], [])
+        self.assertEqual(rede.call_count, 0)
+        self.assertEqual(len(r), 1)
+
+    def test_busca_sem_resultado_espera_a_vez(self):
+        r, rede = _enriquecer([_filme("Filme Raro", 2020)], [])
+        self.assertGreater(rede.call_count, 0)
+        f = r["filmeraro|2020"]
+        self.assertIn("searchedAt", f)
+        r2, rede = _enriquecer([_filme("Filme Raro", 2020)], [f])
+        self.assertEqual(rede.call_count, 0)
+        self.assertEqual(r2["filmeraro|2020"]["searchedAt"], f["searchedAt"])
+
+    def test_busca_escolhe_pelo_ano(self):
+        metas = [{"id": "tt1", "name": "Friday the 13th", "releaseInfo": "1980"}, {"id": "tt2", "name": "Jason Takes Manhattan", "releaseInfo": "1989"}]
+        self.assertEqual(filme_certo.escolher_resultado("Sexta-Feira 13", 1989, metas)["id"], "tt2")
+        self.assertIsNone(filme_certo.escolher_resultado("Sexta-Feira 13", 2001, metas))
+        self.assertIsNone(filme_certo.escolher_resultado("Sexta-Feira 13", None, metas))
+
+    def test_arquivo_do_imdb_traz_ano_e_duracao(self):
+        linhas = ["cabecalho", "tt1\tmovie\tAurora\tAurora\t0\t2020\t\\N\t101\tDrama",
+                  "tt2\ttvMovie\tOutro\tOutro\t0\t1999\t\\N\t\\N\tDrama", "tt3\tmovie\tNada\tNada\t0\t2001\t\\N\t90\tDrama"]
+        pacote = lambda *a, **k: io.BytesIO(gzip.compress("\n".join(linhas).encode()))
+        fatos = {}
+        with patch.object(sync_imdb.urllib.request, "urlopen", side_effect=pacote), patch.dict(os.environ, {"USE_IMDB_AKAS": "false"}):
+            lookup = sync_imdb.build_imdb_lookup({"aurora"}, set(), known_ids={"tt2"}, facts=fatos)
+        self.assertEqual(lookup["movie:aurora:2020"]["imdbId"], "tt1")
+        self.assertEqual(fatos, {"tt1": {"year": 2020, "runtime": 101}, "tt2": {"year": 1999, "runtime": None}})
+
+    def test_tmdb_acha_pelo_nome_e_ano(self):
+        respostas = [{"results": [{"id": 5, "title": "Policial Feroz", "release_date": "2021-05-01"}]},
+                     {"id": 5, "imdb_id": "tt55", "release_date": "2021-05-01", "runtime": 99}]
+        with patch.object(common, "fetch_json", side_effect=respostas):
+            f = sync_extras.search_tmdb_movie("Policial Feroz", 2021, "chave")
+        self.assertEqual(f, {"imdbId": "tt55", "year": 2021, "runtime": 99})
+        self.assertIsNone(sync_extras.search_tmdb_movie("Policial Feroz", 2021, ""))
 
 
 class BibliotecaTests(unittest.TestCase):
@@ -578,6 +703,52 @@ class BibliotecaTests(unittest.TestCase):
         )
         parsed = sync_lista_gratuita.parse_m3u_entries(m3u, "test")
         self.assertEqual([x["name"] for x in parsed], ["TV Cultura"])
+
+class TestTituloEArquivosLeves(unittest.TestCase):
+    def test_parenteses_que_sao_do_nome_ficam(self):
+        def k(n):
+            return common.title_key(sync_vod.clean_media_title(n, movie=True)[0])
+        self.assertEqual(k("(Des)controle [L]"), "descontrole")
+        self.assertEqual(k("Alice (Subservience) [L]"), "alicesubservience")
+        self.assertEqual(k("Alice [L]"), "alice")
+        self.assertEqual(k("Rocky V"), "rockyv")
+        self.assertEqual(k("Duna (2021) (LEG) (2) 4K"), "duna")
+        self.assertEqual(sync_vod.clean_media_title("Duna (2021)", movie=True)[1], 2021)
+        self.assertEqual(common.title_key(sync_vod.clean_media_title("The Office (US)")[0]), "theoffice")
+
+    def test_arquivos_leves_so_mudam_quando_a_ficha_muda(self):
+        import empacotar
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            filme = _ficha("Rocky V", 1990, "tt0100507")
+            serie = {"key": "dark", "title": "Dark", "categories": ["Doramas"], "image": {"poster": "https://img.test/d.jpg"}, "seasons": []}
+
+            def salvar(quando):
+                common.atomic_write_json(data / "filmes" / "r.json", {"updatedAt": quando, "items": [filme]}, compact=True)
+                common.atomic_write_json(data / "series" / "d.json", {"updatedAt": quando, "items": [serie]}, compact=True)
+
+            salvar(1)
+            empacotar.empacotar(data)
+            linhas = (data / "indice.tsv").read_text(encoding="utf-8").splitlines()
+            self.assertEqual(linhas, ["indice\t1", "f\trockyv|1990\t1990\t7.0\tTerror\thttps://img.test/p.jpg",
+                                      "s\tdark\t1\thttps://img.test/d.jpg"])
+            pac = data / "detalhes" / "filmes" / f"{empacotar.pacote('rockyv|1990')}.json"
+            self.assertEqual(json.loads(pac.read_text(encoding="utf-8"))["items"], [filme])
+            self.assertEqual(len(list((data / "detalhes" / "filmes").glob("*.json"))), 512)
+            salvar(2)
+            self.assertEqual(empacotar.empacotar(data)["escritos"], 0)
+            filme["summary"] = "Outra historia."
+            salvar(3)
+            self.assertEqual(empacotar.empacotar(data)["escritos"], 1)
+            (data / "filmes" / "r.json").write_text("{quebrado", encoding="utf-8")
+            with self.assertRaises(RuntimeError):
+                empacotar.empacotar(data)
+            self.assertEqual((data / "indice.tsv").read_text(encoding="utf-8").splitlines(), linhas)
+
+    def test_pacote_igual_ao_do_app(self):
+        import empacotar
+        self.assertEqual([empacotar.pacote(k) for k in ("rockyv|1990", "dark", "acaoeaventura")], ["16f", "1fb", "074"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -103,6 +103,8 @@ def build_imdb_lookup(
     needed_movie_keys: set[str],
     needed_series_keys: set[str],
     timeout: int = 90,
+    known_ids: set[str] | None = None,
+    facts: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, dict[str, Any]]:
     """Baixa akas (BR/PT), basics e ratings em streaming e retorna matches indexados."""
     if not needed_movie_keys and not needed_series_keys:
@@ -132,7 +134,9 @@ def build_imdb_lookup(
                     parts = line.rstrip("\n").split("\t")
                     if len(parts) < 9:
                         continue
-                    tconst, title_type, primary_title, original_title, is_adult, start_year, _, _, genres = parts[:9]
+                    tconst, title_type, primary_title, original_title, is_adult, start_year, _, minutes, genres = parts[:9]
+                    if facts is not None and known_ids and tconst in known_ids:
+                        facts[tconst] = {"year": common.to_int(start_year), "runtime": common.to_int(minutes)}
 
                     if title_type in MOVIE_TYPES:
                         kind = "movie"
@@ -173,6 +177,8 @@ def build_imdb_lookup(
                         "votes": 0,
                     }
                     candidates_by_tconst[tconst] = entry
+                    if facts is not None and kind == "movie":
+                        facts[tconst] = {"year": year_val, "runtime": common.to_int(minutes)}
                     keys_by_tconst[tconst] = [
                         (kind, mk, year_val) for mk in matched_keys
                     ]

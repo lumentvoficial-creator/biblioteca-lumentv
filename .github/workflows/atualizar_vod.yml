@@ -41,6 +41,7 @@ jobs:
           USE_CINEMETA: ${{ vars.USE_CINEMETA || 'true' }}
           USE_EXTRAS: ${{ vars.USE_EXTRAS || 'true' }}
           MAX_CINEMETA_CALLS: ${{ vars.MAX_CINEMETA_CALLS || '3000' }}
+          MAX_RUNTIME_CALLS: ${{ vars.MAX_RUNTIME_CALLS || '3000' }}
           MAX_CINEMETA_SEARCH: ${{ vars.MAX_CINEMETA_SEARCH || '800' }}
           MAX_WIKI_SEARCH: ${{ vars.MAX_WIKI_SEARCH || '150' }}
           MAX_REVIEW_LOOKUPS: ${{ vars.MAX_REVIEW_LOOKUPS || '120' }}
@@ -69,6 +70,11 @@ jobs:
           pip install --quiet "transformers<5" sentencepiece sacremoses
           python scripts/sinopses_pt.py
 
+      - name: Arquivos leves para o app
+        if: ${{ !cancelled() }}  # vale mesmo se o fornecedor nao responder
+        continue-on-error: true
+        run: python scripts/empacotar.py
+
       - name: Commit e push dos shards em data/
         if: ${{ !cancelled() }}  # vale mesmo se o fornecedor nao responder
         run: |
@@ -79,9 +85,20 @@ jobs:
             echo "Nenhuma alteracao em data/."
           else
             git commit -m "chore(vod): atualizar Biblioteca de Informacoes LumenTV [skip ci]"
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash origin "${{ github.ref_name }}" && git push && break
+            # Os outros robos tambem gravam no manifest.json durante esta rodada.
+            # "-X theirs" no rebase = no trecho em conflito vale o que esta rodada gerou.
+            enviado=nao
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase --autostash -X theirs origin "${{ github.ref_name }}" && git push; then
+                enviado=sim
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
               echo "Push falhou (tentativa $attempt), tentando novamente..."
               sleep 5
             done
+            if [ "$enviado" != sim ]; then
+              echo "::error::A rodada terminou, mas nada foi gravado no repositorio."
+              exit 1
+            fi
           fi

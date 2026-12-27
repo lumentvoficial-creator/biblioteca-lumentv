@@ -14,13 +14,15 @@ import re
 import sys
 import time
 import urllib.parse
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
 try:
-    from . import common, sync_cinemeta, sync_extras, sync_imdb, sync_open_meta
+    from . import common, filme_certo, sync_cinemeta, sync_extras, sync_imdb, sync_open_meta
 except ImportError:
     import common
+    import filme_certo
     import sync_cinemeta
     import sync_extras
     import sync_imdb
@@ -37,6 +39,12 @@ TAG_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
 )
 
 CLEAN_BRACKETS_RE = re.compile(r"\[[^\]]*\]|\([^)]*\)")
+SQUARE_BRACKETS_RE = re.compile(r"\[[^\]]*\]")
+PARENTHESES_RE = re.compile(r"\(([^)]*)\)")
+PAREN_TAG_RE = re.compile(
+    r"(?i)\s*(?:|\d{1,4}|l|d|v|dv|hd|fhd|uhd|4k|hdr|hybrid|dub|dublad[oa]|leg|legendad[oa]|dual(?: [áa]udio)?|nacional"
+    r"|lan[çc]amentos?|cinema|cam|hdcam|ts|hdts|somente [áa]udio|novo|novidade|estreia)\s*"
+)
 CLEAN_TECH_RE = re.compile(
     r"(?i)\b(?:4K|UHD|FHD|HD|SD|DV|HDR|DUB|DUBLADO|LEG|LEGENDADO|DUAL|NACIONAL|LAN[ÇC]AMENTO)\b"
 )
@@ -114,13 +122,22 @@ def normalize_clean_genres(raw_genres: list[str]) -> list[str]:
     return cleaned
 
 
-def clean_media_title(raw_name: str) -> tuple[str, int | None, list[str]]:
+def _parenteses_do_titulo(match: re.Match[str]) -> str:
+    """'(Des)controle' e '(Subservience)' sao parte do nome; '(LEG)' e '(2)' sao etiqueta."""
+    dentro = match.group(1)
+    return " " if PAREN_TAG_RE.fullmatch(dentro) else dentro.strip()
+
+
+def clean_media_title(raw_name: str, movie: bool = False) -> tuple[str, int | None, list[str]]:
     """Limpa tags IPTV/pontuacao do titulo e extrai ano e tags detectadas."""
     text = raw_name or ""
     year = common.extract_year(text)
     tags = [label for label, pat in TAG_PATTERNS if pat.search(text)]
 
-    cleaned = CLEAN_BRACKETS_RE.sub(" ", text)
+    if movie:
+        cleaned = PARENTHESES_RE.sub(_parenteses_do_titulo, SQUARE_BRACKETS_RE.sub(" ", text))
+    else:
+        cleaned = CLEAN_BRACKETS_RE.sub(" ", text)
     cleaned = cleaned.replace("_", " ")
     cleaned = CLEAN_TECH_RE.sub(" ", cleaned)
     cleaned = re.sub(r"\s*[-|:]\s*(19\d{2}|20\d{2})\s*$", "", cleaned)
@@ -342,7 +359,7 @@ def consolidate_movies(
             continue
 
         raw_name = str(raw.get("name") or "").strip()
-        clean_title, name_year, tags = clean_media_title(raw_name)
+        clean_title, name_year, tags = clean_media_title(raw_name, movie=True)
         tkey = common.title_key(clean_title)
         if not tkey:
             continue
@@ -400,6 +417,36 @@ def consolidate_movies(
     return list(grouped.values())
 
 
+def _guardar_duracao(
+    doc: dict[str, Any],
+    cached: dict[str, Any],
+    item: dict[str, Any],
+    meta: dict[str, Any] | None,
+    fato: dict[str, Any] | None,
+    agora: int,
+) -> None:
+    """Grava duracao, ano do codigo e se o filme esta confirmado, sem perder o que ja havia."""
+    if cached.get("imdbRejected"):
+        doc["imdbRejected"] = cached["imdbRejected"]
+    codigo = doc["imdbId"]
+    if not codigo:
+        return
+    salvo = cached if cached.get("imdbId") == codigo else {}
+    runtime = filme_certo.minutos((meta or {}).get("runtime")) or (fato or {}).get("runtime") or salvo.get("runtime")
+    ano_codigo = filme_certo.ano_do_codigo(doc["year"], meta, fato) or salvo.get("imdbYear")
+    if runtime:
+        doc["runtime"] = runtime
+    if ano_codigo:
+        doc["imdbYear"] = ano_codigo
+    if filme_certo.ano_confiavel(item) and filme_certo.perto(ano_codigo, item["year"]):
+        doc["confirmed"] = True
+    if not (runtime and ano_codigo):
+        if meta:
+            doc["runtimeChecked"] = agora
+        elif salvo.get("runtimeChecked"):
+            doc["runtimeChecked"] = salvo["runtimeChecked"]
+
+
 def enrich_movies(
     consolidated: list[dict[str, Any]],
     cached_movies: dict[str, dict[str, Any]],
@@ -416,9 +463,16 @@ def enrich_movies(
     max_external_lookups: int,
     platform_indexes: dict[str, dict[str, set[str]]] | None = None,
     tmdb_api_key: str = "",
+    fatos: dict[str, dict[str, Any]] | None = None,
+    buscados: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     """Enriquece filmes usando cache, IMDb, Wikidata/Wikipedia PT, Cinemeta e APIs."""
     lookups_done = 0
+    rejeitados_agora = 0
+    agora = int(time.time())
+    fatos = {} if fatos is None else fatos
+    buscados = buscados or set()
+    indice = filme_certo.indexar(cached_movies, consolidated)
     results: list[dict[str, Any]] = []
 
     pre_docs: list[dict[str, Any]] = []
@@ -427,22 +481,38 @@ def enrich_movies(
 
     for item in consolidated:
         key = item["key"]
-        cached = cached_movies.get(key) or cached_movies.get(item["titleKey"]) or {}
-        cached_img = cached.get("image") or {}
+        cached = filme_certo.ficha_salva(indice, item)
+        ano_da_ficha = item["year"] or cached.get("year")
+        ano_certo = filme_certo.ano_confiavel(item)
 
-        imdb_hit = imdb_find(imdb_lookup, "movie", item["titleKey"], item["year"])
-        imdb_id = str(
-            cached.get("imdbId")
-            or (imdb_hit or {}).get("imdbId")
-            or discovered_imdb.get(key)
-            or ""
-        )
+        while True:
+            imdb_hit = filme_certo.achar_no_imdb(imdb_lookup, item, cached)
+            achado = discovered_imdb.get(key) or ""
+            imdb_id = str(
+                cached.get("imdbId")
+                or (imdb_hit or {}).get("imdbId")
+                or (achado if achado not in filme_certo.rejeitados(cached) else "")
+                or ""
+            )
+            veredito = filme_certo.julgar(
+                item["title"], ano_da_ficha, cinemeta_map.get(("movie", imdb_id)), fatos.get(imdb_id)
+            ) if imdb_id else "duvida"
+            if veredito != "errado":
+                break
+            cached = filme_certo.limpar(cached, imdb_id)
+            rejeitados_agora += 1
+
+        cached_img = cached.get("image") or {}
+        if imdb_hit and imdb_hit.get("imdbId") != imdb_id and cached.get("imdbId"):
+            if ano_certo and not filme_certo.perto(imdb_hit.get("year"), ano_certo):
+                imdb_hit = None
         wd_hit = wikidata_by_imdb.get(imdb_id) or {}
         cm_meta = cinemeta_map.get(("movie", imdb_id)) or {}
         cm_art = sync_cinemeta.extract_cinemeta_artwork(cm_meta)
 
         year = (
             item["year"]
+            or (cached.get("year") if imdb_id and cached.get("imdbId") == imdb_id else None)
             or (imdb_hit or {}).get("year")
             or wd_hit.get("year")
             or common.extract_year(cm_meta.get("releaseInfo"))
@@ -477,12 +547,25 @@ def enrich_movies(
         logo = safe_image_url(cached_img.get("logo") or wd_hit.get("logo") or cm_art["logo"], config, public_only)
 
         # Busca Wikidata PT e Cinemeta Search para titulos ainda sem IMDb ID ou ptwiki
-        if (not imdb_id or not pt_summary or not year) and (
+        procurar = bool(imdb_id) or (
+            not filme_certo.drama_curto(item["categories"]) and filme_certo.pode_buscar(cached, agora)
+        )
+        procurou = key in buscados
+        if procurar and (not imdb_id or not pt_summary or not year) and (
             max_external_lookups == 0 or lookups_done < max_external_lookups
         ):
             if not imdb_id or not ptwiki:
                 wd_search = sync_open_meta.search_wikidata_entity_pt(item["title"], "movie")
                 lookups_done += 1
+                procurou = procurou or not imdb_id
+                if wd_search:
+                    wd_code = str(wd_search.get("imdbId") or "")
+                    if (
+                        (ano_certo and not filme_certo.perto(wd_search.get("year"), ano_certo))
+                        or (imdb_id and wd_code and wd_code != imdb_id)
+                        or wd_code in filme_certo.rejeitados(cached)
+                    ):
+                        wd_search = None
                 if wd_search:
                     imdb_id = imdb_id or str(wd_search.get("imdbId") or "")
                     year = year or wd_search.get("year")
@@ -496,8 +579,10 @@ def enrich_movies(
                             genres = normalize_clean_genres(genres + (eng_hit.get("genres") or []))
 
             if not imdb_id and (max_external_lookups == 0 or lookups_done < max_external_lookups):
-                cm_hit = sync_cinemeta.search_cinemeta("movie", item["title"])
+                cm_hit = sync_cinemeta.search_cinemeta("movie", item["title"], ano_certo, strict=True)
                 lookups_done += 1
+                if cm_hit and str(cm_hit.get("imdb_id") or cm_hit.get("id") or "") in filme_certo.rejeitados(cached):
+                    cm_hit = None
                 if cm_hit:
                     imdb_id = str(cm_hit.get("imdb_id") or cm_hit.get("id") or "")
                     year = year or common.extract_year(cm_hit.get("releaseInfo"))
@@ -511,6 +596,18 @@ def enrich_movies(
                         genres = normalize_clean_genres(genres + (cm_meta2.get("genres") or []))
                         cm_meta = cm_meta2
 
+            if not imdb_id and tmdb_api_key and (max_external_lookups == 0 or lookups_done < max_external_lookups):
+                tmdb_found = sync_extras.search_tmdb_movie(item["title"], ano_certo, tmdb_api_key)
+                lookups_done += 1
+                procurou = True
+                if tmdb_found and tmdb_found["imdbId"] not in filme_certo.rejeitados(cached):
+                    imdb_id = tmdb_found["imdbId"]
+                    year = year or tmdb_found["year"]
+                    fatos[imdb_id] = {
+                        "years": (tmdb_found["year"], tmdb_found["year"]) if tmdb_found["year"] else None,
+                        "runtime": tmdb_found["runtime"] if 40 <= (tmdb_found["runtime"] or 0) <= 600 else None,
+                    }
+
             if ptwiki and not pt_summary:
                 wiki_pending_titles.append(ptwiki)
                 wiki_pending_indices.append(len(pre_docs))
@@ -520,6 +617,13 @@ def enrich_movies(
         if trakt_client_id and not pt_summary and (max_external_lookups == 0 or lookups_done < max_external_lookups):
             trakt_data = query_trakt(item["title"], "movie", trakt_client_id)
             lookups_done += 1
+            trakt_code = str(((trakt_data or {}).get("ids") or {}).get("imdb") or "")
+            if trakt_data and (
+                (ano_certo and not filme_certo.perto(trakt_data.get("year"), ano_certo))
+                or (imdb_id and trakt_code and trakt_code != imdb_id)
+                or trakt_code in filme_certo.rejeitados(cached)
+            ):
+                trakt_data = None
             if trakt_data:
                 summary = sync_open_meta.truncate_summary(trakt_data.get("overview")) or summary
                 year = year or common.to_int(trakt_data.get("year"))
@@ -596,6 +700,9 @@ def enrich_movies(
             if cached_p in sync_extras.PLATFORM_TITLES and cached_p not in platforms:
                 platforms.append(cached_p)
 
+        if not item["year"] and cached.get("imdbRejected") and cached.get("year"):
+            year = cached["year"]
+
         final_key = make_media_key(item["title"], year)
         doc: dict[str, Any] = {
             "key": final_key,
@@ -617,6 +724,9 @@ def enrich_movies(
             doc["reviews"] = reviews
         if platforms:
             doc["platforms"] = platforms
+        _guardar_duracao(doc, cached, item, cinemeta_map.get(("movie", imdb_id)), fatos.get(imdb_id), agora)
+        if not imdb_id and (procurou or cached.get("searchedAt")):
+            doc["searchedAt"] = agora if procurou else cached["searchedAt"]
         if not public_only:
             doc["streams"] = item["streams"]
         pre_docs.append(doc)
@@ -654,7 +764,20 @@ def enrich_movies(
                 prev["reviews"] = doc["reviews"]
             if not prev.get("tmdbId") and doc.get("tmdbId"):
                 prev["tmdbId"] = doc["tmdbId"]
+            if not prev["imdbId"] and doc["imdbId"]:
+                prev["imdbId"] = doc["imdbId"]
+            if prev["imdbId"] == doc["imdbId"]:
+                for campo in ("runtime", "imdbYear", "confirmed"):
+                    if doc.get(campo) and not prev.get(campo):
+                        prev[campo] = doc[campo]
     results = list(seen_keys.values())
+    print(
+        f"[INFO] Codigos: {sum(1 for d in results if d['imdbId'])} com codigo, "
+        f"{sum(1 for d in results if d.get('runtime'))} com duracao, "
+        f"{sum(1 for d in results if d.get('confirmed'))} confirmados, "
+        f"{rejeitados_agora} rejeitados agora, "
+        f"{len(filme_certo.codigos_repetidos(results))} repetidos em anos distantes."
+    )
 
     print(f"[INFO] Filmes processados: {len(results)} (chamadas externas neste ciclo: {lookups_done}).")
     return results
@@ -1384,8 +1507,7 @@ def attach_open_reviews(
     for doc in movies + series_list:
         if doc.get("reviews"):
             continue
-        cats = common.normalize_ascii(" ".join(doc.get("categories") or []))
-        if "doramas curtos" in cats or "reels shorts" in cats:
+        if filme_certo.drama_curto(doc.get("categories")):
             continue
         tkey = f"{doc.get('contentType')}:{doc.get('key')}"
         last_try = common.to_int(attempted.get(tkey), 0) or 0
@@ -1487,6 +1609,9 @@ def main() -> int:
     max_cinemeta = common.to_int(os.environ.get("MAX_CINEMETA_CALLS"), 2500)
     if max_cinemeta is None:
         max_cinemeta = 2500
+    max_runtime = common.to_int(os.environ.get("MAX_RUNTIME_CALLS"), 3000)
+    if max_runtime is None:
+        max_runtime = 3000
     max_cinemeta_search = common.to_int(os.environ.get("MAX_CINEMETA_SEARCH"), 800)
     if max_cinemeta_search is None:
         max_cinemeta_search = 800
@@ -1547,33 +1672,39 @@ def main() -> int:
     )
 
     imdb_lookup: dict[str, dict[str, Any]] = {}
+    fatos_imdb: dict[str, dict[str, Any]] = {}
     if use_imdb:
         needed_m = {m["titleKey"] for m in consolidated_movies if m["titleKey"]}
         needed_s = {s["key"] for s in consolidated_series if s["key"]}
-        imdb_lookup = sync_imdb.build_imdb_lookup(needed_m, needed_s)
+        conhecidos = {str(f.get("imdbId")) for f in cached_movies.values() if f.get("imdbId")}
+        imdb_lookup = sync_imdb.build_imdb_lookup(needed_m, needed_s, known_ids=conhecidos, facts=fatos_imdb)
+
+    agora = int(time.time())
+    indice_filmes = filme_certo.indexar(cached_movies, consolidated_movies)
+    buscados: set[str] = set()
 
     # Busca em lote no Cinemeta para titulos ainda sem IMDb ID (ignorando micro-shorts)
     discovered_imdb: dict[str, str] = {}
     if use_cinemeta:
-        search_targets: list[tuple[str, str, str]] = []
+        search_targets: list[tuple[Any, ...]] = []
         for s in consolidated_series:
             c = cached_series.get(s["key"]) or {}
             hit = imdb_find(imdb_lookup, "series", s["key"], s["year"])
             if not (c.get("imdbId") or (hit or {}).get("imdbId")):
                 search_targets.append((s["key"], "series", s["title"]))
         for m in consolidated_movies:
-            cats_low = common.normalize_ascii(" ".join(m["categories"]))
-            if "doramas curtos" in cats_low or "reels shorts" in cats_low:
+            if filme_certo.drama_curto(m["categories"]):
                 continue
-            c = cached_movies.get(m["key"]) or cached_movies.get(m["titleKey"]) or {}
-            hit = imdb_find(imdb_lookup, "movie", m["titleKey"], m["year"])
-            if not (c.get("imdbId") or (hit or {}).get("imdbId")):
-                search_targets.append((m["key"], "movie", m["title"]))
+            c = filme_certo.ficha_salva(indice_filmes, m)
+            hit = filme_certo.achar_no_imdb(imdb_lookup, m, c)
+            if not (c.get("imdbId") or (hit or {}).get("imdbId")) and filme_certo.pode_buscar(c, agora):
+                search_targets.append((m["key"], "movie", m["title"], filme_certo.ano_confiavel(m)))
         if max_cinemeta_search > 0:
             search_targets = search_targets[:max_cinemeta_search]
         if search_targets:
             print(f"[INFO] Buscando IMDb ID no Cinemeta Search para {len(search_targets)} titulos...")
             cm_found = sync_cinemeta.batch_search_cinemeta(search_targets)
+            buscados = {t[0] for t in search_targets if t[1] == "movie"}
             for k, hit in cm_found.items():
                 iid = str(hit.get("imdb_id") or hit.get("id") or "")
                 if iid.startswith("tt"):
@@ -1586,8 +1717,8 @@ def main() -> int:
     if use_wikidata_batch:
         batch_imdb_ids: list[str] = []
         for m in consolidated_movies:
-            c = cached_movies.get(m["key"]) or cached_movies.get(m["titleKey"]) or {}
-            hit = imdb_find(imdb_lookup, "movie", m["titleKey"], m["year"])
+            c = filme_certo.ficha_salva(indice_filmes, m)
+            hit = filme_certo.achar_no_imdb(imdb_lookup, m, c)
             iid = str(c.get("imdbId") or (hit or {}).get("imdbId") or discovered_imdb.get(m["key"]) or "")
             if iid and not (c.get("summary") and c.get("ptwiki")):
                 batch_imdb_ids.append(iid)
@@ -1619,12 +1750,12 @@ def main() -> int:
             has_ptwiki = bool(c.get("ptwiki") or (wikidata_by_imdb.get(iid) or {}).get("ptwiki"))
             if not has_ptwiki and not c.get("ptwiki"):
                 wiki_search_items.append((s["key"], f"{sync_cinemeta.normalize_search_query(s['title'])} série"))
+        nomes_iguais = Counter(m["titleKey"] for m in consolidated_movies)
         for m in consolidated_movies:
-            cats_low = common.normalize_ascii(" ".join(m["categories"]))
-            if "doramas curtos" in cats_low or "reels shorts" in cats_low:
+            if filme_certo.drama_curto(m["categories"]) or nomes_iguais[m["titleKey"]] > 1:
                 continue
-            c = cached_movies.get(m["key"]) or cached_movies.get(m["titleKey"]) or {}
-            hit = imdb_find(imdb_lookup, "movie", m["titleKey"], m["year"])
+            c = filme_certo.ficha_salva(indice_filmes, m)
+            hit = filme_certo.achar_no_imdb(imdb_lookup, m, c)
             iid = str(c.get("imdbId") or (hit or {}).get("imdbId") or discovered_imdb.get(m["key"]) or "")
             has_ptwiki = bool(c.get("ptwiki") or (wikidata_by_imdb.get(iid) or {}).get("ptwiki"))
             if not has_ptwiki:
@@ -1647,9 +1778,9 @@ def main() -> int:
             if iid and (not c_img.get("backdrop") or not c_img.get("logo") or not c.get("summary")):
                 cm_targets.append(("series", iid))
         for m in consolidated_movies:
-            c = cached_movies.get(m["key"]) or cached_movies.get(m["titleKey"]) or {}
+            c = filme_certo.ficha_salva(indice_filmes, m)
             c_img = c.get("image") or {}
-            hit = imdb_find(imdb_lookup, "movie", m["titleKey"], m["year"])
+            hit = filme_certo.achar_no_imdb(imdb_lookup, m, c)
             iid = str(c.get("imdbId") or (hit or {}).get("imdbId") or discovered_imdb.get(m["key"]) or "")
             if iid and (not c_img.get("backdrop") or not c_img.get("logo") or not c.get("summary")):
                 cm_targets.append(("movie", iid))
@@ -1659,6 +1790,41 @@ def main() -> int:
             print(f"[INFO] Consultando Cinemeta em paralelo para {len(cm_targets)} titulos...")
             cinemeta_map = sync_cinemeta.batch_fetch_cinemeta(cm_targets)
             print(f"[OK] Cinemeta retornou {len(cinemeta_map)} metadados.")
+
+    # Confere o codigo e busca a duracao dos filmes, comecando pelos codigos repetidos
+    fatos: dict[str, dict[str, Any]] = {}
+    for iid, f in fatos_imdb.items():
+        m_imdb = f["runtime"] or 0
+        fatos[iid] = {"years": None, "imdbFileYear": f["year"], "runtime": m_imdb if 40 <= m_imdb <= 600 else None}
+    if use_cinemeta and movies_ok and max_runtime > 0:
+        suspeitos: set[str] = set(filme_certo.codigos_repetidos(list({id(f): f for f in cached_movies.values()}.values())))
+        a_conferir: list[str] = []
+        for m in consolidated_movies:
+            c = filme_certo.ficha_salva(indice_filmes, m)
+            hit = filme_certo.achar_no_imdb(imdb_lookup, m, c)
+            iid = str(c.get("imdbId") or (hit or {}).get("imdbId") or discovered_imdb.get(m["key"]) or "")
+            f_imdb = fatos.get(iid) or {}
+            ano = filme_certo.ano_confiavel(m)
+            if iid and ano and f_imdb.get("imdbFileYear") and not filme_certo.perto(f_imdb["imdbFileYear"], ano):
+                suspeitos.add(iid)
+            if iid in suspeitos or (not f_imdb.get("runtime") and filme_certo.precisa_conferir(c, iid, agora)):
+                a_conferir.append(iid)
+        a_conferir = sorted(dict.fromkeys(a_conferir), key=lambda i: i not in suspeitos)[:max_runtime]
+        if a_conferir:
+            print(f"[INFO] Conferindo codigo e duracao de {len(a_conferir)} filmes...")
+            for iid, f in filme_certo.fatos_da_wikidata(a_conferir).items():
+                antes = fatos.get(iid) or {}
+                fatos[iid] = {**antes, "years": f["years"], "runtime": antes.get("runtime") or f["runtime"]}
+            faltam = [("movie", i) for i in a_conferir if ("movie", i) not in cinemeta_map]
+            cinemeta_map.update(sync_cinemeta.batch_fetch_cinemeta(faltam))
+            if tmdb_api_key:
+                for iid in a_conferir:
+                    tem = filme_certo.minutos((cinemeta_map.get(("movie", iid)) or {}).get("runtime"))
+                    if tem or (fatos.get(iid) or {}).get("runtime"):
+                        continue
+                    f = sync_extras.fetch_tmdb_movie_facts(iid, tmdb_api_key)
+                    if f and 40 <= (f["runtime"] or 0) <= 600:
+                        fatos.setdefault(iid, {})["runtime"] = f["runtime"]
 
     updated_at = int(time.time())
     movie_shards: list[dict[str, Any]] = []
@@ -1685,6 +1851,8 @@ def main() -> int:
             max_lookups,
             platform_indexes=platform_indexes,
             tmdb_api_key=tmdb_api_key,
+            fatos=fatos,
+            buscados=buscados,
         )
         final_movies = enriched_movies
         total_movies = len(enriched_movies)

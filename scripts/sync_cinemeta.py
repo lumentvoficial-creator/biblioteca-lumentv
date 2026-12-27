@@ -12,9 +12,10 @@ import urllib.parse
 from typing import Any
 
 try:
-    from . import common, sync_open_meta
+    from . import common, filme_certo, sync_open_meta
 except ImportError:
     import common
+    import filme_certo
     import sync_open_meta
 
 CINEMETA_BASE = "https://v3-cinemeta.strem.io"
@@ -34,6 +35,7 @@ def fetch_cinemeta_meta(media_type: str, imdb_id: str) -> dict[str, Any] | None:
 
 SAGA_PREFIX_RE = re.compile(r"^\d{1,2}\s*[-–]\s+")
 TRAILING_INDEX_RE = re.compile(r"\.\d+$")
+LOOSE_NUMBER_RE = re.compile(r"\s+[-–]\s*\d{1,2}$")
 
 
 def normalize_search_query(title: str) -> str:
@@ -65,11 +67,31 @@ def _query_cinemeta_search(kind: str, query_text: str, exact_only: bool = False)
     return best
 
 
-def search_cinemeta(media_type: str, title: str) -> dict[str, Any] | None:
+def _search_movie_strict(title: str, year: int | None) -> dict[str, Any] | None:
+    """Busca de filme que prefere nao achar a achar o filme errado."""
+    options = [title]
+    if year:
+        options.append(LOOSE_NUMBER_RE.sub("", title).strip())
+    for text in dict.fromkeys(o for o in options if o):
+        data = common.fetch_json(
+            f"{CINEMETA_BASE}/catalog/movie/top/search={urllib.parse.quote(text)}.json", timeout=12, retries=1
+        )
+        metas = (data or {}).get("metas") if isinstance(data, dict) else None
+        hit = filme_certo.escolher_resultado(text, year, metas if isinstance(metas, list) else [])
+        if hit:
+            return hit
+    return None
+
+
+def search_cinemeta(
+    media_type: str, title: str, year: int | None = None, strict: bool = False
+) -> dict[str, Any] | None:
     """Busca IMDb ID e ano no catalogo publico do Cinemeta pelo titulo (aceita PT/EN e subtitulo)."""
     clean = normalize_search_query(title)
     if not clean:
         return None
+    if strict:
+        return _search_movie_strict(clean, year)
     kind = "movie" if media_type == "movie" else "series"
     hit = _query_cinemeta_search(kind, clean, exact_only=False)
     if hit:
@@ -83,7 +105,7 @@ def search_cinemeta(media_type: str, title: str) -> dict[str, Any] | None:
 
 
 def batch_search_cinemeta(
-    queries: list[tuple[str, str, str]],
+    queries: list[tuple[Any, ...]],
     max_workers: int = 10,
 ) -> dict[str, dict[str, Any]]:
     """Busca em paralelo no Cinemeta para lista de (key, media_type, title)."""
@@ -91,8 +113,10 @@ def batch_search_cinemeta(
         return {}
     results: dict[str, dict[str, Any]] = {}
 
-    def worker(item: tuple[str, str, str]) -> tuple[str, dict[str, Any] | None]:
-        k, mtype, title = item
+    def worker(item: tuple[Any, ...]) -> tuple[str, dict[str, Any] | None]:
+        k, mtype, title = item[:3]
+        if mtype == "movie":
+            return k, search_cinemeta(mtype, title, item[3] if len(item) > 3 else None, strict=True)
         return k, search_cinemeta(mtype, title)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
