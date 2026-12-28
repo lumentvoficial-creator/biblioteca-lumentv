@@ -1,37 +1,8 @@
 {
-  "updatedAt": 1798466732,
+  "updatedAt": 1798469832,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
-    {
-      "eventId": "401942565",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-28T09:00:00Z",
-      "homeTeam": {
-        "name": "Tijuana",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png"
-      },
-      "awayTeam": {
-        "name": "Puebla",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estadio Caliente"
-    },
     {
       "eventId": "401942557",
       "sport": "Futebol",
@@ -132,6 +103,35 @@
         "Disney+"
       ],
       "venue": "Estádio do Dragão"
+    },
+    {
+      "eventId": "401942565",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2026-12-28T21:00:00Z",
+      "homeTeam": {
+        "name": "Tijuana",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png"
+      },
+      "awayTeam": {
+        "name": "Puebla",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estadio Caliente"
     },
     {
       "eventId": "401873155",
@@ -1674,26 +1674,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798460100,
-        "e": 1798467300,
-        "t": "Retrospectiva 2026",
-        "c": "DRAMA",
-        "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Séries, Esportivo, Jornalismo, Esporte, Futebol Os duelos e momentos mais importantes de eventos esportivos que marcaram época no a..."
+        "s": 1798468200,
+        "e": 1798470000,
+        "t": "Jogo Aberto",
+        "c": "ENTERTAINMENT",
+        "d": "🟢 Livre para todos os públicos ⏱ 30 mins | 🎭 Notícias, Talk Show, Negócios, Esporte, Futebol As notícias esportivas mais relevantes do Brasil e do mundo 📺 HD"
       },
       "next": [
         {
-          "s": 1798467300,
-          "e": 1798468200,
+          "s": 1798470000,
+          "e": 1798473600,
           "t": "Jogo Aberto",
           "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos ⏱ 15 mins | 🎭 Notícias, Talk Show, Negócios, Esporte, Futebol Uma discussão sobre o que acontece fora das disputas esportivas. Tudo sobre as modal..."
+          "d": "🟢 Livre para todos os públicos ⏱ 60 mins | 🎭 Notícias, Talk Show, Negócios, Esporte, Futebol Os principais assuntos do futebol são debatidos por especialistas no assunto 📺 HD"
         },
         {
-          "s": 1798468200,
-          "e": 1798470000,
-          "t": "Jogo Aberto",
-          "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos ⏱ 30 mins | 🎭 Notícias, Talk Show, Negócios, Esporte, Futebol As notícias esportivas mais relevantes do Brasil e do mundo 📺 HD"
+          "s": 1798473600,
+          "e": 1798482600,
+          "t": "Os Donos da Bola",
+          "c": "DRAMA",
+          "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Séries, Esporte, Futebol Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026 📺 HD"
         }
       ]
     },
@@ -1730,20 +1730,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798466100,
-        "e": 1798468800,
-        "t": "Ippon"
+        "s": 1798468800,
+        "e": 1798480500,
+        "t": "FMS Fight Night 13"
       },
       "next": [
-        {
-          "s": 1798468800,
-          "e": 1798480500,
-          "t": "FMS Fight Night 13"
-        },
         {
           "s": 1798480500,
           "e": 1798490700,
           "t": "One Fight Night 50"
+        },
+        {
+          "s": 1798490700,
+          "e": 1798493400,
+          "t": "Ippon"
         }
       ]
     },
@@ -1777,23 +1777,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798459200,
-        "e": 1798468200,
-        "t": "VT - NFL: San Francisco 49ers x Kansas City Chiefs",
-        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
+        "s": 1798468200,
+        "e": 1798475400,
+        "t": "VT - Newcastle x Manchester City",
+        "d": "Newcastle e Manchester City jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League, no St. James Park, em Newcastle upon Tyne, Reino Unido."
       },
       "next": [
-        {
-          "s": 1798468200,
-          "e": 1798475400,
-          "t": "VT - Newcastle x Manchester City",
-          "d": "Newcastle e Manchester City jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League, no St. James Park, em Newcastle upon Tyne, Reino Unido."
-        },
         {
           "s": 1798475400,
           "e": 1798479000,
           "t": "Sportscenter",
           "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        },
+        {
+          "s": 1798479000,
+          "e": 1798488000,
+          "t": "VT - NBA: Detroit Pistons x Chicago Bulls",
+          "d": "\"Os maiores ídolos do basquete mundial, partidas memoráveis, jogadas inesquecíveis e lances no estouro do cronômetro. Toda semana, você vê isso e muito mais na NBA, a melhor lig..."
         }
       ]
     },
@@ -2135,19 +2135,19 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798466400,
-        "e": 1798468200,
+        "s": 1798468200,
+        "e": 1798470000,
         "t": "VT"
       },
       "next": [
         {
-          "s": 1798468200,
-          "e": 1798470000,
+          "s": 1798470000,
+          "e": 1798471800,
           "t": "VT"
         },
         {
-          "s": 1798470000,
-          "e": 1798471800,
+          "s": 1798471800,
+          "e": 1798473600,
           "t": "VT"
         }
       ]
@@ -2272,30 +2272,42 @@
       "next": []
     },
     {
+      "channel": "The Great Christmas Light Fight on Places &amp; Spaces",
+      "key": "thegreatchristmaslightfightonplacesampspaces",
+      "icon": "https://images.plex.tv/photo?size=large-1920&amp;scale=1&amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fa19d1fe4-a6f3-4f34-b203-4dd55ea1bd9a%2FTheGreatChristmasLightFight_P_S_Logocolor_white_colorRDX.png",
+      "now": {
+        "s": 1798469707,
+        "e": 1798484107,
+        "t": "Comedy",
+        "d": "Horário/Status: Daytime TV &amp; Games"
+      },
+      "next": []
+    },
+    {
       "channel": "TNT",
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798466520,
-        "e": 1798468140,
-        "t": "Um Maluco no Pedaço",
+        "s": 1798469580,
+        "e": 1798470960,
+        "t": "Todo Mundo Odeia o Chris",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E1 | ⏱ 27 mins | 🎭 Sitcom, Humor, Séries, Comédia, Família Acontece um terremoto, provocando o acontecimento de coisas estranhas n..."
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E2 | ⏱ 23 mins | 🎭 Comédia, Séries, Entretenimento As coisas vão mal quando Chris, que não tem habilitação para dirigir, se oferec..."
       },
       "next": [
         {
-          "s": 1798468140,
-          "e": 1798469580,
-          "t": "Um Maluco no Pedaço",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E2 | ⏱ 24 mins | 🎭 Sitcom, Humor, Séries, Comédia, Família Ashley pede ajuda a Will e Carlton quando começa a ser perseguida por u..."
-        },
-        {
-          "s": 1798469580,
-          "e": 1798470960,
+          "s": 1798470960,
+          "e": 1798472400,
           "t": "Todo Mundo Odeia o Chris",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E2 | ⏱ 23 mins | 🎭 Comédia, Séries, Entretenimento As coisas vão mal quando Chris, que não tem habilitação para dirigir, se oferec..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E6 | ⏱ 24 mins | 🎭 Comédia, Séries, Entretenimento As coisas vão mal quando Chris, que não tem habilitação para dirigir, se oferec..."
+        },
+        {
+          "s": 1798472400,
+          "e": 1798473840,
+          "t": "Todo Mundo Odeia o Chris",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E6 | ⏱ 24 mins | 🎭 Comédia, Séries, Entretenimento As coisas vão mal quando Chris, que não tem habilitação para dirigir, se oferec..."
         }
       ]
     },
@@ -2304,26 +2316,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798465080,
-        "e": 1798468740,
-        "t": "Os Dez Mandamentos",
-        "c": "DRAMA",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E176 | ⏱ 61 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Deus fala com o povo hebreu pela primei..."
+        "s": 1798468740,
+        "e": 1798471740,
+        "t": "Será Isso Amor?",
+        "c": "COMEDY",
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E75 | ⏱ 50 mins | 🎭 Entretenimento, Comédia, Drama, Romance Depois de uma reunião, Eda fica brava com sua avó e Semiha dá uma boa..."
       },
       "next": [
-        {
-          "s": 1798468740,
-          "e": 1798471740,
-          "t": "Será Isso Amor?",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E75 | ⏱ 50 mins | 🎭 Entretenimento, Comédia, Drama, Romance Depois de uma reunião, Eda fica brava com sua avó e Semiha dá uma boa..."
-        },
         {
           "s": 1798471740,
           "e": 1798474620,
           "t": "Reis",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E12 | ⏱ 48 mins | 🎭 Religioso, Novela, Drama, Entretenimento Davi é convocado a tocar harpa para Saul; Samuel informa a Jônatas qu..."
+        },
+        {
+          "s": 1798474620,
+          "e": 1798478340,
+          "t": "A Promessa",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E160 | ⏱ 62 mins | 🎭 Drama, Histórico, Novela Após conversar com Curro, Ayala aceita que Martina não volte ao sanatório, mas ele t..."
         }
       ]
     },
@@ -2332,26 +2344,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798464000,
-        "e": 1798466940,
+        "s": 1798466940,
+        "e": 1798469940,
         "t": "Sob Suspeita",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E8 | ⏱ 49 mins | 🎭 Drama, Policial, Séries, Crime Após descobrirem que a última pessoa de interesse possui conexões com os círculo..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E9 | ⏱ 50 mins | 🎭 Drama, Policial, Séries, Crime As coisas ficam complicadas para Reese e Finch quando a máquina nomeia a detetiv..."
       },
       "next": [
-        {
-          "s": 1798466940,
-          "e": 1798469940,
-          "t": "Sob Suspeita",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E9 | ⏱ 50 mins | 🎭 Drama, Policial, Séries, Crime As coisas ficam complicadas para Reese e Finch quando a máquina nomeia a detetiv..."
-        },
         {
           "s": 1798469940,
           "e": 1798472700,
           "t": "Major Crimes",
           "c": "DRAMA",
           "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E16 | ⏱ 46 mins | 🎭 Drama, Policial, Séries, Crime Flynn tenta acalmar um homem que está prestes a se jogar de uma ponte e descobr..."
+        },
+        {
+          "s": 1798472700,
+          "e": 1798475460,
+          "t": "Major Crimes",
+          "c": "DRAMA",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E17 | ⏱ 46 mins | 🎭 Drama, Policial, Séries, Crime A cuidadora da mãe de Sanchez é assassinada; Rusty é forçado a lidar com Jack q..."
         }
       ]
     },
@@ -2360,26 +2372,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798465800,
-        "e": 1798467300,
-        "t": "Parks and Recreation",
-        "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E8 | ⏱ 25 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie usa de sua nova atração turística para poder ficar mais tempo c..."
+        "s": 1798468500,
+        "e": 1798471200,
+        "t": "The Assassin",
+        "c": "DRAMA",
+        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Policial, Esporte, Drama, Action & Adventure O grupo acaba se dividindo, mas com as respostas cada vez mais pró..."
       },
       "next": [
         {
-          "s": 1798467300,
-          "e": 1798468500,
-          "t": "Parks and Recreation",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E9 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento As coisas ficam complicadas e Leslie precisa defender suas ações quand..."
-        },
-        {
-          "s": 1798468500,
-          "e": 1798471200,
+          "s": 1798471200,
+          "e": 1798474500,
           "t": "The Assassin",
           "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Policial, Esporte, Drama, Action & Adventure O grupo acaba se dividindo, mas com as respostas cada vez mais pró..."
+          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E4 | ⏱ 55 mins | 🎭 Policial, Esporte, Drama, Action & Adventure As notícias sobre a tragédia que Julie e Edward testemunharam na i..."
+        },
+        {
+          "s": 1798474500,
+          "e": 1798477200,
+          "t": "House",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E11 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte Dr. House e sua equipe tentam controlar a hemorragia de um jovem acidentado e..."
         }
       ]
     },
