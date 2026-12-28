@@ -1,7 +1,34 @@
 {
-  "updatedAt": 1798422020,
+  "updatedAt": 1798426675,
   "publicMetadataOnly": true,
   "liveNow": [
+    {
+      "eventId": "401873154",
+      "sport": "Futebol americano",
+      "league": "NFL",
+      "status": "IN_PROGRESS",
+      "clock": "10:24",
+      "startTime": "2026-12-28T01:20:00Z",
+      "homeTeam": {
+        "name": "Dallas Cowboys",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+      },
+      "awayTeam": {
+        "name": "Jacksonville Jaguars",
+        "score": "7",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+      },
+      "broadcastInfo": "NBC",
+      "suggestedChannels": [
+        "NBC",
+        "ESPN",
+        "Disney+",
+        "CazéTV",
+        "Band"
+      ],
+      "venue": "AT&T Stadium"
+    },
     {
       "eventId": "401910197",
       "sport": "Basquete",
@@ -215,33 +242,6 @@
         "Disney+"
       ],
       "venue": "Honda Center"
-    },
-    {
-      "eventId": "401873154",
-      "sport": "Futebol americano",
-      "league": "NFL",
-      "status": "IN_PROGRESS",
-      "clock": "10:24",
-      "startTime": "2026-12-28T01:20:00Z",
-      "homeTeam": {
-        "name": "Dallas Cowboys",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-      },
-      "awayTeam": {
-        "name": "Jacksonville Jaguars",
-        "score": "7",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-      },
-      "broadcastInfo": "NBC",
-      "suggestedChannels": [
-        "NBC",
-        "ESPN",
-        "Disney+",
-        "CazéTV",
-        "Band"
-      ],
-      "venue": "AT&T Stadium"
     }
   ],
   "upcomingToday": [
@@ -1567,57 +1567,6 @@
         "Band"
       ],
       "venue": "Lucas Oil Stadium"
-    },
-    {
-      "eventId": "401910188",
-      "sport": "Basquete",
-      "league": "NBA",
-      "status": "FINAL",
-      "clock": "FIM",
-      "startTime": "2026-12-26T20:30:00Z",
-      "homeTeam": {
-        "name": "Atlanta Hawks",
-        "score": "107",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-      },
-      "awayTeam": {
-        "name": "Charlotte Hornets",
-        "score": "111",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-      },
-      "broadcastInfo": "NBA League Pass",
-      "suggestedChannels": [
-        "NBA League Pass",
-        "ESPN",
-        "Amazon Prime",
-        "Band",
-        "Disney+"
-      ],
-      "venue": "State Farm Arena"
-    },
-    {
-      "eventId": "401878732",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "FINAL",
-      "clock": "F",
-      "startTime": "2026-12-26T20:00:00Z",
-      "homeTeam": {
-        "name": "Newcastle United",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-      },
-      "awayTeam": {
-        "name": "Manchester City",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "St. James' Park"
     }
   ],
   "liveSportsOnTv": [
@@ -1648,23 +1597,23 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798416000,
-        "e": 1798423200,
+        "s": 1798423200,
+        "e": 1798430400,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798423200,
-          "e": 1798430400,
+          "s": 1798430400,
+          "e": 1798437600,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         },
         {
-          "s": 1798430400,
-          "e": 1798437600,
+          "s": 1798437600,
+          "e": 1798444800,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
@@ -1723,23 +1672,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798417800,
-        "e": 1798425000,
-        "t": "O.J.: Made in America",
-        "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
+        "s": 1798425000,
+        "e": 1798428600,
+        "t": "Sportscenter",
+        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
-        {
-          "s": 1798425000,
-          "e": 1798428600,
-          "t": "Sportscenter",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
         {
           "s": 1798428600,
           "e": 1798435800,
           "t": "VT - NBB: Corinthians x União Corinthians",
           "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
+        },
+        {
+          "s": 1798435800,
+          "e": 1798444800,
+          "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
+          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
         }
       ]
     },
@@ -1748,23 +1697,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798416000,
-        "e": 1798425000,
-        "t": "NHL: Boston Bruins x New Jersey Devils - Ao Vivo",
-        "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
+        "s": 1798425000,
+        "e": 1798432200,
+        "t": "VT - Coventry City x Chelsea",
+        "d": "Coventry City e Chelsea jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League."
       },
       "next": [
-        {
-          "s": 1798425000,
-          "e": 1798432200,
-          "t": "VT - Coventry City x Chelsea",
-          "d": "Coventry City e Chelsea jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League."
-        },
         {
           "s": 1798432200,
           "e": 1798437600,
           "t": "Sportscenter Americano com Scott Van Pelt - Ao Vivo",
           "d": "Comandado por Scott Van Pelt, o SC Americano traz muito carisma e bom humor com as análises e cobertura mais completa das principais ligar que rolam nos Estados Unidos."
+        },
+        {
+          "s": 1798437600,
+          "e": 1798441200,
+          "t": "Sportscenter Americano - Ao Vivo",
+          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
         }
       ]
     },
@@ -1773,19 +1722,19 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798417800,
-        "e": 1798425000,
+        "s": 1798425000,
+        "e": 1798434000,
         "t": "VT"
       },
       "next": [
         {
-          "s": 1798425000,
-          "e": 1798434000,
+          "s": 1798434000,
+          "e": 1798441200,
           "t": "VT"
         },
         {
-          "s": 1798434000,
-          "e": 1798441200,
+          "s": 1798441200,
+          "e": 1798444800,
           "t": "VT"
         }
       ]
@@ -1820,23 +1769,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798416000,
-        "e": 1798425000,
-        "t": "VT - NBA: Indiana Pacers x Utah Jazz",
-        "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        "s": 1798425000,
+        "e": 1798434000,
+        "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
+        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
       },
       "next": [
-        {
-          "s": 1798425000,
-          "e": 1798434000,
-          "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
-          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
-        },
         {
           "s": 1798434000,
           "e": 1798441200,
           "t": "VT - NBA: Memphis Grizzlies x LA Clippers",
           "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        },
+        {
+          "s": 1798441200,
+          "e": 1798448400,
+          "t": "VT - Tottenham Hotspur x Bournemouth",
+          "d": "Tottenham Hotspur e Bournemouth jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League."
         }
       ]
     },
@@ -1845,26 +1794,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798416120,
-        "e": 1798422720,
-        "t": "Final: Grêmio x Palmeiras - Copa do Brasil",
+        "s": 1798422720,
+        "e": 1798433220,
+        "t": "Los Angeles Chargers x San Francisco 49ers - NFL",
         "c": "SPORTS",
-        "d": "⏱ 110 mins | 🎭 Futebol, Esporte Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho na sonhada vaga para a Copa Libertador..."
+        "d": "⏱ 175 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
       },
       "next": [
-        {
-          "s": 1798422720,
-          "e": 1798433220,
-          "t": "Los Angeles Chargers x San Francisco 49ers - NFL",
-          "c": "SPORTS",
-          "d": "⏱ 175 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
-        },
         {
           "s": 1798433220,
           "e": 1798442400,
           "t": "Los Angeles Rams x Dallas Cowboys - NFL",
           "c": "SPORTS",
           "d": "⏱ 153 mins | 🎭 Futebol Americano Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
+        },
+        {
+          "s": 1798442400,
+          "e": 1798448400,
+          "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
+          "c": "SPORTS",
+          "d": "⏱ 100 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
         }
       ]
     },
@@ -1873,24 +1822,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798421400,
-        "e": 1798423200,
-        "t": "Cruzeiro x Bragantino - Campeonato Brasileiro",
-        "c": "SPORTS",
-        "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        "s": 1798423200,
+        "e": 1798426800,
+        "t": "Giro da Rodada",
+        "c": "DRAMA",
+        "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil 📺 HD"
       },
       "next": [
-        {
-          "s": 1798423200,
-          "e": 1798426800,
-          "t": "Giro da Rodada",
-          "c": "DRAMA",
-          "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil 📺 HD"
-        },
         {
           "s": 1798426800,
           "e": 1798428600,
           "t": "Chapecoense x Botafogo - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        },
+        {
+          "s": 1798428600,
+          "e": 1798430400,
+          "t": "Vitória x Corinthians - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -2093,19 +2042,19 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798421400,
-        "e": 1798423200,
-        "t": "VT"
+        "s": 1798423200,
+        "e": 1798426800,
+        "t": "Giro Da Rodada"
       },
       "next": [
         {
-          "s": 1798423200,
-          "e": 1798426800,
-          "t": "Giro Da Rodada"
-        },
-        {
           "s": 1798426800,
           "e": 1798428600,
+          "t": "VT"
+        },
+        {
+          "s": 1798428600,
+          "e": 1798430400,
           "t": "VT"
         }
       ]
@@ -2115,22 +2064,22 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798417140,
-        "e": 1798423200,
-        "t": "Premonição 3"
+        "s": 1798423200,
+        "e": 1798428480,
+        "t": "Premonição 4",
+        "c": "Terror",
+        "d": "Um novo grupo de adolescentes escapa de um acidente de carro. O que os jovens não esperavam era que seriam perseguidos pela Morte, que tenta levá-los de maneiras inesperadas."
       },
       "next": [
-        {
-          "s": 1798423200,
-          "e": 1798428480,
-          "t": "Premonição 4",
-          "c": "Terror",
-          "d": "Um novo grupo de adolescentes escapa de um acidente de carro. O que os jovens não esperavam era que seriam perseguidos pela Morte, que tenta levá-los de maneiras inesperadas."
-        },
         {
           "s": 1798428480,
           "e": 1798431240,
           "t": "C.S.I. Miami"
+        },
+        {
+          "s": 1798431240,
+          "e": 1798434060,
+          "t": "C.S.I"
         }
       ]
     },
@@ -2139,20 +2088,20 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798421400,
-        "e": 1798425000,
-        "t": "VT"
+        "s": 1798425000,
+        "e": 1798428600,
+        "t": "Jogo das Celebridades"
       },
       "next": [
-        {
-          "s": 1798425000,
-          "e": 1798428600,
-          "t": "Jogo das Celebridades"
-        },
         {
           "s": 1798428600,
           "e": 1798432200,
           "t": "Jogo das Estrelas"
+        },
+        {
+          "s": 1798432200,
+          "e": 1798435800,
+          "t": "VT"
         }
       ]
     },
@@ -2183,22 +2132,20 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798405200,
-        "e": 1798425000,
-        "t": "Programação sportv 3",
-        "c": "Diversos",
-        "d": "Sinopse não disponível."
+        "s": 1798425000,
+        "e": 1798426800,
+        "t": "Amazing Riders"
       },
       "next": [
-        {
-          "s": 1798425000,
-          "e": 1798426800,
-          "t": "Amazing Riders"
-        },
         {
           "s": 1798426800,
           "e": 1798430400,
           "t": "WSL Replay 2026"
+        },
+        {
+          "s": 1798430400,
+          "e": 1798437300,
+          "t": "Diamond League"
         }
       ]
     },
@@ -2207,24 +2154,24 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798419600,
-        "e": 1798425420,
-        "t": "Quero Ficar com Polly"
+        "s": 1798425420,
+        "e": 1798432560,
+        "t": "Golpe Baixo",
+        "c": "Comédia",
+        "d": "O ex-jogador de futebol americano Paul Crewe vai para a prisão e sente que sua vida acabou. Mas tudo muda quando lhe pedem que organize uma equipe com os prisioneiros que vai en..."
       },
       "next": [
-        {
-          "s": 1798425420,
-          "e": 1798432560,
-          "t": "Golpe Baixo",
-          "c": "Comédia",
-          "d": "O ex-jogador de futebol americano Paul Crewe vai para a prisão e sente que sua vida acabou. Mas tudo muda quando lhe pedem que organize uma equipe com os prisioneiros que vai en..."
-        },
         {
           "s": 1798432560,
           "e": 1798437900,
           "t": "Cada um tem a Gêmea que Merece",
           "c": "Comédia",
           "d": "Jack, um publicitário de sucesso com uma linda família enlouquece com a visita de sua irmã gêmea, Jill, no dia de Ação de Graças. As coisas saem ainda mais de controle quando Ji..."
+        },
+        {
+          "s": 1798437900,
+          "e": 1798444260,
+          "t": "Família do Bagulho"
         }
       ]
     },
@@ -2233,26 +2180,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798421400,
-        "e": 1798424340,
+        "s": 1798424340,
+        "e": 1798427280,
         "t": "Iludida",
         "c": "Drama",
-        "d": "Asya recebe flores artificiais no seu escritório. Volkan faz uma proposta condicional a Hakan, o diretor do hospital. Asya recebe uma mensagem diferente. Derya tem que tomar uma..."
+        "d": "Asya e Volkan recebem notícias da escola de Ali. Derya e Hakan falam sobre a oferta de Volkan. Derin encontra um velho amigo. Bahar escuta a esposa de Hakan e Bahar."
       },
       "next": [
-        {
-          "s": 1798424340,
-          "e": 1798427280,
-          "t": "Iludida",
-          "c": "Drama",
-          "d": "Asya e Volkan recebem notícias da escola de Ali. Derya e Hakan falam sobre a oferta de Volkan. Derin encontra um velho amigo. Bahar escuta a esposa de Hakan e Bahar."
-        },
         {
           "s": 1798427280,
           "e": 1798430160,
           "t": "Meu Lar, Meu Destino",
           "c": "Drama",
           "d": "Bayram traz à tona a raiva de todos em casa. Nermin também vai até lá para pegar as coisas de Zeynep, mas acaba conversando com Mehdi. Benal convida Cemile para conversarem."
+        },
+        {
+          "s": 1798430160,
+          "e": 1798433040,
+          "t": "Meu Lar, Meu Destino",
+          "c": "Drama",
+          "d": "Meltem visita Nermin, que não sabe do caso de seu marido. Enquanto isso, Emine se encanta com a vida luxuosa que Faruk pode oferecer e Benal está determinada a ter o bebê de Mehdi."
         }
       ]
     },
@@ -2261,26 +2208,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798421400,
-        "e": 1798424100,
+        "s": 1798424100,
+        "e": 1798426800,
         "t": "The Mentalist",
-        "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E12 | ⏱ 45 mins | 🎭 Drama, Policial, Mistério, Romantic comedy, Suspense, Séries, Crime Patrick e a equipe investigam o assassinat..."
+        "c": "COMEDY",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E13 | ⏱ 45 mins | 🎭 Drama, Policial, Mistério, Comédia, Suspense, Séries, Crime A equipe investiga o caso do corpo de uma vendedor..."
       },
       "next": [
-        {
-          "s": 1798424100,
-          "e": 1798426800,
-          "t": "The Mentalist",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E13 | ⏱ 45 mins | 🎭 Drama, Policial, Mistério, Comédia, Suspense, Séries, Crime A equipe investiga o caso do corpo de uma vendedor..."
-        },
         {
           "s": 1798426800,
           "e": 1798429620,
           "t": "The Mentalist",
           "c": "COMEDY",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E14 | ⏱ 47 mins | 🎭 Drama, Policial, Mistério, Comédia, Suspense, Séries, Crime Um membro da antiga gangue de Cho é encontrado mor..."
+        },
+        {
+          "s": 1798429620,
+          "e": 1798432320,
+          "t": "The Mentalist",
+          "c": "COMEDY",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E15 | ⏱ 45 mins | 🎭 Drama, Policial, Mistério, Comédia, Suspense, Séries, Crime Os agentes investigam a morte de um chefe de cozin..."
         }
       ]
     },
@@ -2289,26 +2236,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798420800,
-        "e": 1798423500,
+        "s": 1798426200,
+        "e": 1798428900,
         "t": "FBI: Most Wanted",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T5 E12 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Um informante policial ligado à máfia é encontrado assassinado antes que..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Maggie e OA unem forças com o Departamento de Fugitivos do FBI para encon..."
       },
       "next": [
         {
-          "s": 1798423500,
-          "e": 1798426200,
+          "s": 1798428900,
+          "e": 1798431600,
           "t": "FBI: Most Wanted",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T5 E13 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime A força-tarefa corre para capturar o culpado que ameaça Manhattan com um..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E2 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Uma mãe resolve fazer justiça com as próprias mãos quando seu filho é con..."
         },
         {
-          "s": 1798426200,
-          "e": 1798428900,
+          "s": 1798431600,
+          "e": 1798434300,
           "t": "FBI: Most Wanted",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Maggie e OA unem forças com o Departamento de Fugitivos do FBI para encon..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Após um trauma, um jovem se converte em um terrorista antigovernamental,..."
         }
       ]
     },
