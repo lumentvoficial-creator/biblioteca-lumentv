@@ -1,8 +1,66 @@
 {
-  "updatedAt": 1798448402,
+  "updatedAt": 1798451934,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
+    {
+      "eventId": "401942565",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2026-12-28T09:00:00Z",
+      "homeTeam": {
+        "name": "Tijuana",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png"
+      },
+      "awayTeam": {
+        "name": "Puebla",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estadio Caliente"
+    },
+    {
+      "eventId": "401942557",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2026-12-28T16:00:00Z",
+      "homeTeam": {
+        "name": "Necaxa",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png"
+      },
+      "awayTeam": {
+        "name": "Club Atlético Morelia",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estadio Casa Club"
+    },
     {
       "eventId": "401885354",
       "sport": "Futebol",
@@ -50,64 +108,6 @@
         "Disney+"
       ],
       "venue": "Estádio Cidade de Barcelos"
-    },
-    {
-      "eventId": "401942557",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-28T20:00:00Z",
-      "homeTeam": {
-        "name": "Necaxa",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png"
-      },
-      "awayTeam": {
-        "name": "Club Atlético Morelia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estadio Casa Club"
-    },
-    {
-      "eventId": "401942565",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-28T20:00:00Z",
-      "homeTeam": {
-        "name": "Tijuana",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png"
-      },
-      "awayTeam": {
-        "name": "Puebla",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estadio Caliente"
     },
     {
       "eventId": "401885352",
@@ -1674,26 +1674,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798444800,
-        "e": 1798448400,
-        "t": "BWF",
-        "c": "SPORTS",
-        "d": "🟡 Não recomendado para menores de 10 anos ⏱ 60 mins | 🎭 Esporte, Luta Todas as emoções dos eventos de luta livre promovidos pela Brazilian Wrestling Federation"
+        "s": 1798450200,
+        "e": 1798457400,
+        "t": "Retrospectiva 2026",
+        "c": "DRAMA",
+        "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Séries, Esporte, Automobilismo Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798450200,
-          "t": "The Golf Brasil",
-          "c": "EDUCATION",
-          "d": "🟡 Não recomendado para menores de 12 anos ⏱ 30 mins | 🎭 Golfe, Documentário, Esportivo, Talk, Esporte O programa traz os atletas e o mundo que rodeia o golfe, como o seu círculo..."
+          "s": 1798457400,
+          "e": 1798459200,
+          "t": "BandSports News",
+          "c": "DRAMA",
+          "d": "🟡 Não recomendado para menores de 10 anos ⏱ 30 mins | 🎭 Entretenimento, DRAMA, Esporte Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSport..."
         },
         {
-          "s": 1798450200,
-          "e": 1798457400,
-          "t": "Retrospectiva 2026",
-          "c": "DRAMA",
-          "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Séries, Esporte, Automobilismo Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026"
+          "s": 1798459200,
+          "e": 1798460100,
+          "t": "Oléé S.A",
+          "c": "ENTERTAINMENT",
+          "d": "🟢 Livre para todos os públicos ⏱ 15 mins | 🎭 Notícias, Talk Show, Negócios, Esportivo, Jornalismo, Esporte Uma discussão sobre o que acontece fora das disputas esportivas. Tudo..."
         }
       ]
     },
@@ -1702,26 +1702,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798441717,
-        "e": 1798448917,
+        "s": 1798448917,
+        "e": 1798456117,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798448917,
-          "e": 1798456117,
-          "t": "Replays e compactos",
-          "c": "SPORTS",
-          "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
-        },
-        {
           "s": 1798456117,
           "e": 1798463317,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
+        },
+        {
+          "s": 1798463317,
+          "e": 1798466100,
+          "t": "Replays e compactos",
+          "c": "SPORTS",
+          "d": "⏱ 46 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         }
       ]
     },
@@ -1777,23 +1777,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798446600,
-        "e": 1798448400,
-        "t": "F1: The Inside Line",
-        "d": "Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o b..."
+        "s": 1798448400,
+        "e": 1798452000,
+        "t": "Sportscenter",
+        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
-        {
-          "s": 1798448400,
-          "e": 1798452000,
-          "t": "Sportscenter",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
         {
           "s": 1798452000,
           "e": 1798455600,
           "t": "Sportscenter",
           "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        },
+        {
+          "s": 1798455600,
+          "e": 1798459200,
+          "t": "Resenha: Thiago Lacerda",
+          "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
         }
       ]
     },
@@ -1849,23 +1849,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798450200,
-        "t": "VT - NFL: San Francisco 49ers x Kansas City Chiefs",
-        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
+        "s": 1798450200,
+        "e": 1798457400,
+        "t": "VT - NBB: Corinthians x União Corinthians",
+        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
       },
       "next": [
-        {
-          "s": 1798450200,
-          "e": 1798457400,
-          "t": "VT - NBB: Corinthians x União Corinthians",
-          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
-        },
         {
           "s": 1798457400,
           "e": 1798459200,
           "t": "NBA Action",
           "d": "Notícias e destaques da liga de basquete mais importante do planeta. Os jogadores, as partidas e tudo o que você precisa saber sobre o mundo da NBA."
+        },
+        {
+          "s": 1798459200,
+          "e": 1798466400,
+          "t": "VT - Al-Nassr x Al-Wasl",
+          "d": "É o torneio internacional de maior prestígio da Confederação Asiática de Futebol, com 32 times competindo pela título."
         }
       ]
     },
@@ -1874,23 +1874,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
-        "t": "VT - Tottenham Hotspur x Bournemouth",
-        "d": "Tottenham Hotspur e Bournemouth jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League."
+        "s": 1798448400,
+        "e": 1798455600,
+        "t": "VT - Al-Nassr x Al-Wasl",
+        "d": "É o torneio internacional de maior prestígio da Confederação Asiática de Futebol, com 32 times competindo pela título."
       },
       "next": [
-        {
-          "s": 1798448400,
-          "e": 1798455600,
-          "t": "VT - Al-Nassr x Al-Wasl",
-          "d": "É o torneio internacional de maior prestígio da Confederação Asiática de Futebol, com 32 times competindo pela título."
-        },
         {
           "s": 1798455600,
           "e": 1798464600,
           "t": "VT - NHL: Boston Bruins x New Jersey Devils",
           "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
+        },
+        {
+          "s": 1798464600,
+          "e": 1798471800,
+          "t": "VT - NBB: Corinthians x União Corinthians",
+          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
         }
       ]
     },
@@ -1899,26 +1899,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798442400,
-        "e": 1798448400,
-        "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
-        "c": "SPORTS",
-        "d": "⏱ 100 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
+        "s": 1798448400,
+        "e": 1798452000,
+        "t": "Giro da Rodada",
+        "c": "DRAMA",
+        "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
       },
       "next": [
-        {
-          "s": 1798448400,
-          "e": 1798452000,
-          "t": "Giro da Rodada",
-          "c": "DRAMA",
-          "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
-        },
         {
           "s": 1798452000,
           "e": 1798462200,
           "t": "Los Angeles Chargers x San Francisco 49ers - NFL",
           "c": "SPORTS",
           "d": "⏱ 170 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
+        },
+        {
+          "s": 1798462200,
+          "e": 1798465800,
+          "t": "Giro da Rodada",
+          "c": "DRAMA",
+          "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
         }
       ]
     },
@@ -1949,21 +1949,23 @@
       "key": "premiere2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere2.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
-        "t": "Com o PREMIERE dá jogo!"
+        "s": 1798448400,
+        "e": 1798455600,
+        "t": "Com o PREMIERE dá jogo!",
+        "c": "Diversos",
+        "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -1975,23 +1977,23 @@
       "key": "premiere3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere3.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
+        "s": 1798448400,
+        "e": 1798455600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2003,23 +2005,23 @@
       "key": "premiere4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere4.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
+        "s": 1798448400,
+        "e": 1798455600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2031,23 +2033,23 @@
       "key": "premiere5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere5.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
+        "s": 1798448400,
+        "e": 1798455600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2059,23 +2061,23 @@
       "key": "premiere6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere6.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
+        "s": 1798448400,
+        "e": 1798455600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2087,23 +2089,23 @@
       "key": "premiere7",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere7.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
+        "s": 1798448400,
+        "e": 1798455600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798455600,
+          "s": 1798455600,
+          "e": 1798462800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798455600,
-          "e": 1798462800,
+          "s": 1798462800,
+          "e": 1798470000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2141,19 +2143,19 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798446600,
-        "e": 1798448400,
+        "s": 1798450200,
+        "e": 1798452000,
         "t": "VT"
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798450200,
+          "s": 1798452000,
+          "e": 1798453800,
           "t": "VT"
         },
         {
-          "s": 1798450200,
-          "e": 1798452000,
+          "s": 1798453800,
+          "e": 1798455600,
           "t": "VT"
         }
       ]
@@ -2163,26 +2165,26 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798446900,
-        "e": 1798448400,
-        "t": "Olhos da Lei",
+        "s": 1798451280,
+        "e": 1798454100,
+        "t": "CSI: Miami",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E9 | ⏱ 25 mins | 🎭 Policial, Reality show, Séries, Documentário Noite agitada no COPOM com chamado de roubo, golpe e ameaça à próp..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T9 E20 | ⏱ 47 mins | 🎭 DRAMA, Mistério, Crime A equipe encontra uma estudante de faculdade morta em uma banheira e começa a investiga..."
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798448460,
-          "t": "TNT Buzz",
-          "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos 📖 T15 E120 | ⏱ 1 mins | 🎭 Entretenimento, Variedades, Entrevista Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento..."
+          "s": 1798454100,
+          "e": 1798456920,
+          "t": "CSI",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E11 | ⏱ 47 mins | 🎭 Ação, Drama, Policial, Mistério, Séries Catherine está determinada a descobrir a conexão entre um assassinato..."
         },
         {
-          "s": 1798448460,
-          "e": 1798451280,
-          "t": "CSI: Miami",
+          "s": 1798456920,
+          "e": 1798459740,
+          "t": "CSI Investigação Criminal",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T5 E23 | ⏱ 47 mins | 🎭 DRAMA, Mistério, Crime O assassinato de uma modelo \"leiloada\" para caridade leva a equipe do CSI a um empresár..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E4 | ⏱ 47 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime A equipe CSI investiga uma série de agressões brutais contra tur..."
         }
       ]
     },
@@ -2191,26 +2193,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798446600,
-        "e": 1798450200,
-        "t": "Supercopa de Futebol Sub-20, Final: Vasco x Atlético-MG - Futebol",
+        "s": 1798450200,
+        "e": 1798453800,
+        "t": "Corinthians x Vasco - Campeonato Brasileiro",
         "c": "SPORTS",
-        "d": "⏱ 60 mins | 🎭 Futebol, Esporte Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+        "d": "⏱ 60 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
       },
       "next": [
-        {
-          "s": 1798450200,
-          "e": 1798453800,
-          "t": "Corinthians x Vasco - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 60 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
-        },
         {
           "s": 1798453800,
           "e": 1798457400,
           "t": "Grêmio x Coritiba - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 60 mins | 🎭 Esporte, Futebol O dia a dia do esporte e as principais notícias pelo país 📺 HD"
+        },
+        {
+          "s": 1798457400,
+          "e": 1798462800,
+          "t": "SporTV News",
+          "c": "NEWS",
+          "d": "⏱ 90 mins | 🎭 Esporte, Ao vivo, Jornalismo, Esportivo As últimas notícias esportivas do Brasil e do mundo 📺 HD"
         }
       ]
     },
@@ -2219,26 +2221,26 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798441200,
-        "e": 1798448400,
-        "t": "Diamond League - Décima Primeira Etapa - Londres, Inglaterra",
+        "s": 1798448400,
+        "e": 1798455600,
+        "t": "Diamond League - Décima Segunda Etapa - Lausanne, Suíça",
         "c": "SPORTS",
-        "d": "⏱ 120 mins | 🎭 Esporte, Atletismo Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada em diversas etapas pelo planeta 📺 HD"
+        "d": "⏱ 120 mins | 🎭 Esporte, Atletismo Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça 📺 HD"
       },
       "next": [
-        {
-          "s": 1798448400,
-          "e": 1798455600,
-          "t": "Diamond League - Décima Segunda Etapa - Lausanne, Suíça",
-          "c": "SPORTS",
-          "d": "⏱ 120 mins | 🎭 Esporte, Atletismo Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça 📺 HD"
-        },
         {
           "s": 1798455600,
           "e": 1798463400,
           "t": "Diamond League - Décima Terceira Etapa - Silésia, Polônia",
           "c": "SPORTS",
           "d": "⏱ 130 mins | 🎭 Esporte, Atletismo Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada em diversas etapas pelo planeta 📺 HD"
+        },
+        {
+          "s": 1798463400,
+          "e": 1798470600,
+          "t": "Diamond League - Décima Quarta Etapa: Zurique, Suíça",
+          "c": "SPORTS",
+          "d": "⏱ 120 mins | 🎭 Esporte, Atletismo Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada em diversas etapas pelo planeta 📺 HD"
         }
       ]
     },
@@ -2282,26 +2284,26 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798448160,
-        "e": 1798448400,
-        "t": "TNT Buzz",
-        "c": "ENTERTAINMENT",
-        "d": "🟢 Livre para todos os públicos 📖 T15 E120 | ⏱ 4 mins | 🎭 Entretenimento, Variedades, Entrevista Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento..."
+        "s": 1798450080,
+        "e": 1798456140,
+        "t": "Vizinhos",
+        "c": "COMEDY",
+        "d": "🔞 Conteúdo adulto, proibido para menores de 18 anos ⏱ 101 mins | 🎭 Comédia, Filme Um jovem casal se muda para um bairro aparentemente tranquilo com o filho recém-nascido. Mas, a..."
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798448940,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 36 | ⏱ 9 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades"
+          "s": 1798456140,
+          "e": 1798463340,
+          "t": "Golpe Baixo",
+          "c": "COMEDY",
+          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 120 mins | 🎭 Comédia, Filme, Drama, Crime Paul Crewe, um ex-astro do esporte, é detido dirigindo bêbado. O diretor do presídio para o..."
         },
         {
-          "s": 1798448940,
-          "e": 1798449480,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 36 | ⏱ 9 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades"
+          "s": 1798463340,
+          "e": 1798464960,
+          "t": "Um Maluco no Pedaço",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E24 | ⏱ 27 mins | 🎭 Sitcom, Humor, Séries, Comédia, Família O aniversário de Ashley está próximo e Hilary decide presenteá-la com..."
         }
       ]
     },
@@ -2310,26 +2312,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798447140,
-        "e": 1798448400,
-        "t": "Buzum",
-        "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E3 | ⏱ 21 mins | 🎭 Comédia, Aventura, Séries, Ficção Jeane e Caio são irmãos a caminho da escola. Embora ninguém saiba, Jeane cons..."
+        "s": 1798449840,
+        "e": 1798452720,
+        "t": "Iludida",
+        "c": "DRAMA",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E37 | ⏱ 48 mins | 🎭 Drama, Novela A presença de Volkan na casa de Aysa causa incômodo a Aras; Haluk precisa se certificar de que A..."
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798449840,
-          "t": "Matches",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T3 E5 | ⏱ 24 mins | 🎭 Comédia, Aventura, Séries, Humor, Entretenimento Lara apaga o Matches, mas ela e Mila acabam sendo contratadas..."
+          "s": 1798452720,
+          "e": 1798456320,
+          "t": "A Promessa",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E161 | ⏱ 60 mins | 🎭 Drama, Histórico, Novela Curro sugere a Martina que eles fujam juntos para evitar que ela vá para o convento;..."
         },
         {
-          "s": 1798449840,
-          "e": 1798452720,
-          "t": "Iludida",
+          "s": 1798456320,
+          "e": 1798459560,
+          "t": "Os Dez Mandamentos",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E37 | ⏱ 48 mins | 🎭 Drama, Novela A presença de Volkan na casa de Aysa causa incômodo a Aras; Haluk precisa se certificar de que A..."
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E131 | ⏱ 54 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Moisés conta para Joquebede e Miriã que..."
         }
       ]
     },
@@ -2338,26 +2340,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798447500,
-        "e": 1798448400,
-        "t": "Hollywood One on One",
-        "c": "ENTERTAINMENT",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 36 | ⏱ 15 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades"
+        "s": 1798449540,
+        "e": 1798452420,
+        "t": "Law & Order: Special Victims Unit",
+        "c": "COMEDY",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E16 | ⏱ 48 mins | 🎭 Ação, Drama, Policial, Mistério, Comédia, Séries, Crime Benson descobre que tem ligações muito próximas com um..."
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798449180,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 36 | ⏱ 13 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades"
+          "s": 1798452420,
+          "e": 1798455180,
+          "t": "Major Crimes",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E16 | ⏱ 46 mins | 🎭 Drama, Policial, Comédia, Séries, Crime Flynn tenta acalmar um homem que está prestes a se jogar de uma ponte..."
         },
         {
-          "s": 1798449180,
-          "e": 1798449300,
-          "t": "TNT Buzz",
-          "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos 📖 T15 E120 | ⏱ 2 mins | 🎭 Entretenimento, Variedades, Entrevista Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento..."
+          "s": 1798455180,
+          "e": 1798457940,
+          "t": "Major Crimes",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E17 | ⏱ 46 mins | 🎭 Drama, Policial, Comédia, Séries, Crime A cuidadora da mãe de Sanchez é assassinada; Rusty é forçado a lidar c..."
         }
       ]
     },
@@ -2379,26 +2381,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798446900,
-        "e": 1798448400,
+        "s": 1798451100,
+        "e": 1798452300,
         "t": "The Office",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E7 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Pam se une a Dwight para provar que Jim acha que sua substituta é boni..."
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E12 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Com a conclusão do seu divórcio, Robert decide vender a mansão e se m..."
       },
       "next": [
         {
-          "s": 1798448400,
-          "e": 1798449600,
+          "s": 1798452300,
+          "e": 1798453800,
           "t": "The Office",
           "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E10 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Andy tenta acabar com as intermináveis pegadinhas entre Jim e Dwight;..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E13 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Jim inventa que foi convocado a servir como jurado para poder passar..."
         },
         {
-          "s": 1798449600,
-          "e": 1798451100,
+          "s": 1798453800,
+          "e": 1798455000,
           "t": "The Office",
           "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E11 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Andy obriga o escritório a participar de um jogo de curiosidades prop..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E14 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight vai coordenar um projeto na sede da empresa em Tallahassee, e..."
         }
       ]
     },
