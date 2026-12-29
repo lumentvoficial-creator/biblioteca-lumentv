@@ -1,9 +1,9 @@
 {
   "name": "Biblioteca de Informações LumenTV",
-  "updatedAt": 1798414264,
+  "updatedAt": 1798534466,
   "publicMetadataOnly": true,
   "totals": {
-    "movies": 20881,
+    "movies": 20883,
     "series": 7871
   },
   "files": {
@@ -23,12 +23,12 @@
     {
       "bucket": "0_9",
       "path": "data/filmes/0_9.json",
-      "count": 271
+      "count": 270
     },
     {
       "bucket": "a",
       "path": "data/filmes/a.json",
-      "count": 3285
+      "count": 3286
     },
     {
       "bucket": "b",
@@ -43,17 +43,17 @@
     {
       "bucket": "d",
       "path": "data/filmes/d.json",
-      "count": 1008
+      "count": 1009
     },
     {
       "bucket": "e",
       "path": "data/filmes/e.json",
-      "count": 859
+      "count": 858
     },
     {
       "bucket": "f",
       "path": "data/filmes/f.json",
-      "count": 517
+      "count": 516
     },
     {
       "bucket": "g",
@@ -68,7 +68,7 @@
     {
       "bucket": "i",
       "path": "data/filmes/i.json",
-      "count": 370
+      "count": 371
     },
     {
       "bucket": "j",
@@ -88,7 +88,7 @@
     {
       "bucket": "m",
       "path": "data/filmes/m.json",
-      "count": 1389
+      "count": 1390
     },
     {
       "bucket": "n",
@@ -103,7 +103,7 @@
     {
       "bucket": "p",
       "path": "data/filmes/p.json",
-      "count": 1017
+      "count": 1018
     },
     {
       "bucket": "q",
@@ -113,12 +113,12 @@
     {
       "bucket": "r",
       "path": "data/filmes/r.json",
-      "count": 608
+      "count": 609
     },
     {
       "bucket": "s",
       "path": "data/filmes/s.json",
-      "count": 1200
+      "count": 1199
     },
     {
       "bucket": "t",
@@ -292,7 +292,5 @@
       "path": "data/series/z.json",
       "count": 20
     }
-  ],
-  "sportsUpdatedAt": 1798533137,
-  "freeListUpdatedAt": 1798524574
+  ]
 }
