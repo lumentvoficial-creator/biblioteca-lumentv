@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798539944,
+  "updatedAt": 1798543459,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -1163,23 +1163,23 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798534111,
-        "e": 1798541311,
+        "s": 1798541311,
+        "e": 1798548511,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798541311,
-          "e": 1798548511,
+          "s": 1798548511,
+          "e": 1798555711,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         },
         {
-          "s": 1798548511,
-          "e": 1798555711,
+          "s": 1798555711,
+          "e": 1798562911,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
@@ -1191,20 +1191,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798539900,
-        "e": 1798542600,
-        "t": "Ippon"
+        "s": 1798542600,
+        "e": 1798551000,
+        "t": "Volta Ao Mundo Bambas 12"
       },
       "next": [
-        {
-          "s": 1798542600,
-          "e": 1798551000,
-          "t": "Volta Ao Mundo Bambas 12"
-        },
         {
           "s": 1798551000,
           "e": 1798557000,
           "t": "Finais"
+        },
+        {
+          "s": 1798557000,
+          "e": 1798563600,
+          "t": "Volta Ao Mundo Bambas 11"
         }
       ]
     },
@@ -1213,23 +1213,23 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798540200,
-        "t": "Clássicos ESPN",
-        "d": "Sinopse não disponível."
+        "s": 1798542000,
+        "e": 1798545600,
+        "t": "Linha de Passe: Mesa-Redonda",
+        "d": "Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada."
       },
       "next": [
         {
-          "s": 1798540200,
-          "e": 1798542000,
-          "t": "Clássicos ESPN",
-          "d": "Sinopse não disponível."
+          "s": 1798545600,
+          "e": 1798549200,
+          "t": "Sportscenter",
+          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
         },
         {
-          "s": 1798542000,
-          "e": 1798545600,
-          "t": "Linha de Passe: Mesa-Redonda",
-          "d": "Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada."
+          "s": 1798549200,
+          "e": 1798556400,
+          "t": "VT - Crystal Palace x Arsenal",
+          "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
         }
       ]
     },
@@ -1238,23 +1238,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798542000,
-        "t": "Sportscenter",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798542000,
+        "e": 1798545600,
+        "t": "ESPN League",
+        "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
       },
       "next": [
-        {
-          "s": 1798542000,
-          "e": 1798545600,
-          "t": "ESPN League",
-          "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
-        },
         {
           "s": 1798545600,
           "e": 1798554600,
           "t": "VT - NFL: New York Giants x Detroit Lions",
           "d": "Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vin..."
+        },
+        {
+          "s": 1798554600,
+          "e": 1798561800,
+          "t": "VT - Hull City x Liverpool",
+          "d": "Hull City e Liverpool jogam pela 17ª rodada do Primeiro Turno da Campeonato Premier League."
         }
       ]
     },
@@ -1288,20 +1288,20 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798542000,
-        "t": "Resenha: Alan Ruschel"
+        "s": 1798542000,
+        "e": 1798545600,
+        "t": "VT"
       },
       "next": [
-        {
-          "s": 1798542000,
-          "e": 1798545600,
-          "t": "VT"
-        },
         {
           "s": 1798545600,
           "e": 1798552800,
           "t": "VT"
+        },
+        {
+          "s": 1798552800,
+          "e": 1798554600,
+          "t": "F1: The Inside Line"
         }
       ]
     },
@@ -1388,26 +1388,26 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798540200,
-        "t": "Mirassol x Fluminense - Campeonato Brasileiro",
-        "c": "SPORTS",
-        "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        "s": 1798542000,
+        "e": 1798545600,
+        "t": "Giro da Rodada",
+        "c": "DRAMA",
+        "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil 📺 HD"
       },
       "next": [
         {
-          "s": 1798540200,
-          "e": 1798542000,
-          "t": "Vitória x Internacional - Campeonato Brasileiro",
+          "s": 1798545600,
+          "e": 1798547400,
+          "t": "Palmeiras x Chapecoense - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         },
         {
-          "s": 1798542000,
-          "e": 1798545600,
-          "t": "Giro da Rodada",
-          "c": "DRAMA",
-          "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil 📺 HD"
+          "s": 1798547400,
+          "e": 1798549200,
+          "t": "Flamengo x Coritiba - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
       ]
     },
@@ -1520,26 +1520,26 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798538340,
-        "e": 1798540020,
-        "t": "Olhos da Lei",
+        "s": 1798542780,
+        "e": 1798545540,
+        "t": "CSI Investigação Criminal",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E12 | ⏱ 28 mins | 🎭 Policial, Séries, Reality show, Documentário COPOM atua em uma tentativa de assalto com refém e um caso de trâ..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E5 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime A equipe descobre um bizarro triângulo amoroso que pode revelar..."
       },
       "next": [
         {
-          "s": 1798540020,
-          "e": 1798542780,
+          "s": 1798545540,
+          "e": 1798548300,
           "t": "CSI Investigação Criminal",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E13 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime Catherine concorda com o plano de Keppler para encontrar o assa..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E17 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime O corpo de uma detenta é encontrado desmembrado e amarrado em b..."
         },
         {
-          "s": 1798542780,
-          "e": 1798545540,
-          "t": "CSI Investigação Criminal",
+          "s": 1798548300,
+          "e": 1798551180,
+          "t": "CSI: Miami",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E5 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime A equipe descobre um bizarro triângulo amoroso que pode revelar..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T3 E19 | ⏱ 48 mins | 🎭 DRAMA, Mistério, Crime Quando um agente do IR é morto tentando recuperar um iate, e outro também é morto a tir..."
         }
       ]
     },
@@ -1548,26 +1548,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798536600,
-        "e": 1798540200,
-        "t": "Paris Saint-Germain x Mamelodi Sundowns - Copa Intercontinental da FIFA",
+        "s": 1798540200,
+        "e": 1798543800,
+        "t": "Troca de Passes",
         "c": "SPORTS",
-        "d": "⏱ 60 mins | 🎭 Futebol, Esporte Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada 📺 HD"
+        "d": "⏱ 60 mins | 🎭 Futebol, Esporte O dia a dia do esporte e as principais notícias pelo país 📺 HD"
       },
       "next": [
-        {
-          "s": 1798540200,
-          "e": 1798543800,
-          "t": "Troca de Passes",
-          "c": "SPORTS",
-          "d": "⏱ 60 mins | 🎭 Futebol, Esporte O dia a dia do esporte e as principais notícias pelo país 📺 HD"
-        },
         {
           "s": 1798543800,
           "e": 1798549200,
           "t": "SporTV News",
           "c": "NEWS",
           "d": "⏱ 90 mins | 🎭 Esporte, Ao vivo, Jornalismo, Esportivo As últimas notícias esportivas do Brasil e do mundo 📺 HD"
+        },
+        {
+          "s": 1798549200,
+          "e": 1798557300,
+          "t": "Redação SporTV",
+          "c": "NEWS",
+          "d": "⏱ 135 mins | 🎭 Ao vivo, Esporte, Jornalismo, Esportivo A \"Redação SporTV\" debate sobre notícias esportivas com alguns dos principais cronistas do esporte brasileiro 📺 HD"
         }
       ]
     },
@@ -1673,26 +1673,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798538940,
-        "e": 1798542540,
-        "t": "A Promessa",
+        "s": 1798542540,
+        "e": 1798545780,
+        "t": "Os Dez Mandamentos",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E162 | ⏱ 60 mins | 🎭 Drama, Histórico, Novela Em seu retorno, Jana tem um feliz reencontro com seu irmão, enquanto María Fernández..."
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E132 | ⏱ 54 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Uri se mostra firme na decisão de perma..."
       },
       "next": [
-        {
-          "s": 1798542540,
-          "e": 1798545780,
-          "t": "Os Dez Mandamentos",
-          "c": "DRAMA",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E132 | ⏱ 54 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Uri se mostra firme na decisão de perma..."
-        },
         {
           "s": 1798545780,
           "e": 1798548840,
           "t": "Força de Mulher",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E34 | ⏱ 51 mins | 🎭 Drama, Novela Enver decide pedir desculpas a Sirin, e Piril confessa que não queria brigar com Sarp pelas foto..."
+        },
+        {
+          "s": 1798548840,
+          "e": 1798551420,
+          "t": "Iludida",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E58 | ⏱ 43 mins | 🎭 Drama, Novela Ali está preocupado com seu pai e acredita que sua mãe está tramando alguma coisa; Asya precisa..."
         }
       ]
     },
@@ -1701,26 +1701,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798539060,
-        "e": 1798541940,
+        "s": 1798541940,
+        "e": 1798544640,
         "t": "Major Crimes",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E18 | ⏱ 48 mins | 🎭 Drama, Policial, Comédia, Séries, Crime Philip Stroh retorna e quer um novo acordo com Rios em troca de sua co..."
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E19 | ⏱ 45 mins | 🎭 Drama, Policial, Comédia, Séries, Crime A equipe corre contra o tempo para deter um serial killer que tem como..."
       },
       "next": [
-        {
-          "s": 1798541940,
-          "e": 1798544640,
-          "t": "Major Crimes",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E19 | ⏱ 45 mins | 🎭 Drama, Policial, Comédia, Séries, Crime A equipe corre contra o tempo para deter um serial killer que tem como..."
-        },
         {
           "s": 1798544640,
           "e": 1798547640,
           "t": "Sob Suspeita",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E10 | ⏱ 50 mins | 🎭 Drama, Policial, Romantic comedy, Séries, Crime Enquanto a detetive Carter lida com as consequências de seu re..."
+        },
+        {
+          "s": 1798547640,
+          "e": 1798550700,
+          "t": "Sob Suspeita",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E11 | ⏱ 51 mins | 🎭 Drama, Policial, Romantic comedy, Séries, Crime Finch está investigando o administrador de um edifício, que es..."
         }
       ]
     },
@@ -1729,26 +1729,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798538700,
-        "e": 1798540200,
+        "s": 1798542900,
+        "e": 1798544100,
         "t": "The Office",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E17 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight tenta impressionar Nellie com uma exagerada apresentação teatr..."
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E20 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Robert obriga a filial de Scranton a fazer uma festa de boas-vindas p..."
       },
       "next": [
         {
-          "s": 1798540200,
-          "e": 1798541400,
+          "s": 1798544100,
+          "e": 1798546200,
           "t": "The Office",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E18 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Depois que Robert despreza o projeto de Nellie para a nova loja, Jim..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E21 | ⏱ 35 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Andy retorna de sua jornada romântica e percebe uma ameaça à sua masc..."
         },
         {
-          "s": 1798541400,
-          "e": 1798542900,
-          "t": "The Office",
+          "s": 1798546200,
+          "e": 1798547400,
+          "t": "Parks and Recreation",
           "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E19 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Andy faz uma viagem para buscar Erin, dando a Nellie uma oportunidade..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E7 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie pede ajuda a Ben, Andy e April; Chris pede conselhos para Ann s..."
         }
       ]
     },
@@ -1757,21 +1757,21 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798542000,
-        "t": "CENTRAL XSPORTS: : informação, bastidores e os principais destaques do mundo dos esportes, com repórteres espalhados por todo o Brasil.",
-        "d": "[4+]"
+        "s": 1798542000,
+        "e": 1798547400,
+        "t": "COPA DAS NAÇÕES DE BEACH SOCCER - Brasil x Japão: A Copa das Nações de Beach Soccer 2026 é uma competição de alto nível do futebol de areia que faz parte da programação do Paraíba World Beach Games."
       },
       "next": [
-        {
-          "s": 1798542000,
-          "e": 1798547400,
-          "t": "COPA DAS NAÇÕES DE BEACH SOCCER - Brasil x Japão: A Copa das Nações de Beach Soccer 2026 é uma competição de alto nível do futebol de areia que faz parte da programação do Paraíba World Beach Games."
-        },
         {
           "s": 1798547400,
           "e": 1798553700,
           "t": "PAULISTÃO SUB-20 - Palmeiras x Corinthians: A emoção do campeonato de base com jovens talentos em busca da vitória. Grandes partidas, rivalidade e a promessa dos futuros destaques do futebol em mais uma rodada da competição."
+        },
+        {
+          "s": 1798553700,
+          "e": 1798559100,
+          "t": "RODADA XSPORTS: é o ponto de encontro de quem respira esporte. Com informação, análise e bom humor, o programa traz os principais destaques do futebol nacional em um clima descontraído e dinâmico.",
+          "d": "[4+]"
         }
       ]
     }
