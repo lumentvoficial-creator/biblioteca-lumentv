@@ -1,0 +1,4666 @@
+{
+ "trocadas": {
+  "f:100metros|2016": {
+   "errada": "ftUHKZfXONnjuOGGpNeFCeAXbYF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5089786/img"
+  },
+  "f:18presents|2020": {
+   "errada": "rYAAusd41OrNI0n4bCOrtdwXvwn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10816484/img"
+  },
+  "f:2mais2|2012": {
+   "errada": "4WOmwPpQ2NeACRm2FMDnVhevb7G.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2248944/img"
+  },
+  "f:30diasdenoite1": {
+   "errada": "6sMswNlvoCXK0wX14NRzSFRRIFs.jpg",
+   "certa": ""
+  },
+  "f:365dias|2020": {
+   "errada": "3104lH1U1XfUXo0ZLawnIjXS0NC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10886166/img"
+  },
+  "f:365dni|2020": {
+   "errada": "3104lH1U1XfUXo0ZLawnIjXS0NC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10886166/img"
+  },
+  "f:3historiasdeamor": {
+   "errada": "7D430eqZj8y3oVkLFfsWXGRcpEG.jpg",
+   "certa": ""
+  },
+  "f:4harrypottereocalicedefogo": {
+   "errada": "3104lH1U1XfUXo0ZLawnIjXS0NC.jpg",
+   "certa": ""
+  },
+  "f:50firstdatesmexico": {
+   "errada": "mIzmRFJWjMiC0EgFu0kEjFFm221.jpg",
+   "certa": ""
+  },
+  "f:5harrypottereaordemdafenix": {
+   "errada": "3104lH1U1XfUXo0ZLawnIjXS0NC.jpg",
+   "certa": ""
+  },
+  "f:81ademocraciaresiste|2024": {
+   "errada": "spR7fNK7vzp8uhPakXsFHbF9uKf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt30797410/img"
+  },
+  "f:a13oemenda": {
+   "errada": "tMCH3MVjwiGdSu3IyO0Jao3K4dM.jpg",
+   "certa": ""
+  },
+  "f:a5aonda|2016": {
+   "errada": "7plzDbtgpmUCQXVF4fyoW3u82qj.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2304933/img"
+  },
+  "f:ababa|2017": {
+   "errada": "eUMsZbnhquxIpr7lV5w78P2P7CH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4225622/img"
+  },
+  "f:abaixodaterra|2019": {
+   "errada": "tURYBXokwJf4ROrNTc8W3YGLait.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3517870/img"
+  },
+  "f:abaixodezero|1987": {
+   "errada": "kd00JwQlamiCRm2AylUPgsXcxYx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0093407/img"
+  },
+  "f:abaladadopistoleiro|1995": {
+   "errada": "nKY2FQm7GYtGPkxSDkN9lh6Mogm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0112851/img"
+  },
+  "f:abandonados|2006": {
+   "errada": "9BC3AqynC8nul1t40hLPF5ephb8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0475937/img"
+  },
+  "f:abatalhadenatal|2023": {
+   "errada": "7xz7evAsp4wqwSBSZLnNd13wBZt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21328106/img"
+  },
+  "f:abelaeafera|1991": {
+   "errada": "8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0101414/img"
+  },
+  "f:abelaeafera|2009": {
+   "errada": "8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1410295/img"
+  },
+  "f:abelaeafera|2017": {
+   "errada": "8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2771200/img"
+  },
+  "f:acacada|2020": {
+   "errada": "thYgwU7wrT1mb3SJklkmJnAzxTS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8244784/img"
+  },
+  "f:acaminhodecasa|2019": {
+   "errada": "rhDFdTvuF7Rhi0Sa26mcIkIHE1N.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7616798/img"
+  },
+  "f:acasaamaldicoada|1999": {
+   "errada": "mCLRN9c3n4OAxmKxucZLDpeFB2Y.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0171363/img"
+  },
+  "f:achorona|2019": {
+   "errada": "x7GUGVMn8c9sMZeD1jZRsLoGQUc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10767168/img"
+  },
+  "f:acoisa|2011": {
+   "errada": "uYxz0lIiNgErrPhQbSjUdwYxtFc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0905372/img"
+  },
+  "f:aconfissao|2022": {
+   "errada": "a7IvoBJ70dp6U1fjRlvB04ZtxvF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13152186/img"
+  },
+  "f:acorrida|1947": {
+   "errada": "ftUHKZfXONnjuOGGpNeFCeAXbYF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0039747/img"
+  },
+  "f:acura|2018": {
+   "errada": "a7IvoBJ70dp6U1fjRlvB04ZtxvF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5583554/img"
+  },
+  "f:adaoeevadoparaisoaoconsumismo": {
+   "errada": "e2rzzyY2qNJNGE0jhBkTFTjiFpm.jpg",
+   "certa": ""
+  },
+  "f:adescoberta|2017": {
+   "errada": "trtIbNNY72gR1S8Ds2pPppdQ92y.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5155780/img"
+  },
+  "f:adeus|2008": {
+   "errada": "igYUSWIdkSoMCAhOST4jB746pQB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1095442/img"
+  },
+  "f:aeradogeloobigbang|2016": {
+   "errada": "eOq02LiW3jA7pKhVu6fVMWOVHY4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3416828/img"
+  },
+  "f:aescoladavida|1994": {
+   "errada": "1XWxZs5JOA2itGObDzLZLZeCfaE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0111732/img"
+  },
+  "f:aescolha|2016": {
+   "errada": "uCXX5MpRz9V7VDAqMGQd7jyHwVp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3797868/img"
+  },
+  "f:aescolha|2018": {
+   "errada": "uCXX5MpRz9V7VDAqMGQd7jyHwVp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6280368/img"
+  },
+  "f:aescuridao|2016": {
+   "errada": "z0YX50s5LGugHnMlDNwT0OJl04D.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1878841/img"
+  },
+  "f:aesperancasechamaliberdade|2021": {
+   "errada": "eYeu5zK5OKYymE4mGv3o5Ov0eSB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39318394/img"
+  },
+  "f:aexperiencia|2001": {
+   "errada": "jRYML3ItfUZOR62AIbGJqt5k53A.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0250258/img"
+  },
+  "f:aextraordinariagarotachamadaestrelaemhollywood|2022": {
+   "errada": "2h5C9SDYM3hk2xDJQZP0SKSVVZT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14109994/img"
+  },
+  "f:aextraordinariagarotachamadaestrela|2020": {
+   "errada": "2h5C9SDYM3hk2xDJQZP0SKSVVZT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4858674/img"
+  },
+  "f:afontedajuventude|2025": {
+   "errada": "hMUnFKLmd42tUgammOf8QIlRk9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27075958/img"
+  },
+  "f:afuriadospelesvermelhas|1950": {
+   "errada": "nKY2FQm7GYtGPkxSDkN9lh6Mogm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0041816/img"
+  },
+  "f:agrandevirada|2010": {
+   "errada": "15hzyOCCiPbSQkgtUr4sdOJjQwO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1172991/img"
+  },
+  "f:ahistoriadefatima|2021": {
+   "errada": "uhOvDIvkSrqkdFk8Bn6f8UNuntK.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13097336/img"
+  },
+  "f:ahoradodescarrego|2019": {
+   "errada": "nBdoS8tjWubpEyQnqmM6tpZR3GU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8009906/img"
+  },
+  "f:ahoradoespanto2|1988": {
+   "errada": "l6fmoCsSMT9sVVtBOoujm7l3Hgs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0097390/img"
+  },
+  "f:ahoradoespanto|2011": {
+   "errada": "l6fmoCsSMT9sVVtBOoujm7l3Hgs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1438176/img"
+  },
+  "f:ahospedeira|2013": {
+   "errada": "7Wj9NLJaEUF9Cf0ovhuK0J7rJG0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1517260/img"
+  },
+  "f:ainvasaoalienigena|2020": {
+   "errada": "k4PqKV5M9lIxrFreEIRmo3f5WEd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8804580/img"
+  },
+  "f:alarmedeincendio|2024": {
+   "errada": "tURYBXokwJf4ROrNTc8W3YGLait.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt30629563/img"
+  },
+  "f:aleidasruas|2001": {
+   "errada": "6wmE7rJ0YvGcDe5wBb3on7zludk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0272590/img"
+  },
+  "f:alei|1959": {
+   "errada": "wDt1suCiTLJTKbE9JUyhGTeImua.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0051852/img"
+  },
+  "f:alemdaescuridao|2011": {
+   "errada": "hHUHMuTwYBcQRMYK9z8jHZucnD3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1781775/img"
+  },
+  "f:alemdamorte|2017": {
+   "errada": "1XiRapIjZwJBOVj2ZH3kx74jyVb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2039338/img"
+  },
+  "f:alemdavida|2010": {
+   "errada": "dt6YQouXmXAwFktUA1F5xwajNlh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1212419/img"
+  },
+  "f:alemdotempo|2022": {
+   "errada": "6A1Jn0tooQYgi2C8sNz5OaIW98C.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9848668/img"
+  },
+  "f:alenda|1985": {
+   "errada": "32n2nn5TzwfLfhrYY9iK2YPvFlx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0089469/img"
+  },
+  "f:alibertacao|2024": {
+   "errada": "o2qTYlB7N3W4btFfR8InAR8EAmM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4196566/img"
+  },
+  "f:alice|1990": {
+   "errada": "4vRRkOOMwiykXXXqFY3WlevcmOv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0099012/img"
+  },
+  "f:alien2|1980": {
+   "errada": "i4L66GQxKEEEvvpOybMyPI7G9Lb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0078749/img"
+  },
+  "f:alua|2011": {
+   "errada": "z39dbVwa1iIihdUDHGiRy4tc2Ov.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1957945/img"
+  },
+  "f:alucinacaofatal": {
+   "errada": "6e0eblwQS11J5ZBb5PNoigCKWGB.jpg",
+   "certa": ""
+  },
+  "f:aluzdivina": {
+   "errada": "uhOvDIvkSrqkdFk8Bn6f8UNuntK.jpg",
+   "certa": ""
+  },
+  "f:amagiacomecanarochaencantada|2025": {
+   "errada": "uw4AM4MBb1UgpGJeFBnshNf9LSv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39089423/img"
+  },
+  "f:amaldicao|1996": {
+   "errada": "6AWwDt0nUh68dISgAWU72SbjQGF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0117894/img"
+  },
+  "f:amaldicao|2021": {
+   "errada": "6AWwDt0nUh68dISgAWU72SbjQGF.jpg",
+   "certa": ""
+  },
+  "f:amaldicao|2022": {
+   "errada": "6AWwDt0nUh68dISgAWU72SbjQGF.jpg",
+   "certa": ""
+  },
+  "f:amaldicoado|2013": {
+   "errada": "23uSJrE1MlFgFBhLZGqBPRLpGPp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1528071/img"
+  },
+  "f:amansao|1999": {
+   "errada": "czE2SuSHEMuGjwvqMINqfqwTOcC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0171363/img"
+  },
+  "f:americanson|2019": {
+   "errada": "l0uZPc7dTiD9uogumrb1SMWbKMQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9664078/img"
+  },
+  "f:america|2009": {
+   "errada": "5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1347508/img"
+  },
+  "f:amigos|2023": {
+   "errada": "jB5dGw6LGZaLmH0B6gAG1eRvW8Q.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt23490586/img"
+  },
+  "f:amissao|1986": {
+   "errada": "d6Dxr0Euzh8cGzkJ8h7unBX3A8l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0091530/img"
+  },
+  "f:amordeadolescente|2024": {
+   "errada": "nU1geEfVPwzrsmLHTenl2mMrbBW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt29456979/img"
+  },
+  "f:amordemae|1933": {
+   "errada": "o5qpPwlaAbOH2teRowl9ThzEF2r.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0024560/img"
+  },
+  "f:amoremcinzas|2024": {
+   "errada": "d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt19637052/img"
+  },
+  "f:amorereencontro|2022": {
+   "errada": "d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10648342/img"
+  },
+  "f:amoresverdadeiros|2023": {
+   "errada": "c5FtYvPyqEMkPrfDl9JC9LQYV8s.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14770620/img"
+  },
+  "f:amorinesquecivel|2017": {
+   "errada": "1UJjJCZLHbeBidD9RxVZLDZXypn.jpg",
+   "certa": ""
+  },
+  "f:amorproibido|1961": {
+   "errada": "8udxgyoKaqAvsF6MlkhxNePCFzs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0055082/img"
+  },
+  "f:anaconda|2024": {
+   "errada": "lJAzxGgEmVCsfjeTlOP1hU46HVp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11668530/img"
+  },
+  "f:anaconda|2025": {
+   "errada": "lJAzxGgEmVCsfjeTlOP1hU46HVp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33244668/img"
+  },
+  "f:anjonegro|1990": {
+   "errada": "ld7TsuXCsulBD1WESwKnEJLHqCD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0099817/img"
+  },
+  "f:anoitecaiu|1983": {
+   "errada": "d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg",
+   "certa": ""
+  },
+  "f:aodisseiadejacques|2016": {
+   "errada": "cMebkU27UYVoPg1FA12uHp6ilkM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1659619/img"
+  },
+  "f:aonda|2008": {
+   "errada": "iN4nsXWzASSjYUIHUkwSJQ6b2UW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1063669/img"
+  },
+  "f:aoseulado|2022": {
+   "errada": "x1wvmDOD6OBBNhoTAFNfZ5eRofa.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7947604/img"
+  },
+  "f:aoutraterra|2011": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1549572/img"
+  },
+  "f:aoutra|2008": {
+   "errada": "2peYXW6CoruehDnKJGMjl2NuaNB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0467200/img"
+  },
+  "f:apoet|2025": {
+   "errada": "5LwIEe84Uxb3icRGK14a7JR1Nu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36544524/img"
+  },
+  "f:aponteparaaboneca": {
+   "errada": "wQVdvFw9SEfNdLpwdMS4MHbjtty.jpg",
+   "certa": ""
+  },
+  "f:apossessao|2014": {
+   "errada": "9mNSRW05Y80iS9HdwvP5SIq4oL5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3387648/img"
+  },
+  "f:aprofecia|1976": {
+   "errada": "wDt1suCiTLJTKbE9JUyhGTeImua.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0075005/img"
+  },
+  "f:aproxima|2019": {
+   "errada": "2JfZejAw4wZtI7sJDBnLkrjvzlN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11531410/img"
+  },
+  "f:aqueimaroupa|1967": {
+   "errada": "vcpPcQVnikBKFtjeMtoanQB8fby.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0062138/img"
+  },
+  "f:aranhanateia|2019": {
+   "errada": "gdOGc31t1DGEkiqPULVuFvTiXZn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7942736/img"
+  },
+  "f:aredencao|2021": {
+   "errada": "dxu0JzeYYtMGHTvgThGHmfOmafg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7298130/img"
+  },
+  "f:arocha|1996": {
+   "errada": "uw4AM4MBb1UgpGJeFBnshNf9LSv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0117500/img"
+  },
+  "f:arrasem|2009": {
+   "errada": "21XmXFGL6wAOJhdXoFtWLUHSkZ9.jpg",
+   "certa": ""
+  },
+  "f:asbrumasdeavalon|2001": {
+   "errada": "q9XvpKgnvuLaqE14CmrO6buXvn7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0244353/img"
+  },
+  "f:ascoresdoamor|2021": {
+   "errada": "rqfqLTNpueBtdtMO0QZ8XzQaDi1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13273728/img"
+  },
+  "f:asestacoesdoamor|2014": {
+   "errada": "3zMWw061NcXTugwIxea2v7xKSyd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4034118/img"
+  },
+  "f:ashereges|2018": {
+   "errada": "1nAhVGPiCTwUGdNV6vy8sUh6VMu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3111516/img"
+  },
+  "f:asnovasdesventurasdecliffbooth|2026": {
+   "errada": "nJGL5wFssqdj9Es2rcODMTStImc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36408401/img"
+  },
+  "f:asoutras|2023": {
+   "errada": "thYomS3wTYDTRZaM98ADMfBiDxm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26348412/img"
+  },
+  "f:assassina|1995": {
+   "errada": "9bZc7kigr1L9UDlDBELH0OXvC42.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0113629/img"
+  },
+  "f:assassinoemserie|2017": {
+   "errada": "pGQBdxxdASxycNBNdzH4nEyEfqW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7286908/img"
+  },
+  "f:assassinossadicos|2020": {
+   "errada": "oD8NCw26rrZQvRvQSqy4qGQXCMW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8764358/img"
+  },
+  "f:assassino|1992": {
+   "errada": "wo9d6U70YFCjICNWpOZwl7rRkOA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0104319/img"
+  },
+  "f:assuperpoderosas|2023": {
+   "errada": "qUW6cgfzc7Sg2WG337HENcELiF0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt16970906/img"
+  },
+  "f:asubstancia|2024": {
+   "errada": "57trFzPPZsmroyBNNg7QZsD21JL.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt17526714/img"
+  },
+  "f:asutilartedeligarofdase|2023": {
+   "errada": "45HfLpaQQSw05PXIeG5Xc7VVxTb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12380422/img"
+  },
+  "f:ataque13|2025": {
+   "errada": "qvpAVmHgIXK7Z9pOmxMdUPsN3GO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37332874/img"
+  },
+  "f:ataqueacabana|2022": {
+   "errada": "nOJTYppCHeggilm8IsCshq1GuzR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8709312/img"
+  },
+  "f:ataquedoscaes|2021": {
+   "errada": "qvpAVmHgIXK7Z9pOmxMdUPsN3GO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10293406/img"
+  },
+  "f:ateofim|2013": {
+   "errada": "vnFFZ6Y1sudcrfNCioQW4e8NW5X.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2017038/img"
+  },
+  "f:ateolimite|2022": {
+   "errada": "2Z5w1GVHSU6qPTGMnGuoIQWKtNO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14824590/img"
+  },
+  "f:ateosossos|2022": {
+   "errada": "h06Kkpav1k4wBKcMHBsIve9tuqm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10168670/img"
+  },
+  "f:atequeavidanossepare|1988": {
+   "errada": "h06Kkpav1k4wBKcMHBsIve9tuqm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0095726/img"
+  },
+  "f:atregua|1997": {
+   "errada": "90Ck5KYjfiyM7fyJPx7y5qZfYGm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0117959/img"
+  },
+  "f:aumentaqueerocknroll|2024": {
+   "errada": "sy73Cp21kAxFuoC3DLn7u9Z4LP2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9221962/img"
+  },
+  "f:aunicasaida|2025": {
+   "errada": "oVfwwzs6xrmkn7aCNuX4BP5T5CT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1527793/img"
+  },
+  "f:authenticgamesofilmenoimperiodesconectado|2026": {
+   "errada": "602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
+   "certa": ""
+  },
+  "f:avatarfogoecinzas|2025": {
+   "errada": "9k2zKeUfcKkAz1dGt5MP6dZMm4G.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1757678/img"
+  },
+  "f:ava|2020": {
+   "errada": "9k2zKeUfcKkAz1dGt5MP6dZMm4G.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8784956/img"
+  },
+  "f:avespa|2024": {
+   "errada": "qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21958136/img"
+  },
+  "f:avirada|2003": {
+   "errada": "15hzyOCCiPbSQkgtUr4sdOJjQwO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0425027/img"
+  },
+  "f:awhitewhiteday|2019": {
+   "errada": "sKNKpWSJBWyceOIdZjEl0yTzZt2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9801736/img"
+  },
+  "f:badla|2019": {
+   "errada": "lXvccIkJtVlnrRJcCveQ5rZT5IZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8130968/img"
+  },
+  "f:banelandadama|2023": {
+   "errada": "sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
+   "certa": ""
+  },
+  "f:banidos|2022": {
+   "errada": "9bZc7kigr1L9UDlDBELH0OXvC42.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt20835552/img"
+  },
+  "f:baramulla|2025": {
+   "errada": "bQ6ZZg73jxOUK8bERtDS250xAiN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt29247040/img"
+  },
+  "f:batalhadenatal|2020": {
+   "errada": "7xz7evAsp4wqwSBSZLnNd13wBZt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13064420/img"
+  },
+  "f:batalhadosdrones|2018": {
+   "errada": "nOJTYppCHeggilm8IsCshq1GuzR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2936390/img"
+  },
+  "f:beanie|2022": {
+   "errada": "1ZYAF1qdwuM1LuXYvPjpRWDSRel.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13582386/img"
+  },
+  "f:beiramar|2015": {
+   "errada": "cy7fOIXX0MO2HXnTE3Lf0NwjQfN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4427060/img"
+  },
+  "f:bela|2008": {
+   "errada": "6Gw8MMtwE87W7rbrlmL2GnajFc5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1173686/img"
+  },
+  "f:beleza|2022": {
+   "errada": "85m4zbEgkktVWvMVPde9v5HQxV6.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12194006/img"
+  },
+  "f:bemvindoaselva|2003": {
+   "errada": "uT1pHr90KqQGMucv7YgyPdxhMiC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0327850/img"
+  },
+  "f:bigbad|2016": {
+   "errada": "y5ibL0vFnzsRiIHosw0WOfHtIj1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3949216/img"
+  },
+  "f:bigbang|2007": {
+   "errada": "eOq02LiW3jA7pKhVu6fVMWOVHY4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1135774/img"
+  },
+  "f:billetedfacethemusic": {
+   "errada": "afOW9clWoB4iWMtMG7XZWQpgS7o.jpg",
+   "certa": ""
+  },
+  "f:birthdaywishes|2021": {
+   "errada": "adodWgk2sQ7qcZQjRA3ViD1yJM2.jpg",
+   "certa": ""
+  },
+  "f:blackbeauty|1994": {
+   "errada": "xKhhceZfAzrfgetI7j69bVJimOL.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0109279/img"
+  },
+  "f:blackchristmas|1974": {
+   "errada": "tGKI0beu1B7eLEkMAMT5nNToKFZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0071222/img"
+  },
+  "f:bladerunnerocacadordeandroides|1982": {
+   "errada": "y5ibL0vFnzsRiIHosw0WOfHtIj1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0083658/img"
+  },
+  "f:blaze|1989": {
+   "errada": "fiSl0GGv9eva8vGl8xnTAkEk8ju.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0096943/img"
+  },
+  "f:blink|1994": {
+   "errada": "pZV5RHdFUor2SKp3ywVCjFtiSff.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0109297/img"
+  },
+  "f:boaviagem|2003": {
+   "errada": "eds4cxarUjHn7OdDd26SauphUnR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0310778/img"
+  },
+  "f:bobbyrobsonmaisqueumtreinador": {
+   "errada": "gehzAC8zE85Qiyn5HcXgiky7W1W.jpg",
+   "certa": ""
+  },
+  "f:boyinthewoods|2020": {
+   "errada": "pfW4P8yF9OEyg1VUKTr39NW6KXi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13219018/img"
+  },
+  "f:boykaoimbativel1": {
+   "errada": "pZFUo4exLI3WuOaMhlj9plRdOta.jpg",
+   "certa": ""
+  },
+  "f:boykaoimbativel2olutador": {
+   "errada": "pZFUo4exLI3WuOaMhlj9plRdOta.jpg",
+   "certa": ""
+  },
+  "f:boykaoimbativel3aredencao": {
+   "errada": "pZFUo4exLI3WuOaMhlj9plRdOta.jpg",
+   "certa": ""
+  },
+  "f:bratstvo|2019": {
+   "errada": "2hBGNRmYek4SR437ZdembHIPchw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8615732/img"
+  },
+  "f:brinquedoassassino2|1990": {
+   "errada": "cFAA6XeDXsSOTfztEOlXU25leen.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0099253/img"
+  },
+  "f:bruxadeblair|2016": {
+   "errada": "jAKX4midH0vSm2XT54g5TWluQqw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1540011/img"
+  },
+  "f:buscaexplosiva|2006": {
+   "errada": "scT71EjoMhoFUAddEzLMYDnvPlM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0419946/img"
+  },
+  "f:cacada|2020": {
+   "errada": "fN3BwP708vnmCTQpCMJrmzv6mN6.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2226162/img"
+  },
+  "f:cacadores|2022": {
+   "errada": "qaKdcFfWp8SlN4V2P4zEM6PSnvs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14624330/img"
+  },
+  "f:caixadepassaros|2018": {
+   "errada": "3rlU3gwaKobcdrmIBTRfyGcE6ew.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2737304/img"
+  },
+  "f:calculomortal|2002": {
+   "errada": "iXK1TENVetufzQluhgLGPCDk0Gm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0264935/img"
+  },
+  "f:caligulaocortefinal|1979": {
+   "errada": "yadBGd39zQSBGBY6qjlPr5q1btI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0080491/img"
+  },
+  "f:camgirls|2021": {
+   "errada": "8gGtvGzwyQIZeHECopX9OeLPjYH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12319706/img"
+  },
+  "f:capitaoamericaadmiravelmundonovo|2025": {
+   "errada": "5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14513804/img"
+  },
+  "f:cara|2024": {
+   "errada": "k7Ouy2t1lO4D0EhkBZ1p90J14eZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26598072/img"
+  },
+  "f:carros2|2011": {
+   "errada": "fIKaabvE40T39nOIngcZPcPJeYe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1216475/img"
+  },
+  "f:carros|2006": {
+   "errada": "fIKaabvE40T39nOIngcZPcPJeYe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0317219/img"
+  },
+  "f:casaamorexclusiveforladies|2015": {
+   "errada": "vOEoBP1BUiDd7FFOCVCPLQldQaW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4455690/img"
+  },
+  "f:casacomigo|2010": {
+   "errada": "9PP5gusHiYiu22dFiBi6WFrC3jw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1216492/img"
+  },
+  "f:casamentogrego2|2016": {
+   "errada": "5s5e5xTzUcpnRmFnPT1zXFnaJ5z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3760922/img"
+  },
+  "f:casamentogrego|2002": {
+   "errada": "5s5e5xTzUcpnRmFnPT1zXFnaJ5z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0259446/img"
+  },
+  "f:cativeiro|2007": {
+   "errada": "u90aWvBPYjUl8HZa2aUMmucQZoT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0374563/img"
+  },
+  "f:cayetanaaduquesadetodos|2026": {
+   "errada": "mMppx1cm3dPiHTcBJlSBXYs7bz1.jpg",
+   "certa": ""
+  },
+  "f:cemiteriomaldito|1989": {
+   "errada": "7PQD7f5vGYlk79JipIMGUaBQOgA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0098084/img"
+  },
+  "f:claraefrancisco|2007": {
+   "errada": "h7nn3uAxnqL0srbfl2d7DA6jgDg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0990362/img"
+  },
+  "f:comotreinaroseudragao|2010": {
+   "errada": "vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0892769/img"
+  },
+  "f:conexaoperigosa|2013": {
+   "errada": "q4EsAk0IeIaNe9tpGPCe86t3YZ7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1413495/img"
+  },
+  "f:consequencias|2021": {
+   "errada": "rZparClNSC5qI99PdauqEM9n8x4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9077376/img"
+  },
+  "f:conspiracaowander|2020": {
+   "errada": "3Oy3JB82dcKs8U9oWX1PqIkLsui.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9689696/img"
+  },
+  "f:contraomundo|2023": {
+   "errada": "l7EGWWmBiXsL7L2yBV69shGUclH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13923084/img"
+  },
+  "f:contratodeamorcomotiocadeirantedomeunoivo": {
+   "errada": "aHL7unZQgSFKn6TFhEV7oPzpjge.jpg",
+   "certa": ""
+  },
+  "f:copadomundofifaqatarcerimoniadeabertura": {
+   "errada": "sVZA7YLdTNzMGjGOARpbF6NvhJI.jpg",
+   "certa": ""
+  },
+  "f:coracao|1955": {
+   "errada": "mo2PDWW16LY5oUvzkTXhQFwH5JA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0048266/img"
+  },
+  "f:corre|2020": {
+   "errada": "riB4HwvW1DUYutVv9aOR70IhAO2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8633478/img"
+  },
+  "f:corridamaluca|2023": {
+   "errada": "bopJPyP68dJEjO7i0gUrYMYC0Eh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8417168/img"
+  },
+  "f:costurarasgada": {
+   "errada": "6N3bJq0VInPhifYml7cZ0TjRrXb.jpg",
+   "certa": ""
+  },
+  "f:cryptoaapostafinal|2024": {
+   "errada": "bQBAMA5NV17wPvitbg2SJSRZ79m.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27307826/img"
+  },
+  "f:cryptopiabitcoinblockchainsandthefutureoftheinternet|2020": {
+   "errada": "bQBAMA5NV17wPvitbg2SJSRZ79m.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9203586/img"
+  },
+  "f:culpa|2018": {
+   "errada": "a59iGvF609yAZ5tfZUoQ3XipeQH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6742252/img"
+  },
+  "f:cumprimentosedespedida": {
+   "errada": "6V0FLzciqJh7d1Y4zXyyqLAKnTs.jpg",
+   "certa": ""
+  },
+  "f:curdepirateauxfrancofoliesdelarochelle": {
+   "errada": "wXOoMFofymNspnhkJCKyy7qleGc.jpg",
+   "certa": ""
+  },
+  "f:dange|2024": {
+   "errada": "ycddfSBZPE7z9VK4PqYELodmbxl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31100872/img"
+  },
+  "f:danoscolaterais|2002": {
+   "errada": "tw2bWYb3bn6TcqxpBe5OOKfZR5X.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0233469/img"
+  },
+  "f:deadreckoning|1946": {
+   "errada": "iXK1TENVetufzQluhgLGPCDk0Gm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0039305/img"
+  },
+  "f:dead|2020": {
+   "errada": "rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12145322/img"
+  },
+  "f:decasocomochefe|1998": {
+   "errada": "mMppx1cm3dPiHTcBJlSBXYs7bz1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0120148/img"
+  },
+  "f:decisao|2019": {
+   "errada": "uagAZJ5Uo0UUqk2nn8Geom42Mdh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8776686/img"
+  },
+  "f:deixadosparatrasoiniciodofim|2023": {
+   "errada": "944LdA7uTyUO5vYc3hvqv5aRFow.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt16174868/img"
+  },
+  "f:demaispramim|2020": {
+   "errada": "11AJFCi2WJb8A8IT2i5ry9P4Iew.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11154906/img"
+  },
+  "f:demolidorohomemsemmedo|2003": {
+   "errada": "u7QQcaN5APrBeL79BkC72TGzZWE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0287978/img"
+  },
+  "f:desastrenovoous57|2018": {
+   "errada": "bz44Ug0pzMwV0kjNTeS4y1lxUar.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8239736/img"
+  },
+  "f:desconhecidos|2023": {
+   "errada": "mrCLkSELIJrQASroujzy6ZHhY4m.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21192142/img"
+  },
+  "f:desconhecido|2011": {
+   "errada": "omZjs4gYMCiLVxOz6apUBdQJ7U7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1401152/img"
+  },
+  "f:descontrole|2025": {
+   "errada": "bXZs5jGPToGzNNRlG6o88zomZ0y.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33825630/img"
+  },
+  "f:desejodematar1974|1974": {
+   "errada": "yo2FRPhsifn044quPVyMtYlnoyZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0071402/img"
+  },
+  "f:desfiledenatal|2018": {
+   "errada": "1uOomfFceVWkRkSwyR1MDLhiYNx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9217732/img"
+  },
+  "f:despertandomorto|2010": {
+   "errada": "5qKBVvYSOCKIgtTgxEVKAaMhrOQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1501652/img"
+  },
+  "f:destruicaototalofimdomundo": {
+   "errada": "fqgYqr5Nse89cU9a7dVHhd5lrPg.jpg",
+   "certa": ""
+  },
+  "f:desvio|1945": {
+   "errada": "lE10ww38b7XA5LIagIsVQj9a8Hn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0037638/img"
+  },
+  "f:deusnaoestamorto|2014": {
+   "errada": "hMLnHK0DuMciSHWkXQz6V4xg9Of.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2528814/img"
+  },
+  "f:devoltaparacasa|2018": {
+   "errada": "xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8025296/img"
+  },
+  "f:devoltaparacasa|2020": {
+   "errada": "xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8801582/img"
+  },
+  "f:diablocacadamortal|2025": {
+   "errada": "7F14PGXPEZCJ1Fj0wC1EtzVemkD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27757546/img"
+  },
+  "f:diablo|2015": {
+   "errada": "7F14PGXPEZCJ1Fj0wC1EtzVemkD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4076760/img"
+  },
+  "f:diabolica|2024": {
+   "errada": "7F14PGXPEZCJ1Fj0wC1EtzVemkD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt24577462/img"
+  },
+  "f:diadasbruxas|2019": {
+   "errada": "1wr3hBGt8oqpwJENmtXHYW40h5E.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7606636/img"
+  },
+  "f:diariodeumbanana|2010": {
+   "errada": "l2d5qlzHPwdbpjQZb0BAqms7Dqg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1196141/img"
+  },
+  "f:digamequando|2020": {
+   "errada": "jafRpwC4P67XFNb0V7Ym4Usp20T.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10648198/img"
+  },
+  "f:divertidamente2|2024": {
+   "errada": "lHKNS35r4RTa9GO72vdadMLxoiV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt22022452/img"
+  },
+  "f:divertidamente|2015": {
+   "errada": "lHKNS35r4RTa9GO72vdadMLxoiV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2096673/img"
+  },
+  "f:djapaisana|2025": {
+   "errada": "gspluUUTwGMT33rR6YietqRIjok.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt35434840/img"
+  },
+  "f:doisdesconhecidos|2025": {
+   "errada": "1Bb0qw8MwrJwHox6Rl1uyWkhnHf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37538491/img"
+  },
+  "f:doismaisdois|2021": {
+   "errada": "qjKvLv6Z2D9QWEOdnsrffguazHk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12947630/img"
+  },
+  "f:dominacao|2016": {
+   "errada": "scAdRGhBGrHYdDwC8cjsSsul18e.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3216348/img"
+  },
+  "f:domingo|2018": {
+   "errada": "p2lwzQkgAJAo6mGsbtc18yqmYSJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9025112/img"
+  },
+  "f:donnybrooklutapelaredencao|2018": {
+   "errada": "jbw7jGT9PFLJQqyoxuXLqbhQmWQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7087210/img"
+  },
+  "f:dontletthemin|2020": {
+   "errada": "jbw7jGT9PFLJQqyoxuXLqbhQmWQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10198072/img"
+  },
+  "f:dooutroladodafronteira|2016": {
+   "errada": "1z8PDr9hiM4LHmOSU26fibuSer5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4687464/img"
+  },
+  "f:dooutroladodoespelho|2020": {
+   "errada": "1z8PDr9hiM4LHmOSU26fibuSer5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5585272/img"
+  },
+  "f:dosedupla|2013": {
+   "errada": "inZWZUAOSKUHYB91ZEKrvgJufM7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1272878/img"
+  },
+  "f:downtonabbey|2019": {
+   "errada": "yr3VU1spstT79VIddR08JjJ7r0Z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6398184/img"
+  },
+  "f:draculaaultimaviagemdodemeter|2023": {
+   "errada": "bojgIXdqn5VbvO8EtQVsLXrepSb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1001520/img"
+  },
+  "f:draculaumahistoriadeamoreterno|2025": {
+   "errada": "eypGGvlpSiEpbeGkczyJCKboS4F.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31434030/img"
+  },
+  "f:drdolittle|1998": {
+   "errada": "i4xF1guNryvrUZzjosHui5vpsKc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0118998/img"
+  },
+  "f:duall": {
+   "errada": "wDEse2TQRiyfhdlusSXBdkDOQRj.jpg",
+   "certa": ""
+  },
+  "f:duasporuma|2020": {
+   "errada": "cQkHnNtdsJhpwLKchAGmnAqhLDi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7970348/img"
+  },
+  "f:dunapartedois|2024": {
+   "errada": "wWn78TMMw8yOdr5sG0Yl9v4saoA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15239678/img"
+  },
+  "f:dunki|2023": {
+   "errada": "5OFNp1wuHnph8ytCE5HWyAFTLrz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15428134/img"
+  },
+  "f:durodeatuar2|2024": {
+   "errada": "jYpk5Zun4VTWrplO3m9BHANi4S5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32094375/img"
+  },
+  "f:ecosdoalem|1999": {
+   "errada": "lI1sqGtJM3PRGVuXvCUPbqeKJGQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0164181/img"
+  },
+  "f:efeitocolateral|2002": {
+   "errada": "qozr94Nq4bJDBAWTecOBbikOJEQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0233469/img"
+  },
+  "f:eldorado|1966": {
+   "errada": "oaj2kKqOyFEo4Mj2Y12rwbjgv8u.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0061619/img"
+  },
+  "f:elementos|2023": {
+   "errada": "um5LJhvVVUWBKs0jcUCAaNHHRXt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15789038/img"
+  },
+  "f:elsotano|1949": {
+   "errada": "m7fNUusKPO6hLUEbEazLj5GywsJ.jpg",
+   "certa": ""
+  },
+  "f:embarque|2012": {
+   "errada": "nUNvLGc3QeywVlRU5LSDj8mAn43.jpg",
+   "certa": ""
+  },
+  "f:embuscaderedencao|2009": {
+   "errada": "fYdBJVjdCFG0CP4sT7TX79rkIHX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1235142/img"
+  },
+  "f:embuscadoouro|1925": {
+   "errada": "9f1tTenIreJSKAxuPpICFhrzw4d.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0015864/img"
+  },
+  "f:emfuga|2022": {
+   "errada": "1rYTtQ14rPB3KOgk5TjkUqiQFch.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13680520/img"
+  },
+  "f:emmanuelle|1974": {
+   "errada": "aUYDbpjBtn7BaRokrzSJZbByJtl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0071464/img"
+  },
+  "f:encantada|2007": {
+   "errada": "uw4AM4MBb1UgpGJeFBnshNf9LSv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0461770/img"
+  },
+  "f:encontrocomamorte|2006": {
+   "errada": "QBln6hXjtvNdNr1wrN1QHouL7N.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0454224/img"
+  },
+  "f:encontros|2021": {
+   "errada": "3BkVOKJjlXoLRlMrWDDujIudPuD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12800524/img"
+  },
+  "f:enjoytheridetheessenceofskateboarding|2024": {
+   "errada": "vIrXBZhEI1ZxMhFpuGUhngLST7i.jpg",
+   "certa": ""
+  },
+  "f:eternoamor|2004": {
+   "errada": "eypGGvlpSiEpbeGkczyJCKboS4F.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0344510/img"
+  },
+  "f:euodeioobigbroder|2014": {
+   "errada": "dnYDS04jdceKDP56gak5lntcZfA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12329706/img"
+  },
+  "f:eusouavinganca|2018": {
+   "errada": "puQ7lGc7QYwhrPknhIO3yftzCaX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5885106/img"
+  },
+  "f:evelknieveldesafioemduasrodas": {
+   "errada": "pTUmZO6ApTUaHLY75WKkR2bSx69.jpg",
+   "certa": ""
+  },
+  "f:evolucao|2001": {
+   "errada": "c7M0eV2HjmqlDXSzLQ490lzluDH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0251075/img"
+  },
+  "f:extraordinario|2017": {
+   "errada": "fKJECMy7sikWhlCu0qUJkzZbF7J.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2543472/img"
+  },
+  "f:famintos|2017": {
+   "errada": "oD8NCw26rrZQvRvQSqy4qGQXCMW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6243140/img"
+  },
+  "f:fantasia2000|2000": {
+   "errada": "hKg8Zpm4fMOy7KmrBHdo4YCT5dS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0120910/img"
+  },
+  "f:fantasia|1940": {
+   "errada": "hKg8Zpm4fMOy7KmrBHdo4YCT5dS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0032455/img"
+  },
+  "f:feitico|2020": {
+   "errada": "rhiOgetrHuYAIJkGjReCDkbEBJ5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10736580/img"
+  },
+  "f:filhadomal|2012": {
+   "errada": "qtvpMHII28hudBSOfxEcq9kg95J.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1560985/img"
+  },
+  "f:filhas|2024": {
+   "errada": "qtvpMHII28hudBSOfxEcq9kg95J.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12336480/img"
+  },
+  "f:filmandocasablanca": {
+   "errada": "l0togYQtxvwuLkdbC314s6CN2Cp.jpg",
+   "certa": ""
+  },
+  "f:flow|2024": {
+   "errada": "wWn78TMMw8yOdr5sG0Yl9v4saoA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4772188/img"
+  },
+  "f:forcabrutapunicao|2024": {
+   "errada": "fd9cQmvXFfrIKDZYovFZQg0Q1x7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27811040/img"
+  },
+  "f:forcabruta|2022": {
+   "errada": "fd9cQmvXFfrIKDZYovFZQg0Q1x7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15838850/img"
+  },
+  "f:forrestgumpocontadordehistorias|1994": {
+   "errada": "d74WpIsH8379TIL4wUxDneRCYv2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0109830/img"
+  },
+  "f:fritadapablomarcal": {
+   "errada": "ik6jrK2gt2lFLzcq6lyLEmu9KRg.jpg",
+   "certa": ""
+  },
+  "f:fromtheashesthepit": {
+   "errada": "tURYBXokwJf4ROrNTc8W3YGLait.jpg",
+   "certa": ""
+  },
+  "f:fugindodopassado|1998": {
+   "errada": "7uRmvy5PIe6FysvbxxvVBfU7ffP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0119594/img"
+  },
+  "f:fujadaluz|2021": {
+   "errada": "7uRmvy5PIe6FysvbxxvVBfU7ffP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13141936/img"
+  },
+  "f:ganar|1993": {
+   "errada": "aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg",
+   "certa": ""
+  },
+  "f:ganguesdenovayork|2002": {
+   "errada": "9MSUfsUmOFP0v4HFn1k0faZkH25.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0217505/img"
+  },
+  "f:generationikea|2023": {
+   "errada": "l3pI4Nbe9vRC2cd7WsHtiMGZW0T.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21955024/img"
+  },
+  "f:genesis|1998": {
+   "errada": "uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0165297/img"
+  },
+  "f:gentegrande1": {
+   "errada": "tkr7K8Y0xV1oIzmyA10JZvR78Ku.jpg",
+   "certa": ""
+  },
+  "f:gerda|2021": {
+   "errada": "ghd6tDRCQsK2Y5L3dFt3OzQCrEO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12056978/img"
+  },
+  "f:gigoloporacidente|1999": {
+   "errada": "uJMMXK7Jqfrce8hPxr30XOvXjXQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0205000/img"
+  },
+  "f:gijoeretaliacao|2013": {
+   "errada": "pMDcTdeuAtCPJKee8YdOP7Y8ElT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1583421/img"
+  },
+  "f:grandfinale|2024": {
+   "errada": "yr3VU1spstT79VIddR08JjJ7r0Z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27581865/img"
+  },
+  "f:greennight|2023": {
+   "errada": "nKbqTGE6gMgL50zBAdANO1lYZIM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26425693/img"
+  },
+  "f:guardioesdagalaxiavol2|2017": {
+   "errada": "i2UpjQ5CI9STnyv1UZitM6QBqwv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3896198/img"
+  },
+  "f:guardioesdagalaxia|2014": {
+   "errada": "i2UpjQ5CI9STnyv1UZitM6QBqwv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2015381/img"
+  },
+  "f:hacker|2015": {
+   "errada": "6zHdhfnreagE3Bv6n7BXtC8gk6r.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2717822/img"
+  },
+  "f:hereafter|2010": {
+   "errada": "uKJx2O6a8H77Gb7eXtSvbOeJnNu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1212419/img"
+  },
+  "f:hojeconsertamosomundo": {
+   "errada": "hK7s0dsNLGyEFokHyvyyTj1KCYL.jpg",
+   "certa": ""
+  },
+  "f:homebound|2025": {
+   "errada": "xx3s9HORABYz3F3ZVPtomSANpYu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26733325/img"
+  },
+  "f:homemformigaeavespaquantumania|2023": {
+   "errada": "qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10954600/img"
+  },
+  "f:homemformigaeavespa|2018": {
+   "errada": "qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5095030/img"
+  },
+  "f:honeyland|2019": {
+   "errada": "61CZ4JxyaI462sFfLPhtyzRg4vv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8991268/img"
+  },
+  "f:horaerrada|2025": {
+   "errada": "hTNAKGnqi8v4FRPEjm9Wl5S5yMz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt30235784/img"
+  },
+  "f:huzdesenhandoavida|2026": {
+   "errada": "rZv3aUkNngyZeiCgAjOEF5n0tve.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39775038/img"
+  },
+  "f:imetagirl|2020": {
+   "errada": "1iafCMS7cZ1mbZIMznPu3xqXeOI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9731360/img"
+  },
+  "f:implacavel|2019": {
+   "errada": "1w01rEQRYvIoSs5Is9cQDJhiUel.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8836988/img"
+  },
+  "f:indecente|2022": {
+   "errada": "lprpE4mfo0Fek6Gk88NQ5LSIhqT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13978306/img"
+  },
+  "f:infernosangrento|2020": {
+   "errada": "mqNwRG6UtCpESP6wnr1OUUyo9hR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9772374/img"
+  },
+  "f:infiltrado|2023": {
+   "errada": "rNz8wy63GAabztAUkO4xMGk3upx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14791590/img"
+  },
+  "f:influencia|2019": {
+   "errada": "dKp87mqKqNygSNiQH4pMfIFAcyJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4008566/img"
+  },
+  "f:instadocsjanedoecontracornell|2001": {
+   "errada": "eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0288073/img"
+  },
+  "f:invasaoalienigena|2017": {
+   "errada": "k4PqKV5M9lIxrFreEIRmo3f5WEd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5669936/img"
+  },
+  "f:invasaozumbi|2016": {
+   "errada": "QqHtwk0oHYed26zra9WGQGyBSm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5700672/img"
+  },
+  "f:invasao|2018": {
+   "errada": "QqHtwk0oHYed26zra9WGQGyBSm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7137846/img"
+  },
+  "f:irmaourso1": {
+   "errada": "lYy5EBxl8cwpyejcy85LgSdf34m.jpg",
+   "certa": ""
+  },
+  "f:ivan|1932": {
+   "errada": "Asn6iForPqCA6GiLcxLcqZiZ68X.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0023071/img"
+  },
+  "f:ivyebean|2022": {
+   "errada": "33rar2W6gp0ErhHxFMYzQkbqFpD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13926132/img"
+  },
+  "f:jaat|2025": {
+   "errada": "fQwtAKGz8OxPrwamqhv7vlX5WJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32223398/img"
+  },
+  "f:jigra|2024": {
+   "errada": "kkOu8gVgkbuSEPDQi0BGCl3rVTI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26733317/img"
+  },
+  "f:joana|1968": {
+   "errada": "Asn6iForPqCA6GiLcxLcqZiZ68X.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0063157/img"
+  },
+  "f:jogododestino|2023": {
+   "errada": "pZFUo4exLI3WuOaMhlj9plRdOta.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt20215670/img"
+  },
+  "f:jogosmortaisii|2005": {
+   "errada": "8LOtN2XDwAOB6xsjOhE1gi62XWg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0432348/img"
+  },
+  "f:jogosvorazes|2012": {
+   "errada": "m1lky5ftnhLRpkoYWKssH8qvlRU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1392170/img"
+  },
+  "f:jumanjibemvindoaselva|2017": {
+   "errada": "uT1pHr90KqQGMucv7YgyPdxhMiC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2283362/img"
+  },
+  "f:juntosnovamente|2020": {
+   "errada": "pUq0VtmlyAm9pFvoKWPBieEOcU8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8385384/img"
+  },
+  "f:juntosnovamente|2021": {
+   "errada": "pUq0VtmlyAm9pFvoKWPBieEOcU8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8385384/img"
+  },
+  "f:juntosparasempre|2017": {
+   "errada": "1cQQY3UzpQOodoa71yej3elNkqF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1753383/img"
+  },
+  "f:jurassicworld|2015": {
+   "errada": "zuEC2i3I2P7QIcLoUJNBwqRYO4S.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0369610/img"
+  },
+  "f:karatekid|2010": {
+   "errada": "gnuSSOVBVWlKL8dFEGKRoOiiKTS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1155076/img"
+  },
+  "f:killer|1994": {
+   "errada": "xYlBOIJOwUdgeSHDwk40RGSxSK5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0110259/img"
+  },
+  "f:knivesout|2019": {
+   "errada": "zQJcENHbZUpLQ8RKYt9wTzcXCwv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8946378/img"
+  },
+  "f:koma|2019": {
+   "errada": "45AhARdSylYfml2Vkq2UFuafXty.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6087226/img"
+  },
+  "f:krwawetrofeum": {
+   "errada": "4dpEIgAonNKqFDSuts71ErDZC9J.jpg",
+   "certa": ""
+  },
+  "f:l2024|2024": {
+   "errada": "rhDFdTvuF7Rhi0Sa26mcIkIHE1N.jpg",
+   "certa": ""
+  },
+  "f:lacaptura|2026": {
+   "errada": "pKgzdwNqFPKJNcibY37klP6ySqE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39390497/img"
+  },
+  "f:leonard|2002": {
+   "errada": "V3tt7bdqsKUj6vXeZK1E7VK8EW.jpg",
+   "certa": ""
+  },
+  "f:ligadajusticasombriaguerradeapokolips|2020": {
+   "errada": "vskdMrZjpNO4iOO3DvKG3iEzvVn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11079148/img"
+  },
+  "f:lobisomens|2024": {
+   "errada": "uBDVCOmPK3ETFereVgo6WGymxjZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt29195603/img"
+  },
+  "f:lolita|1962": {
+   "errada": "fABjUtQdvRpjqdw1UYJmmlnpCtz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0056193/img"
+  },
+  "f:lolita|1997": {
+   "errada": "fABjUtQdvRpjqdw1UYJmmlnpCtz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0119558/img"
+  },
+  "f:loucoporvoce|2000": {
+   "errada": "l9rWQkr58PNOjYjhgZ6VoXT9tQt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0186975/img"
+  },
+  "f:lutapelafe|2019": {
+   "errada": "hgbPZfE7kIB8QXppksiexuZKoE2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9075778/img"
+  },
+  "f:l|2012": {
+   "errada": "mnm2lbuQxkRJhg135Jwb5dicJVZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2095684/img"
+  },
+  "f:maboroshi|2023": {
+   "errada": "d9nBoowhjiiYc4FBNtQkPY7c11H.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14935892/img"
+  },
+  "f:mainfluencia|2025": {
+   "errada": "dKp87mqKqNygSNiQH4pMfIFAcyJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt23558084/img"
+  },
+  "f:maislucrativo": {
+   "errada": "aHL7unZQgSFKn6TFhEV7oPzpjge.jpg",
+   "certa": ""
+  },
+  "f:males|2024": {
+   "errada": "cIOpnXEil7KyVlEAd4aqdGXBz3e.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33193568/img"
+  },
+  "f:manofwar|2026": {
+   "errada": "zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt34584846/img"
+  },
+  "f:matanca|2019": {
+   "errada": "ciEZWh4fkq394ToQBr91UDUK45O.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11568362/img"
+  },
+  "f:mecanicadassombras|2016": {
+   "errada": "1fvGVddff72w8r5v08rMzmMuX2n.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5231916/img"
+  },
+  "f:megatubarao2|2023": {
+   "errada": "x3uhIodq56mlGBwpDTZ52trGb35.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9224104/img"
+  },
+  "f:megatubarao|2018": {
+   "errada": "x3uhIodq56mlGBwpDTZ52trGb35.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4779682/img"
+  },
+  "f:meiyazhagan|2024": {
+   "errada": "ypwq2GDMuB50tCTHTETwgixSy5V.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26758372/img"
+  },
+  "f:melhoresamigos|2016": {
+   "errada": "cBOe0SDdIT92MKFg6i3zTiPkHIc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4919484/img"
+  },
+  "f:meninadosolhos|2004": {
+   "errada": "c4Be1Ph4t3xo33tH2Ve0gdjhYHl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0300051/img"
+  },
+  "f:meuamigo|2020": {
+   "errada": "23KKTxDg6rxZVc66bloQQdPSr29.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14680708/img"
+  },
+  "f:meumalvadofavorito|2010": {
+   "errada": "s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1323594/img"
+  },
+  "f:meupai|2020": {
+   "errada": "htsK4pcE3k7EtFRgEnoOujXDV1F.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10272386/img"
+  },
+  "f:meuqueridogolpista|1991": {
+   "errada": "eAW1W0fDfrp7OCFwje8apMFtvMM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0103015/img"
+  },
+  "f:meutrabalhoeumparto|2009": {
+   "errada": "8H82OZ0JFuFQqFFzxtmiSE1dI58.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1231287/img"
+  },
+  "f:meuultimodesejo|2005": {
+   "errada": "eAW1W0fDfrp7OCFwje8apMFtvMM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0452660/img"
+  },
+  "f:minhaescolaesquisita|2025": {
+   "errada": "y0rRAxg4WBC91IKRAaGckQysrG0.jpg",
+   "certa": ""
+  },
+  "f:minhamaeeumapeca|2013": {
+   "errada": "eDApDWU6r9zxk9MZLc6rfnBb3vu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2464018/img"
+  },
+  "f:minhamorte|2020": {
+   "errada": "n2S4AMsZG7PZmSLgDhPCKk5VakT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1830643/img"
+  },
+  "f:minhavidapormim|2003": {
+   "errada": "aHL7unZQgSFKn6TFhEV7oPzpjge.jpg",
+   "certa": ""
+  },
+  "f:missaoextrema|2021": {
+   "errada": "hWhH3rD0rzh9L1S9FMeHZkiChU9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11297214/img"
+  },
+  "f:missaorefugio|2026": {
+   "errada": "hSvhZRkbYD9crC4nqy8uCk9EdFH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32357218/img"
+  },
+  "f:missaoresgate|2021": {
+   "errada": "ubTSiHBDqxokwAFTgmReY79XCw1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3758814/img"
+  },
+  "f:morandocomasogra|2021": {
+   "errada": "9rKQrU9vNnYUaQPXHGjAFjespVV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9665786/img"
+  },
+  "f:morte|2002": {
+   "errada": "1CgmX7TLTYi1q79r2iGIe3yPmg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0340251/img"
+  },
+  "f:moxiequandoasgarotasvaoaluta|2021": {
+   "errada": "odxiLTEkI7QacNcEpajJbXKzZPT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6432466/img"
+  },
+  "f:mudo|2018": {
+   "errada": "skM2u0a6P8c4pDERYK2y2iNst5l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1464763/img"
+  },
+  "f:muitolouca|2018": {
+   "errada": "zcCZ7LaN6Ly20Tu6Hdw44RRiBEI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7177720/img"
+  },
+  "f:mundoestranho|2022": {
+   "errada": "g6zcll9bcAmoVNiMxt4wmVwTl5f.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10298840/img"
+  },
+  "f:mybestscene|2025": {
+   "errada": "cUKcTFW9ScAPqDRfIAtwsF5N6iI.jpg",
+   "certa": ""
+  },
+  "f:myheartpuppy|2023": {
+   "errada": "cBOe0SDdIT92MKFg6i3zTiPkHIc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt24218390/img"
+  },
+  "f:nadaeimpossivel|2022": {
+   "errada": "i7vf2ByJw8V7FLQNc2HYxHTNned.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15132916/img"
+  },
+  "f:nannymcpheeababaencantada|2005": {
+   "errada": "eUMsZbnhquxIpr7lV5w78P2P7CH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0396752/img"
+  },
+  "f:naoolhe|2018": {
+   "errada": "eyOw2kAOad2MNVsjMFmfzavB51h.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5834760/img"
+  },
+  "f:naovolteparacasa|2020": {
+   "errada": "yFQvabvW8dcnnRnTU5vFOwcmEXP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8429394/img"
+  },
+  "f:nao|2012": {
+   "errada": "lapUdWQkuMvrTLHj6f1eMP9YtAy.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2059255/img"
+  },
+  "f:nasasasdapanam|2020": {
+   "errada": "4IMDVGcQWp0qDeWtActGw0PGXCP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14361086/img"
+  },
+  "f:naselva|2017": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3758172/img"
+  },
+  "f:nasolidaodanoite|2020": {
+   "errada": "9bZc7kigr1L9UDlDBELH0OXvC42.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12567088/img"
+  },
+  "f:nasprofundezas|2022": {
+   "errada": "gYWT6sqZ5eDH5n8sqY6qrIZsHqE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11005128/img"
+  },
+  "f:nastrevas|2018": {
+   "errada": "sKlU0SQB7QpdJxfGEC44Roupbpe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6832388/img"
+  },
+  "f:natalparasempre|2018": {
+   "errada": "w9JKc9hmB5AsNtINi6BvLYUhH61.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9212666/img"
+  },
+  "f:nestelugarcinzento": {
+   "errada": "tU4U3FR7WoDWphFakkIuiktOb99.jpg",
+   "certa": ""
+  },
+  "f:nezha2orenascerdaalma|2025": {
+   "errada": "wJnb4ikygiVuYLuvj4b4Jpvudn1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt34956443/img"
+  },
+  "f:nezha|2019": {
+   "errada": "wJnb4ikygiVuYLuvj4b4Jpvudn1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10627720/img"
+  },
+  "f:ninja3adominacao|1984": {
+   "errada": "scAdRGhBGrHYdDwC8cjsSsul18e.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0087805/img"
+  },
+  "f:noe|2014": {
+   "errada": "tsJk5a0Az90IZMT0MkvAOkJxzqy.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1959490/img"
+  },
+  "f:nolimitedoamanha|2014": {
+   "errada": "ibubeKZuo4ZI2Zu2Dm2s0gmMvuk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1631867/img"
+  },
+  "f:nolimite|1997": {
+   "errada": "ibubeKZuo4ZI2Zu2Dm2s0gmMvuk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0119051/img"
+  },
+  "f:nossoultimoverao|2019": {
+   "errada": "AqFUYtRJimLwDg5RwQnjYE8Tflo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7957694/img"
+  },
+  "f:nossoverao|2020": {
+   "errada": "AqFUYtRJimLwDg5RwQnjYE8Tflo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10042590/img"
+  },
+  "f:novecancoes|2004": {
+   "errada": "kqUhqsiPdJBh0L21OjmuBzdl9OC.jpg",
+   "certa": ""
+  },
+  "f:novomundo|2013": {
+   "errada": "5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2625030/img"
+  },
+  "f:nuncadepoisdoanoitecer|1987": {
+   "errada": "c8sjcRU5oXPIGxKB00Iw0ZASNVP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0093605/img"
+  },
+  "f:o2|2024": {
+   "errada": "wJnb4ikygiVuYLuvj4b4Jpvudn1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15427934/img"
+  },
+  "f:oalvo|1993": {
+   "errada": "6lX4ueVaWLNYF3Y3oRdz8unDI3q.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0107076/img"
+  },
+  "f:oapocalipse|2014": {
+   "errada": "3C9xnn1OFAeKl3862jBlx5cU8GA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2467046/img"
+  },
+  "f:oataque|2013": {
+   "errada": "3ujIQNdwWpKOqEGIrtCWUTwW8ux.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2334879/img"
+  },
+  "f:obanqueiro|2020": {
+   "errada": "AqkD9kVLULmbMdeCJKktriaUnC1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6285944/img"
+  },
+  "f:obloqueio|2022": {
+   "errada": "rTE4Dd4qU3Zabto5CkltlwYRSuZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21264924/img"
+  },
+  "f:obomsamaritano|1948": {
+   "errada": "1W2Ocbj7UN89XbuecWvS4awmHpu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0040395/img"
+  },
+  "f:observador|2022": {
+   "errada": "bOFs0xHCOSTvIUYL0LDd5qcuuDB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12004038/img"
+  },
+  "f:ocantodasereia|2017": {
+   "errada": "vKdZchcJoXtvz7LCoM1bj65zgRC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4286432/img"
+  },
+  "f:oceunaopodeesperar|2010": {
+   "errada": "dQcUWfX9Wuj91mYd7YLkcevbp1d.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0970926/img"
+  },
+  "f:oceupodeesperar|1978": {
+   "errada": "dQcUWfX9Wuj91mYd7YLkcevbp1d.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0077663/img"
+  },
+  "f:ocirculo|2017": {
+   "errada": "qo7MKvaaow436wqwYlPbq5zNhqM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4287320/img"
+  },
+  "f:ocolecionadordecorpos1": {
+   "errada": "gXSYeYlbx3XYHi9zeZdvjEKatTZ.jpg",
+   "certa": ""
+  },
+  "f:ocomitededeus": {
+   "errada": "j4RVAtM99Q4gJX7xrp6rVzOZCzA.jpg",
+   "certa": ""
+  },
+  "f:oconde|2023": {
+   "errada": "zpg7yCvUVhFZUzSnI8qETAUhCt3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21113540/img"
+  },
+  "f:ocontodenataldosmuppets|1992": {
+   "errada": "19cvLHClTd0lbxjt7NKPoR9N6v3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0104940/img"
+  },
+  "f:oconto|2018": {
+   "errada": "19cvLHClTd0lbxjt7NKPoR9N6v3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4015500/img"
+  },
+  "f:ocontraataque|2021": {
+   "errada": "3ujIQNdwWpKOqEGIrtCWUTwW8ux.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13784650/img"
+  },
+  "f:oconvidado|2018": {
+   "errada": "3ujIQNdwWpKOqEGIrtCWUTwW8ux.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7645780/img"
+  },
+  "f:ocoro|2014": {
+   "errada": "AmdzJd8Z37Q85FtPiwhBwXC2IJr.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3302706/img"
+  },
+  "f:oculpadoentrenos|2020": {
+   "errada": "tPq8xqhsTYZzUGwMKuksa0eyeGZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10276160/img"
+  },
+  "f:odesfiledenatal|1934": {
+   "errada": "1uOomfFceVWkRkSwyR1MDLhiYNx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0153223/img"
+  },
+  "f:odiariodaprincesa|2001": {
+   "errada": "7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0247638/img"
+  },
+  "f:odragao|1995": {
+   "errada": "vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0112750/img"
+  },
+  "f:oencontro|2003": {
+   "errada": "1SIlV2p8355FAuKTGje9ZgtXujN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0294594/img"
+  },
+  "f:oestagio|2019": {
+   "errada": "boefNT9mmIP7giAc76XJb0fpxRj.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9612982/img"
+  },
+  "f:oestrangeiro|2017": {
+   "errada": "ArCOJVC5fYvmsxEyzoxvgugJnon.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1615160/img"
+  },
+  "f:ofantasticomundodeblaze|2022": {
+   "errada": "fiSl0GGv9eva8vGl8xnTAkEk8ju.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11018264/img"
+  },
+  "f:oforadalei|2021": {
+   "errada": "7qhPffMpzmXQKcShsnlf0aln1ej.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4827896/img"
+  },
+  "f:ogangster|2007": {
+   "errada": "nLNKX18xxW6RpkARYrmxDZvuB8r.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0765429/img"
+  },
+  "f:ohomemsemmedo|2022": {
+   "errada": "u7QQcaN5APrBeL79BkC72TGzZWE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7875666/img"
+  },
+  "f:oinesperadoacontece|2023": {
+   "errada": "rpx5ovQiayGfAi9DmrjMLbzdapi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11620708/img"
+  },
+  "f:oinstitutodemagica|2020": {
+   "errada": "jN0qy0kzynK1PhQt03nfdg9v23F.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3979300/img"
+  },
+  "f:ojogodoassassino|2024": {
+   "errada": "pPmxLP2eMJEFiY7KZ3WkSFQ1b20.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0327785/img"
+  },
+  "f:ojuiz|1995": {
+   "errada": "3C9xnn1OFAeKl3862jBlx5cU8GA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0113492/img"
+  },
+  "f:olagodamorte|2000": {
+   "errada": "zVdOTQ7ioVKhIwEMxILfqTbqzsq.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0199389/img"
+  },
+  "f:oldboy|2003": {
+   "errada": "vLbmmqa3Ys03biY6kkzMEHdIGBD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0364569/img"
+  },
+  "f:olegadodograndemestre|2018": {
+   "errada": "9WdJnxWmEHXctz0wZLtVyQ9N4ZC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7262882/img"
+  },
+  "f:olegionario|1990": {
+   "errada": "wstr4JUXrNKxOShC8203odHohu0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0100029/img"
+  },
+  "f:olhosbrilhantes|1934": {
+   "errada": "75N4rVhyIsw2qQqYSnoxWaw3GBE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0024914/img"
+  },
+  "f:oliveresuaturma|1988": {
+   "errada": "AqjEHCoGou8QjY5Yh9JyQ57ut9Z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0095776/img"
+  },
+  "f:omalquenaosepodever|2023": {
+   "errada": "cfEsxQUoJTAk9rwg6A58s7m7bjn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13304086/img"
+  },
+  "f:omaquinista|2004": {
+   "errada": "aaLmU8t6gxF44DhNgr5SpRGVE3P.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0361862/img"
+  },
+  "f:omestre|2012": {
+   "errada": "xUddC5HTjMWmClD007QBWR0BLHY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1560747/img"
+  },
+  "f:omisteriodolago|1996": {
+   "errada": "pvljuudKCx99ILd4fFAgU5tXv8U.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0113682/img"
+  },
+  "f:ondadechoque2|2017": {
+   "errada": "oMtnpQWp8yVZMxbntdEBGFYf4SK.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5847286/img"
+  },
+  "f:onegociador|1998": {
+   "errada": "grGoqx51yAvbBMt723FAtIxDfWo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0120768/img"
+  },
+  "f:onoivodaminhaamiga|2020": {
+   "errada": "2ZqBcpueADR7HJsPkbDLngAE8d3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9519642/img"
+  },
+  "f:opassado|2013": {
+   "errada": "yEDegnyXrIDoTKCWHvqCuOhzgOB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2404461/img"
+  },
+  "f:opassageiro|2018": {
+   "errada": "2deqSt3Z3OXgBfLvUn9jASrKa1c.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1590193/img"
+  },
+  "f:openday|2019": {
+   "errada": "lcjQ3b8LS464bl36Br9HXni6Y0c.jpg",
+   "certa": ""
+  },
+  "f:opequenoprincipe|2015": {
+   "errada": "AeWqkAp2bAZEoj1GGd2jLc6R0LD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1754656/img"
+  },
+  "f:operacaoderisco|2023": {
+   "errada": "fLxXvMcpsK8fGKguP3wZ7Urb2ao.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27635178/img"
+  },
+  "f:operegrino|1923": {
+   "errada": "6qDIG0G0ARjgej8pOoazZqzi3Uz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0014358/img"
+  },
+  "f:opiorjogadordegolfedomundo": {
+   "errada": "6bcrhJQLoLNsYX4UGTOMQkCiACA.jpg",
+   "certa": ""
+  },
+  "f:oplanetadosmacacos|1968": {
+   "errada": "hBGnLm2A1TapONoPo7QrMpj2B6B.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0063442/img"
+  },
+  "f:opoderosochefinho2negociosdafamilia|2021": {
+   "errada": "olnWkuNwCDHPYTkLKktUnFLyHFg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6932874/img"
+  },
+  "f:opoderosochefinho|2017": {
+   "errada": "olnWkuNwCDHPYTkLKktUnFLyHFg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3874544/img"
+  },
+  "f:opredador|2018": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3829266/img"
+  },
+  "f:oprimeiropasso|2015": {
+   "errada": "hlWOAWRKSno6UxaE0IXDFVvmzTf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4237208/img"
+  },
+  "f:oprofessor|1995": {
+   "errada": "ljv0GaDP1BDt8HbxTMlU6ylnoaJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0113862/img"
+  },
+  "f:oreganoerock|2006": {
+   "errada": "a5PPcTeRdlV5VfvtoTlVR1EC8dG.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0356201/img"
+  },
+  "f:orei|2019": {
+   "errada": "aDx49ejZlYewu89zn16JN7pMFeP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7984766/img"
+  },
+  "f:orelatoriodepilecki": {
+   "errada": "4L3KEAR1XcpdrXMtAmHaVGhCDXb.jpg",
+   "certa": ""
+  },
+  "f:oretrato|2023": {
+   "errada": "xTKGPSb9Hsj6IDarlXw89q7cPcA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt18115780/img"
+  },
+  "f:oroacidadeperdida|2022": {
+   "errada": "5L8ni4ll8ZwYknpiocPgiapqbUt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13320622/img"
+  },
+  "f:oro|2017": {
+   "errada": "5L8ni4ll8ZwYknpiocPgiapqbUt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5162658/img"
+  },
+  "f:osaldaterra|2014": {
+   "errada": "6e4AxyAHSSgnBH0ns35RdyzZG97.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3674140/img"
+  },
+  "f:osamantes|1958": {
+   "errada": "t8KCMc40E4A9m8AsUkr9D9wUgjE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0052556/img"
+  },
+  "f:osanto|1997": {
+   "errada": "jZXUktfFwCT6zrz830SmupHClsV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0120053/img"
+  },
+  "f:oscarasmalvados|2022": {
+   "errada": "dbpNAldCtWjotI4vEiphPrz8DJh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8115900/img"
+  },
+  "f:osequestrodometro|1974": {
+   "errada": "bFU7CYHAaiOYN7nLCRgw60fIkJR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0072251/img"
+  },
+  "f:osguerreirosdofuturo|1987": {
+   "errada": "yprvCrZcdWNvoGmhkEy93l5NRDW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0289596/img"
+  },
+  "f:osheroisdaferrovia|2017": {
+   "errada": "8ONtcNySNiAogcZWODCCGB1R6ZB.jpg",
+   "certa": ""
+  },
+  "f:osirmaoscaradepau|1980": {
+   "errada": "nCoY8UK2x4DWpICipL40Hg4cDmO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0080455/img"
+  },
+  "f:osom|2017": {
+   "errada": "kzbKcWmge20gbD1hnsUVILHRvsv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4669278/img"
+  },
+  "f:ospingunsdopapai": {
+   "errada": "8huDkXAamso5ea36w8JqcA7qNIt.jpg",
+   "certa": ""
+  },
+  "f:osquebranozes|2024": {
+   "errada": "qQziRQeYUIc9I3lVEcdwQJGy5dS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt30144381/img"
+  },
+  "f:osrosesatequeamorteossepare|2025": {
+   "errada": "JJOQF1c90qs35YNE3QLhBQQJJe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31973693/img"
+  },
+  "f:ossmurfs|2011": {
+   "errada": "52p2PtBAebB0HwvfY5YIowT7sFI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0472181/img"
+  },
+  "f:otanque|2023": {
+   "errada": "vzmIilvyxhhS5mOtUNBbEaAA9dQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14687418/img"
+  },
+  "f:otradutor|2018": {
+   "errada": "23tuePH2zkuRXqzWp3yrmWyF5NQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4488744/img"
+  },
+  "f:otrolldamontanha|2022": {
+   "errada": "4WOmwPpQ2NeACRm2FMDnVhevb7G.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11116912/img"
+  },
+  "f:otunel|2011": {
+   "errada": "g5dnzmXp65vpMrTtbHUwf8eXKM8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1735485/img"
+  },
+  "f:oultimodragao|1985": {
+   "errada": "w3fnXZoHK9aFuvC9566SAtZuhAp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0089461/img"
+  },
+  "f:oultimohomem|1924": {
+   "errada": "mPnU3yKuZpmLjkVXGplhkpX31LY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0015064/img"
+  },
+  "f:oultimosol|2021": {
+   "errada": "iHdKtUUnZu0pAprpkr1Wdw7DlJr.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14827236/img"
+  },
+  "f:oultimotrem|2008": {
+   "errada": "j2LYeG2Dsb6aETdhZtvGDVC772J.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0805570/img"
+  },
+  "f:ovagabundo|1951": {
+   "errada": "qKBA03V9LvfpvcNfUgAwdydRSA1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0043306/img"
+  },
+  "f:ovoodafenixv2": {
+   "errada": "fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg",
+   "certa": ""
+  },
+  "f:paiefilha|1949": {
+   "errada": "eoUcppppVNj8BkgBDkZTv82x3tx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0041154/img"
+  },
+  "f:paixaodecristodenovajerusalem": {
+   "errada": "aWvE2QfjyRMQVUPiiiU0CLVO8xL.jpg",
+   "certa": ""
+  },
+  "f:palavraencantada|2008": {
+   "errada": "s2lS5pi8toAK9abaXn9USIApJCv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1312241/img"
+  },
+  "f:palhacos|1936": {
+   "errada": "a5PPcTeRdlV5VfvtoTlVR1EC8dG.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0027450/img"
+  },
+  "f:panico2|1997": {
+   "errada": "4Ra0ejDcncJTZJfHOVRV2bm4DMd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0120082/img"
+  },
+  "f:panico3|2000": {
+   "errada": "nFpU0naw8VeaaoWhXRla05WjyTm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0134084/img"
+  },
+  "f:paniconafloresta2|2007": {
+   "errada": "4Ra0ejDcncJTZJfHOVRV2bm4DMd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0857295/img"
+  },
+  "f:paniconolago|1999": {
+   "errada": "pms0w4qAQ0roWzd8T1AcKtZHpEz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0139414/img"
+  },
+  "f:paranoia|2007": {
+   "errada": "q4EsAk0IeIaNe9tpGPCe86t3YZ7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0486822/img"
+  },
+  "f:paranoriasthelostfilesofdrromanoski|2025": {
+   "errada": "cUKcTFW9ScAPqDRfIAtwsF5N6iI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt38607229/img"
+  },
+  "f:paraoquederevier|2013": {
+   "errada": "7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1545754/img"
+  },
+  "f:parte1|2014": {
+   "errada": "tPZcFDAaWYBdUtTbwRv7hJxWCRs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1951265/img"
+  },
+  "f:paternidade|2021": {
+   "errada": "joeII71XIntnoevbG7F6o5y1wg1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4733624/img"
+  },
+  "f:pepe|1960": {
+   "errada": "uIgwLgltdbJtJHwkemdl32w27Ye.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0054172/img"
+  },
+  "f:pequenamae|1980": {
+   "errada": "d2wft3qQX1fCqPTUdujwxhj9S23.jpg",
+   "certa": ""
+  },
+  "f:perdasedanos|1992": {
+   "errada": "1oNRdWY4qU8bN4yGwnoxt6MTliK.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0104237/img"
+  },
+  "f:perdidopracachorro|2008": {
+   "errada": "czTdyOQmxRmziru9e4ZElHM7rhB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1014775/img"
+  },
+  "f:perfeitaeamae1": {
+   "errada": "d45rHJsby26TSakc5ahkdmE72YH.jpg",
+   "certa": ""
+  },
+  "f:perigonorecife|2022": {
+   "errada": "uPaaVN3E7uL46nt7jDQFBLt7MZF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12735282/img"
+  },
+  "f:perigoproximo|2016": {
+   "errada": "sfRJ6xtfaT1uUWA4YsxU3hGFJbQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4443658/img"
+  },
+  "f:peronomucho|2025": {
+   "errada": "uPaaVN3E7uL46nt7jDQFBLt7MZF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37457638/img"
+  },
+  "f:pesadelo|2015": {
+   "errada": "sfRJ6xtfaT1uUWA4YsxU3hGFJbQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3317522/img"
+  },
+  "f:petsavidasecretadosbichos2|2019": {
+   "errada": "lLfEOjuzNK7c8c0PpQL3UDZRde0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5113040/img"
+  },
+  "f:petsavidasecretadosbichos|2016": {
+   "errada": "lLfEOjuzNK7c8c0PpQL3UDZRde0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2709768/img"
+  },
+  "f:petsematary|1989": {
+   "errada": "7PQD7f5vGYlk79JipIMGUaBQOgA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0098084/img"
+  },
+  "f:petta|2019": {
+   "errada": "5p0wQ24CWJ4rBxcJtBNs0uc4ech.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8959820/img"
+  },
+  "f:planetadosmacacosoconfronto|2014": {
+   "errada": "4vLhF6R3lmhTjTVUdK4gI1s5a8v.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2103281/img"
+  },
+  "f:planetadosmacacosoreinado|2024": {
+   "errada": "hBGnLm2A1TapONoPo7QrMpj2B6B.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11389872/img"
+  },
+  "f:planetadosmacacos|2001": {
+   "errada": "n336SuXSxpQkrzWJbSAeWFcKWy4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0133152/img"
+  },
+  "f:possedopresidentelula": {
+   "errada": "jY2o0TPvATZ1bIpP8UUEPJvVrkP.jpg",
+   "certa": ""
+  },
+  "f:possessao|2012": {
+   "errada": "9mNSRW05Y80iS9HdwvP5SIq4oL5.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0431021/img"
+  },
+  "f:postumo|2014": {
+   "errada": "xxMltz3kizRdQbnZznGEuF16cik.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2463154/img"
+  },
+  "f:powerrangers|2017": {
+   "errada": "2cwqXv7yGZH1csl8xshmaJurNZM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3717490/img"
+  },
+  "f:power|2020": {
+   "errada": "5nYbyTa3w8Ijid53exglHX25A3x.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7550000/img"
+  },
+  "f:predadores|2010": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1424381/img"
+  },
+  "f:pregadorenohorarionobre|1996": {
+   "errada": "2DhObi3tET5JtvGP1BwvXdbkQv2.jpg",
+   "certa": ""
+  },
+  "f:presaaodestino|1940": {
+   "errada": "aHL7unZQgSFKn6TFhEV7oPzpjge.jpg",
+   "certa": ""
+  },
+  "f:presa|2024": {
+   "errada": "2JfZejAw4wZtI7sJDBnLkrjvzlN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27682129/img"
+  },
+  "f:presenca|2024": {
+   "errada": "82qGoDfjSqYjwSAfeforpgku0IH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28249919/img"
+  },
+  "f:presosnogelo1": {
+   "errada": "mPXAjDpPmqt4I6xaKridg0zZ5mR.jpg",
+   "certa": ""
+  },
+  "f:primitivo|2007": {
+   "errada": "90Ck5KYjfiyM7fyJPx7y5qZfYGm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0772193/img"
+  },
+  "f:professor|2019": {
+   "errada": "9Mk4VMhOnRa6lTMNcJ7lpxbRsrr.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7281538/img"
+  },
+  "f:proximity|2020": {
+   "errada": "oLHF1FezbFzI8JjCGrQ8QynajUj.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8718300/img"
+  },
+  "f:psicopataemfuga|2026": {
+   "errada": "41XdjOXGQoH0HTDNqEfwKGvGgwm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1764551/img"
+  },
+  "f:psicoses|2019": {
+   "errada": "NnUqiVpmUxPXh81yThpLVq0EBZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11932870/img"
+  },
+  "f:psicose|1960": {
+   "errada": "NnUqiVpmUxPXh81yThpLVq0EBZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0054215/img"
+  },
+  "f:puellamagimadokamagicathemoviepartiieternal|2012": {
+   "errada": "sLoAws32ETKAownjg87LaEOvxmk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2194724/img"
+  },
+  "f:puellamagimadokamagicathemoviepartiiirebellion|2013": {
+   "errada": "sLoAws32ETKAownjg87LaEOvxmk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2457282/img"
+  },
+  "f:pushpa2therulereloadedversion|2024": {
+   "errada": "vkQmzaSuDj8QyXmwNhCceCAmwUe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt16539454/img"
+  },
+  "f:quartetofantasticoprimeirospassos|2025": {
+   "errada": "hlWOAWRKSno6UxaE0IXDFVvmzTf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10676052/img"
+  },
+  "f:quasimodo|2023": {
+   "errada": "aVasblXf2bU7SSLiygd0ra84sUM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1609497/img"
+  },
+  "f:quatrohistoriasdedesejo|2018": {
+   "errada": "hPJ8I4ehMFEp9bmOg12Ay7gg021.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8439854/img"
+  },
+  "f:queimadearquivo|1996": {
+   "errada": "saL9WwmfVoaoeg1tVjyetnF1FEk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0116213/img"
+  },
+  "f:quemmatou|2023": {
+   "errada": "ham9Qy2FVuyIHiaznkC4971hrDZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt22696230/img"
+  },
+  "f:questaodetempo|2013": {
+   "errada": "uqEzxvGDYNzoQE7rayv7gRXBomt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2194499/img"
+  },
+  "f:raatakelihai|2020": {
+   "errada": "9bZc7kigr1L9UDlDBELH0OXvC42.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12567088/img"
+  },
+  "f:rambo1": {
+   "errada": "g4yJTzMtOBUTAR2Qnmj8TYIcFVq.jpg",
+   "certa": ""
+  },
+  "f:rapidoseperigosos2|2016": {
+   "errada": "oFKltxozxKLegd6NSX0fp0G2g0L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4956984/img"
+  },
+  "f:rapidoseperigosos|2014": {
+   "errada": "oFKltxozxKLegd6NSX0fp0G2g0L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3102440/img"
+  },
+  "f:rastrosdeodio|1956": {
+   "errada": "eYeu5zK5OKYymE4mGv3o5Ov0eSB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0049730/img"
+  },
+  "f:rayaeoultimodragao|2021": {
+   "errada": "w3fnXZoHK9aFuvC9566SAtZuhAp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5109280/img"
+  },
+  "f:reality|2023": {
+   "errada": "f7TwILxVN93lWIynkl5aZniuLnD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt24068064/img"
+  },
+  "f:rebeldes|1996": {
+   "errada": "tt23D7Mkg0dHhsWn3aN0hbslaFw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0116353/img"
+  },
+  "f:rec|2007": {
+   "errada": "6sMswNlvoCXK0wX14NRzSFRRIFs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1038988/img"
+  },
+  "f:reencontrodoamor|1972": {
+   "errada": "ibjfsnOWM33lOSbLrEvkF70yU4c.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0069080/img"
+  },
+  "f:refugio|2021": {
+   "errada": "hSvhZRkbYD9crC4nqy8uCk9EdFH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6506264/img"
+  },
+  "f:reiarthur|2004": {
+   "errada": "vVvc4XRnUMGBMAhtWVzHdySIJzm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0349683/img"
+  },
+  "f:reidaviofilme": {
+   "errada": "wVIbeWPhyGJE5rGRbUWeLyNJ6JX.jpg",
+   "certa": ""
+  },
+  "f:relaycontratoperigoso|2024": {
+   "errada": "hhIvC2zTlh84Ij4brEI84sZFuq4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11539996/img"
+  },
+  "f:relay|2024": {
+   "errada": "hhIvC2zTlh84Ij4brEI84sZFuq4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11539996/img"
+  },
+  "f:reliquiamacabra|1941": {
+   "errada": "3wZ0gxLqsPleneFSTZILmM3BE8Q.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0033870/img"
+  },
+  "f:renascerparaterminarostrescasamentos": {
+   "errada": "fl0JWXNFrW0s5bkWkfIVao7MwUZ.jpg",
+   "certa": ""
+  },
+  "f:renascer|2023": {
+   "errada": "4GK7WiXuIaLecQDJZkmL8xieTIa.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9048804/img"
+  },
+  "f:resgateimplacavel|2025": {
+   "errada": "1w01rEQRYvIoSs5Is9cQDJhiUel.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9150192/img"
+  },
+  "f:ressurreicaoretalhosdeumcrime|1999": {
+   "errada": "5JdRH9xymK7pzE5ODIVqwp7lvoF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0142804/img"
+  },
+  "f:retaliacao|2023": {
+   "errada": "pMDcTdeuAtCPJKee8YdOP7Y8ElT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6906292/img"
+  },
+  "f:retratosdeumaguerra|2018": {
+   "errada": "oWn7TwAEHDlWStSEPyq3bZaaD0Q.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3759298/img"
+  },
+  "f:retro|2025": {
+   "errada": "qpHImBbjf8mZlmRL5aE3tftapbR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31945132/img"
+  },
+  "f:revenger|2018": {
+   "errada": "lEMZMuYNwhE0eTwWR9luYECKtGV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9426186/img"
+  },
+  "f:rickandmortythegreatyokaibattleofakihabara|2021": {
+   "errada": "fuuxg6rfd2KOISI7sKQpsBCOHHb.jpg",
+   "certa": ""
+  },
+  "f:ridersofjustice|2020": {
+   "errada": "gUcmK9VcMLRMPvpbaKW0Rqekrcx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11655202/img"
+  },
+  "f:ritmodoamor|2009": {
+   "errada": "fKb2kGQzlC0YUoqxzprgZUsxnQs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1028581/img"
+  },
+  "f:robinhood|2010": {
+   "errada": "aGkgDTOfgiXUIWC52tjFUZnzrWZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0955308/img"
+  },
+  "f:robo|2019": {
+   "errada": "gAHNIZKG8fmK7njOTpMmLKJXiag.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10397854/img"
+  },
+  "f:royalteen|2022": {
+   "errada": "tB12J8SZTlQZbmQLPqQEP3dnF2j.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15022184/img"
+  },
+  "f:rrr|2022": {
+   "errada": "nq3tnnoLpJFoODLzOq5ZHPuJ8N8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8178634/img"
+  },
+  "f:runrabbitrun|2023": {
+   "errada": "5f0J6hKQV1jVkTeAkn72dotVYed.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12547822/img"
+  },
+  "f:salvacao|2026": {
+   "errada": "6fe0PbMkDSaGEM6kj5RM5ToMuAL.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36472181/img"
+  },
+  "f:salveme|1994": {
+   "errada": "ZbKU1buIabrW4b5seDoHY5HkeF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0108045/img"
+  },
+  "f:sammyagrandefuga|2012": {
+   "errada": "1pqJ7jN247L9loMwi0iaSvKt8RX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2288005/img"
+  },
+  "f:saopauloferidaaberta": {
+   "errada": "fO3qDeBSmRMkOvqlWX7GSF8Kd98.jpg",
+   "certa": ""
+  },
+  "f:sargentostubbyumheroiamericano|2018": {
+   "errada": "1pqJ7jN247L9loMwi0iaSvKt8RX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5314190/img"
+  },
+  "f:satanico|2016": {
+   "errada": "x29lRNO7o6Vhf4SFxL3JqFoMujH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4796122/img"
+  },
+  "f:scarlett|2020": {
+   "errada": "1fvGVddff72w8r5v08rMzmMuX2n.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12590438/img"
+  },
+  "f:screamboatterrorabordo|2025": {
+   "errada": "1i5j9mz9uFueuBcRVjDeA4Jh5AB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt30766582/img"
+  },
+  "f:searchanddestroy|1995": {
+   "errada": "uLurpF4Ay29oTnfsJJBXwWNuCmS.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0114371/img"
+  },
+  "f:seducao|2009": {
+   "errada": "uSRYJ3rdfQB17kZw1SV43FFQ8kl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1174732/img"
+  },
+  "f:segredosproibidos|1971": {
+   "errada": "iyp0W828SdsN7VxwMr0Yo9ZjyUp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0067725/img"
+  },
+  "f:segundafeira|2020": {
+   "errada": "7NudZ8Q8cVt5jf5VAzkK59tLBus.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8884906/img"
+  },
+  "f:segurancadeshopping|2009": {
+   "errada": "dJ52hQePdIAUVcDEIMmeTUr4vhY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1114740/img"
+  },
+  "f:selvagens|2012": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1615065/img"
+  },
+  "f:semamor|2017": {
+   "errada": "j8xX3yBAFOayfSaImgLZPnAcdWz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6304162/img"
+  },
+  "f:semar|2015": {
+   "errada": "lrexJi7P336iIwtogSq2OP7AVGJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2091478/img"
+  },
+  "f:semgemeos": {
+   "errada": "2DDiHWvCRwCWXUjv1xdMefzsrCh.jpg",
+   "certa": ""
+  },
+  "f:semrastro|2023": {
+   "errada": "reugPYZl9HFJbPVlOPLdmUxoGIn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt18074198/img"
+  },
+  "f:semrefugio|2024": {
+   "errada": "8gcW6GZ6N7pVivQtqo0gF7a66Rk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28129054/img"
+  },
+  "f:seteminutosnaescuridao|2018": {
+   "errada": "r4YtUC2fH3dtSXCUKaxDXfniHdw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4269118/img"
+  },
+  "f:seunome|2016": {
+   "errada": "qnf5Onsk236CdE5Lff93IX69gHf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5311514/img"
+  },
+  "f:shirley|2020": {
+   "errada": "nQebhPtuFAP7VOe8j0nzM4aHq79.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8430598/img"
+  },
+  "f:shockwave2|2020": {
+   "errada": "oMtnpQWp8yVZMxbntdEBGFYf4SK.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9597838/img"
+  },
+  "f:shrek1|2001": {
+   "errada": "u6SuXzWrfX5OmSznf3J175DG5X7.jpg",
+   "certa": ""
+  },
+  "f:singsing|2023": {
+   "errada": "3GR2a4IGp83ekkKQLB08IcUmc2S.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28479262/img"
+  },
+  "f:sismicas": {
+   "errada": "ZbKU1buIabrW4b5seDoHY5HkeF.jpg",
+   "certa": ""
+  },
+  "f:sobasestrelas|2025": {
+   "errada": "bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
+   "certa": ""
+  },
+  "f:sobataque|2021": {
+   "errada": "p4y4gYJktuu6Y40nzljVPbqFkEG.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12273762/img"
+  },
+  "f:sobfogo|2025": {
+   "errada": "mU3u0QFxYDywMgEzR1AEsvvHiwI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32212611/img"
+  },
+  "f:sonicofilme|2020": {
+   "errada": "tfM1T6tAivjvy0sLwt6Y9WvlmzB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3794354/img"
+  },
+  "f:souafrankelda|2025": {
+   "errada": "d7BsXPE4vv6UFaD52J4rlQq5pWU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36639986/img"
+  },
+  "f:souloucoporvoce|2012": {
+   "errada": "l9rWQkr58PNOjYjhgZ6VoXT9tQt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1797504/img"
+  },
+  "f:soyfrankelda|2025": {
+   "errada": "d7BsXPE4vv6UFaD52J4rlQq5pWU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36639986/img"
+  },
+  "f:sozinha|2020": {
+   "errada": "tfM1T6tAivjvy0sLwt6Y9WvlmzB.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7711170/img"
+  },
+  "f:spideyehomemdeferrovingadoresemequipe|2025": {
+   "errada": "8V0hpq8BUzauB06eEfr7AmyTzbK.jpg",
+   "certa": ""
+  },
+  "f:spontaneous2020|2020": {
+   "errada": "qd3it6YwCa199m7nYwelAqeB1G6.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5774062/img"
+  },
+  "f:starfish|2023": {
+   "errada": "9dzSOqAT2SiXuURJGAJJMTQpdxs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6915770/img"
+  },
+  "f:starwars2|2002": {
+   "errada": "eW1F4mCDLx0ydW8PlMq0uqvVDty.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0121765/img"
+  },
+  "f:starwars3|2005": {
+   "errada": "llaJ35p5e23ygDbqd0H3otJLWsA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0121766/img"
+  },
+  "f:starwars8|2017": {
+   "errada": "llaJ35p5e23ygDbqd0H3otJLWsA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2527336/img"
+  },
+  "f:stuberacorridamaluca|2019": {
+   "errada": "bopJPyP68dJEjO7i0gUrYMYC0Eh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7734218/img"
+  },
+  "f:suburbiaofilme": {
+   "errada": "wTtkYbCxgxm3ZzFujQZ62XaJDJF.jpg",
+   "certa": ""
+  },
+  "f:supermanahistoriadechristopherreeve|2024": {
+   "errada": "uupcc4ZF7BV4ofsSIArOkffXwWy.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27902121/img"
+  },
+  "f:surdo|2019": {
+   "errada": "tiAZPZjZdNy7KZi9oTKgo0BOhUc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7336684/img"
+  },
+  "f:sweetsour|2021": {
+   "errada": "9kP8AGABidt3KTW9GD3s8SfdsFL.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14599938/img"
+  },
+  "f:tachovendohamburguer1": {
+   "errada": "tPCpAZmw1wUMxkVWvOgFmaZq4zp.jpg",
+   "certa": ""
+  },
+  "f:talfilho|2022": {
+   "errada": "eoUcppppVNj8BkgBDkZTv82x3tx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14465708/img"
+  },
+  "f:tarindodoque|2009": {
+   "errada": "eoUcppppVNj8BkgBDkZTv82x3tx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1201167/img"
+  },
+  "f:terapiadosexo|2012": {
+   "errada": "CdLmbRW0OZXaUoKBtcrQZkINRs.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1932718/img"
+  },
+  "f:terraselvagem|2017": {
+   "errada": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5362988/img"
+  },
+  "f:testedepaternidade|2020": {
+   "errada": "joeII71XIntnoevbG7F6o5y1wg1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13118012/img"
+  },
+  "f:thattimeigetreincarnatedasaslimeofilme|2026": {
+   "errada": "6c4v8x9xHHLX5FRTUewLNLwj1M8.jpg",
+   "certa": ""
+  },
+  "f:the82ndannualgoldenglobeawards|2005": {
+   "errada": "6c4v8x9xHHLX5FRTUewLNLwj1M8.jpg",
+   "certa": ""
+  },
+  "f:thebeaniebubbleofenomenodaspelucias|2023": {
+   "errada": "1ZYAF1qdwuM1LuXYvPjpRWDSRel.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt17007120/img"
+  },
+  "f:thecainemutinycourtmartial|2023": {
+   "errada": "blApdSV7109sOhLijJ2T09XWFwW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt24249946/img"
+  },
+  "f:thegirlfriend|2025": {
+   "errada": "o9hwOE1FeOelkNxfsGtTNrlWnyq.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt29606526/img"
+  },
+  "f:thehouse|2017": {
+   "errada": "aoBcz7hOFPdJS9aWMr1z4Gk76rN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4481514/img"
+  },
+  "f:thekid|1921": {
+   "errada": "2vlhQKwzEPoZC5cTfzLHrmKjbsk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0012349/img"
+  },
+  "f:thelittleprincess|1939": {
+   "errada": "AeWqkAp2bAZEoj1GGd2jLc6R0LD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0031580/img"
+  },
+  "f:thenight|2020": {
+   "errada": "3LebEv3p6sOA9HyLGlEISYagoPF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8102806/img"
+  },
+  "f:theoldwomanwiththeknife2025|2025": {
+   "errada": "du65x58CJrMMThuiT85kBFMYi0Z.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt34509472/img"
+  },
+  "f:theroom|2003": {
+   "errada": "5HzK757cMoFxbRGxn8xo3gBUJcu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0368226/img"
+  },
+  "f:thesecretlifeofpets2|2019": {
+   "errada": "lLfEOjuzNK7c8c0PpQL3UDZRde0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5113040/img"
+  },
+  "f:theuprising|2026": {
+   "errada": "fS780VbvIsPtDXHkRvDBBHDtTAz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36983905/img"
+  },
+  "f:thewildgooselake|2019": {
+   "errada": "iPN450whH0UUkiDUyCBfmwsdKg4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9647768/img"
+  },
+  "f:theythemoacampamento|2022": {
+   "errada": "i3Ngi39RT9kxTPyGN5CwK2XEZrk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14502344/img"
+  },
+  "f:tigre|2024": {
+   "errada": "pnFdCvxxL44sPLkKEIJCUaIZa7M.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31497750/img"
+  },
+  "f:tita|2018": {
+   "errada": "8fgCPqrF94rfXw4cSJjexxcGL8l.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4986098/img"
+  },
+  "f:todosabordo|1994": {
+   "errada": "w8Cm2osJM9BAQ80QuDDvKL0LUCF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0109361/img"
+  },
+  "f:tokunbo|2024": {
+   "errada": "uuF7Smx3CDzknb8RbuxfIAcJKoi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32324146/img"
+  },
+  "f:tomandjerry|2021": {
+   "errada": "dB5E8C0hKcEmAGsG2dtVm2OtW4M.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1361336/img"
+  },
+  "f:tomejerryemoquebranozesofilme|2007": {
+   "errada": "dlKofOSw1fY9BUCy03UOca0OIJg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1114698/img"
+  },
+  "f:topgunasesindomaveis|1986": {
+   "errada": "dDrMtnVgtDeecIgNchb9F8JcO5w.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0092099/img"
+  },
+  "f:tormenta|1996": {
+   "errada": "cIKKT6L5VcShADUUzybUC5T4ou8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0118158/img"
+  },
+  "f:torn|2021": {
+   "errada": "eSXtUxkQunOs9S4tT51PpsH7yRM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11876896/img"
+  },
+  "f:trocadebebes|2023": {
+   "errada": "7I1FfHcWSHJYzpKurFOCZ31dyl9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt19798116/img"
+  },
+  "f:truquedemestreo3ato|2025": {
+   "errada": "xUddC5HTjMWmClD007QBWR0BLHY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4712810/img"
+  },
+  "f:tudoounada|2002": {
+   "errada": "rrK5pcnpVRE9ayKmyXNr03F1ul4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0286261/img"
+  },
+  "f:tudoporumbar|2022": {
+   "errada": "bQ6ZZg73jxOUK8bERtDS250xAiN.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15250656/img"
+  },
+  "f:tumulodosvagalumes|1988": {
+   "errada": "dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0095327/img"
+  },
+  "f:tunnelen|2019": {
+   "errada": "g5dnzmXp65vpMrTtbHUwf8eXKM8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9049042/img"
+  },
+  "f:umahistoriaamericana|2016": {
+   "errada": "dCb849xOl78oXoss80wsId8whC8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0376479/img"
+  },
+  "f:umamorrealdenatal|2023": {
+   "errada": "s4rnQyZVfyCjJ0sgVsBSo5qTX0g.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28188089/img"
+  },
+  "f:umanoinesqueciveloutuno": {
+   "errada": "84GIm1NIcIxCrPuoLlsaQzZFVH3.jpg",
+   "certa": ""
+  },
+  "f:umanovaeducacao|2022": {
+   "errada": "g8qln0DJWgUiFLWIA2uS4VAprWC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14158346/img"
+  },
+  "f:umaroubadaemfamilia|2012": {
+   "errada": "31092QuIGplIz0Tmds5LytzU0yY.jpg",
+   "certa": ""
+  },
+  "f:umhomemdesorte|2012": {
+   "errada": "f1Fc5IPLbOsGidnudNpL2RTVoKm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1327194/img"
+  },
+  "f:umjantarperfeito|2025": {
+   "errada": "17J49tGsoIsBy0GIl7LcH9eR068.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31973693/img"
+  },
+  "f:umlugar|2021": {
+   "errada": "pN9BtzUeqPIKybAu9baihz6YzyO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10265034/img"
+  },
+  "f:umnatalreal|2014": {
+   "errada": "s4rnQyZVfyCjJ0sgVsBSo5qTX0g.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2838678/img"
+  },
+  "f:underyourbed|2019": {
+   "errada": "bIEJGvcNduz1i3YOH4KoPzdjMPR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9855728/img"
+  },
+  "f:untoldthedeathandlifeoflamarodom": {
+   "errada": "AccTOvxpGMfPM8mO8GrAxUY8zix.jpg",
+   "certa": ""
+  },
+  "f:ursinhopoohsangueemel2|2024": {
+   "errada": "uJXJlO7Y35729AwVSe5tt1JScEK.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt23330554/img"
+  },
+  "f:valedomedo|2010": {
+   "errada": "gmUgxxki8WcaPANgi5uUeq6EmSU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1130884/img"
+  },
+  "f:valentes|2022": {
+   "errada": "dXa93VNH1uF3IJyOIKyxsHooAIY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21833464/img"
+  },
+  "f:vampiras|2012": {
+   "errada": "8Rli2nwRdQ1ZFdIXk54XjtKoL4a.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1545106/img"
+  },
+  "f:velozesfuriosos10|2023": {
+   "errada": "xNqt1Om0IlUhDOjZRCL5ewoazVV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5433140/img"
+  },
+  "f:velozesfuriosos|2001": {
+   "errada": "xNqt1Om0IlUhDOjZRCL5ewoazVV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0232500/img"
+  },
+  "f:vestidaparacasar|2008": {
+   "errada": "dLToNkE52Fjig78MWisKmUOniG1.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0988595/img"
+  },
+  "f:vhsbeyond|2024": {
+   "errada": "oL6UXBfDAZMQdUi1LtjEO3MN9xq.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32880932/img"
+  },
+  "f:vhshalloween|2025": {
+   "errada": "oL6UXBfDAZMQdUi1LtjEO3MN9xq.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37676033/img"
+  },
+  "f:vhsmixtape|2026": {
+   "errada": "wRufUkj6gttzpKpHVhdtey6FKSt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt43739386/img"
+  },
+  "f:vidro|2019": {
+   "errada": "hpyIEd02R0UmxImwdFwDKaqa8ZZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6823368/img"
+  },
+  "f:viloes|2019": {
+   "errada": "4fkhzO6RFo6YL16oOZJak169I1L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6378710/img"
+  },
+  "f:visoesdeumamor|2016": {
+   "errada": "2dlXexLn0PJzzsqVRlxaREBNTJ4.jpg",
+   "certa": ""
+  },
+  "f:vitima319|2021": {
+   "errada": "1bFE8TlLU7r3IwwGHN7au8xPIds.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15715020/img"
+  },
+  "f:viver|1952": {
+   "errada": "u6LiyErHRh067TAj6ahuOZlvUla.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0044741/img"
+  },
+  "f:volteparacasa|2023": {
+   "errada": "yFQvabvW8dcnnRnTU5vFOwcmEXP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14093148/img"
+  },
+  "f:vyzov|2023": {
+   "errada": "5QPC6ui6rAfqF1SMAjDg3aR1NfC.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14812496/img"
+  },
+  "f:wetseason|2019": {
+   "errada": "qC7kejOLqMtY2Y2uoeAQuYsesnW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9822706/img"
+  },
+  "f:why|1971": {
+   "errada": "zsATKx7B970yqPNri093CE7DUBW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0066988/img"
+  },
+  "f:wildcat|2025": {
+   "errada": "bE2vVe6lREydPEOh4iB2TjGIpye.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36153493/img"
+  },
+  "f:wishopoderdosdesejos|2023": {
+   "errada": "temIXpcua7j5v4FipOxmzTfrB06.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11304740/img"
+  },
+  "f:wishyouwerehere|2012": {
+   "errada": "temIXpcua7j5v4FipOxmzTfrB06.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1684925/img"
+  },
+  "f:wrongnumbers|2024": {
+   "errada": "rNz8wy63GAabztAUkO4xMGk3upx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27505521/img"
+  },
+  "f:xmenprimeiraclasse|2011": {
+   "errada": "gionQv04AWnRaDMNvBF24uJMSTf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1270798/img"
+  },
+  "s:3": {
+   "errada": "aqM8F5q59Z7sKAxKNXOKsu0rEJJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4922804/img"
+  },
+  "s:86": {
+   "errada": "czVnqeZZVBoniOO3iYB3nSvuSWO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13718450/img"
+  },
+  "s:8regrinhasbasicasparanamorarminhasfilhasadolescentes": {
+   "errada": "b9R1paAYG8HpzPs6JS7hxmKgO8t.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0312081/img"
+  },
+  "s:abatalhados100asia": {
+   "errada": "eil4HqrB6LXko0E6ec7yAsleEQA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt35664835/img"
+  },
+  "s:acordopoder": {
+   "errada": "jYwTFTd6RTNc53oySS1FARB1iB2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8098956/img"
+  },
+  "s:adamasodiamanteassassino": {
+   "errada": "cFXA7AkLfGLkG8yx3Ot92r71zYv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21195588/img"
+  },
+  "s:adona": {
+   "errada": "4I7zrtDSbjuaxeIz9dNCsKgsZA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1630269/img"
+  },
+  "s:afabrica": {
+   "errada": "dVjBIEMvCiOf3XbgtEWQjAUqyFW.jpg",
+   "certa": ""
+  },
+  "s:agentsofmystery": {
+   "errada": "ik25s7tAWoZZiXeIRfAw4AzRCSF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31173685/img"
+  },
+  "s:agoraequesaoelas": {
+   "errada": "nVIjKwjQ9F33iQnB3DnveIQYaED.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0367273/img"
+  },
+  "s:aheranca": {
+   "errada": "1fsHFRdqYQdxMtPxCuTIhKlOQga.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33415675/img"
+  },
+  "s:ahistoriadocontratodecasamentodepark": {
+   "errada": "f7GLHoUe9BhxyPfX4vk1bfuUPL2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26679485/img"
+  },
+  "s:aintrusa": {
+   "errada": "qa3DYa4aA71kdxP1wIvy1kQLxGI.jpg",
+   "certa": ""
+  },
+  "s:alascaembuscadanoticia": {
+   "errada": "k2B6QSoyAgK0PG6qq4WzkmTeGOO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15421858/img"
+  },
+  "s:aliceelewis": {
+   "errada": "ej48EXSF9fVdPlW8lkTwEvzXBdH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt17044460/img"
+  },
+  "s:alistaterminal": {
+   "errada": "t9aBguODhgTdWW2nQjGBAHiLhHb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11743610/img"
+  },
+  "s:almasperdidas": {
+   "errada": "dlFaRJ3LwVBrZ3KV4OK4QRScY7p.jpg",
+   "certa": ""
+  },
+  "s:amanha": {
+   "errada": "xS1BsFVT99uywJRjLZh41KZ1MXX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt18926162/img"
+  },
+  "s:amigaserivais": {
+   "errada": "l1ufpjYSfQ0yqf860oXmlIaFS1M.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1095447/img"
+  },
+  "s:amissao": {
+   "errada": "wtraXjUqwVAcFiBEM1BywyrxoF4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31242061/img"
+  },
+  "s:amor": {
+   "errada": "y4cmq0P14YqaqperqiICJEIWXHo.jpg",
+   "certa": ""
+  },
+  "s:amorcomfalhas": {
+   "errada": "eAf1PkvPMqZWm320aY8DN0Gjofn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10166602/img"
+  },
+  "s:amorilimitadoamorilimitado": {
+   "errada": "1AlvcolDeKqpJ0M3CayzYwrhAFO.jpg",
+   "certa": ""
+  },
+  "s:amorplatonico": {
+   "errada": "hg8F2KbESVxiOVMHDu3RbNoDdwY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13366604/img"
+  },
+  "s:amorverdadeouconsequencia": {
+   "errada": "7qvdAI3gC0qzhglSbFD0z2I357g.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14540924/img"
+  },
+  "s:amorverdadeouconsequenciapolonia": {
+   "errada": "7qvdAI3gC0qzhglSbFD0z2I357g.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt25377596/img"
+  },
+  "s:anovapanteracorderosa": {
+   "errada": "r5jG1H9EmizetqzsMQCGvolQYfL.jpg",
+   "certa": ""
+  },
+  "s:apocalipseneandertal": {
+   "errada": "tUrJ1LPVW3p8K4yKC9dIePSlyGG.jpg",
+   "certa": ""
+  },
+  "s:aprimeiradamadoestadoislamico": {
+   "errada": "xFOxYucdxa7Tw2QqQN6939pdcq5.jpg",
+   "certa": ""
+  },
+  "s:aquenaomedeixaaquenomedejas": {
+   "errada": "ggpdK7huzCQi8vbpAPZMSx2kYTS.jpg",
+   "certa": ""
+  },
+  "s:aterraanoitevisaonoturna": {
+   "errada": "p5gdZUmXHEhapJBuSn7Dov650kl.jpg",
+   "certa": ""
+  },
+  "s:atrevomeaamarteouseamarmeatrevoaamarte": {
+   "errada": "qbc5D6xEuYzqxxOuzyHOav2SgrW.jpg",
+   "certa": ""
+  },
+  "s:avitima": {
+   "errada": "mzjDrUCgErrWvjyiTTL6OUYysRA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8178650/img"
+  },
+  "s:aviuva": {
+   "errada": "tJOrLWaFOveLiX2eQneK5oWEHwr.jpg",
+   "certa": ""
+  },
+  "s:aviuvajovemlaviudajoven": {
+   "errada": "f3gh3r1WimARRKnmn7fgV0Hu2LX.jpg",
+   "certa": ""
+  },
+  "s:bangbang": {
+   "errada": "1oODZKc1dpQZvtZPaZVWR11dzEI.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0484241/img"
+  },
+  "s:barrabrava": {
+   "errada": "wVsbOle5wUEEX127yD7kxXAFKvW.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27723333/img"
+  },
+  "s:ben10forcaalienigena": {
+   "errada": "kP5ymRF6kFvox4CFJCEBK0NnSLq.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1192169/img"
+  },
+  "s:beyblade": {
+   "errada": "66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0328733/img"
+  },
+  "s:bokunoheroacademia": {
+   "errada": "3INu3n1sUa9K3O5OTPrqvJOetbd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5626028/img"
+  },
+  "s:bosquesdapeninsulaibericaavidanolimite": {
+   "errada": "iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+   "certa": ""
+  },
+  "s:cancoesdehalloweendomickeyedaminnie": {
+   "errada": "guBNE8M4o4kaoQsp7qGW6sNdNvl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37232828/img"
+  },
+  "s:candy": {
+   "errada": "dhdcNOgApEpdwmwtUqWekHRdzwM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39373575/img"
+  },
+  "s:canibal": {
+   "errada": "67ujv4O6AalmGu3UaVSNdcw8juT.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt22187798/img"
+  },
+  "s:canyouhearmyheart": {
+   "errada": "fjZm22oqpTY7luCl13X8XlhhsKt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3375852/img"
+  },
+  "s:capitaotsubasa": {
+   "errada": "5z3QpmUFQgszv2aOlLS7pekPpkI.jpg",
+   "certa": ""
+  },
+  "s:carlo": {
+   "errada": "jN50JvMxnVmctBeKxZenQ2qHyL6.jpg",
+   "certa": ""
+  },
+  "s:carnavalrj": {
+   "errada": "9jz89yRGaizbKJZN9CV7697U4B8.jpg",
+   "certa": ""
+  },
+  "s:carroostentacaocomwillcastro": {
+   "errada": "wMfhHeGwnaj6xG5nObyJFbCugoj.jpg",
+   "certa": ""
+  },
+  "s:casaisemterapia": {
+   "errada": "oMHXc848yjkQJiNu1RhqARWJx3x.jpg",
+   "certa": ""
+  },
+  "s:catastrofesdaengenharia": {
+   "errada": "p7W0RalebwnHPXc5B0wQzowH69H.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15758094/img"
+  },
+  "s:catekeet": {
+   "errada": "p9Yo9plrovUUl8sa3UFt3Q9bxpE.jpg",
+   "certa": ""
+  },
+  "s:chanaenadinichanaenadini": {
+   "errada": "nNCFBKZ68fmr008moWSzLdu2mUP.jpg",
+   "certa": ""
+  },
+  "s:chapolincolorado": {
+   "errada": "hxb5sC1ZMXN4bEs1t6RKmLWhqt0.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0229888/img"
+  },
+  "s:charmedjovensbruxas": {
+   "errada": "lVpoG2ILzS4njYNx3Wiv50rHAnt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0158552/img"
+  },
+  "s:chefedacasa": {
+   "errada": "pBTbV9x3JiPWfWsr87LEQaBM61V.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31158587/img"
+  },
+  "s:chefstable": {
+   "errada": "bCzhHCqjOKqG8Sh4XsKQ6UVw4YZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4295140/img"
+  },
+  "s:chitaozinhoexororoumahistoriadesucesso": {
+   "errada": "6ASge54fBjPgPX8SbTDa7JeopEI.jpg",
+   "certa": ""
+  },
+  "s:chosen": {
+   "errada": "3onGscw9QpSe3YsqQDU5HJwAIEv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2390334/img"
+  },
+  "s:cirandadepedra": {
+   "errada": "vPh5Fo4ptnHrI8Ku0QplHrSoeDe.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1233507/img"
+  },
+  "s:classes": {
+   "errada": "kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt22297684/img"
+  },
+  "s:colapso": {
+   "errada": "uBGtTy0fYFGJf7Xj8j82g3lNtJn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt35310911/img"
+  },
+  "s:coletivoterror": {
+   "errada": "5k1tuWmBBplNTWjIE1T8efCQDVu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9815502/img"
+  },
+  "s:comamor": {
+   "errada": "4AZcJn0V3laoilTifty7JBRQxat.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14734228/img"
+  },
+  "s:cosmosmundospossiveis": {
+   "errada": "47f0rqHHwWVJnEHL1JOR8SHznBZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11170862/img"
+  },
+  "s:crescendo": {
+   "errada": "4RmRd8mNsSNc6nKEUh0NU2mNXPV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0268791/img"
+  },
+  "s:criminal": {
+   "errada": "tfPuLe8lA4rN9cdKWy4IiMzhbgO.jpg",
+   "certa": ""
+  },
+  "s:cronicasdesaofrancisco": {
+   "errada": "z5zajY25wQRFWnpH05YAjlNpZ08.jpg",
+   "certa": ""
+  },
+  "s:csiinvestigacaocriminal": {
+   "errada": "1OOXYxrLLupCiUP78fDVGwaq0As.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0247082/img"
+  },
+  "s:daca": {
+   "errada": "d00Hpwh70yAapKSmaIhBhTFn3HN.jpg",
+   "certa": ""
+  },
+  "s:danise": {
+   "errada": "vtQug1eOyeU2VXIpNoDF1lTlcH4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14357282/img"
+  },
+  "s:dcslegendsoftomorrow": {
+   "errada": "xS1BsFVT99uywJRjLZh41KZ1MXX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4532368/img"
+  },
+  "s:despertarmortal": {
+   "errada": "2GD6yW9V83Lxmas7ZqSit4R9UL1.jpg",
+   "certa": ""
+  },
+  "s:devoltaprapista": {
+   "errada": "rpf7ybSZuqFWpwbxzD8dRIyiqO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3351516/img"
+  },
+  "s:doctorwho": {
+   "errada": "uvxLuymTnNeFyiphc8YpCU91agb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0436992/img"
+  },
+  "s:doogiekamealohadoutoraprecoce": {
+   "errada": "uvxLuymTnNeFyiphc8YpCU91agb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12225230/img"
+  },
+  "s:drdeath": {
+   "errada": "ikt7ZQhKKM9qkEpc6FTjjqhYbK9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9179552/img"
+  },
+  "s:drdeliriumeosexperimentosemedgewood": {
+   "errada": "uOihR7ODsWOhji9FvHl4NLnBFGk.jpg",
+   "certa": ""
+  },
+  "s:drstone": {
+   "errada": "dLlnzbDCblBXcJqFLXyvN43NIwp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9679542/img"
+  },
+  "s:eagora": {
+   "errada": "nVIjKwjQ9F33iQnB3DnveIQYaED.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt17422182/img"
+  },
+  "s:enfermeira": {
+   "errada": "22TAQzPnzREQ7g6eHoaIagOLtlD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt24948454/img"
+  },
+  "s:erineaaron": {
+   "errada": "h3CKNeJ0NEsCEzlW4BHEp6in7Zz.jpg",
+   "certa": ""
+  },
+  "s:esgotadoporvoce": {
+   "errada": "eanWcaon1thxevXUGFORVqkCym1.jpg",
+   "certa": ""
+  },
+  "s:esseamoreparavoce": {
+   "errada": "eanWcaon1thxevXUGFORVqkCym1.jpg",
+   "certa": ""
+  },
+  "s:eu": {
+   "errada": "578tlvbrpFwc959bQTT93W2RYA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32607270/img"
+  },
+  "s:eununca": {
+   "errada": "3aWbTDZnfjuCE26epqd8zUr1AVM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10062292/img"
+  },
+  "s:euvi": {
+   "errada": "sYkRAzoXpNdxHdvxqwGJsdv4KQn.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9077192/img"
+  },
+  "s:expedicaocicloturismoavidaemmovimento": {
+   "errada": "2pxIl32GtXBHxZLwZtqbx2jYcoa.jpg",
+   "certa": ""
+  },
+  "s:faladercy": {
+   "errada": "q3yGxx4rNbSLFHG2VJ74UxXVnSl.jpg",
+   "certa": ""
+  },
+  "s:feliz": {
+   "errada": "dhPNAzsq8gIRjMi86gPHN8PIoaf.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2452242/img"
+  },
+  "s:feriasegredosobacuros": {
+   "errada": "dhPNAzsq8gIRjMi86gPHN8PIoaf.jpg",
+   "certa": ""
+  },
+  "s:fimdoverao": {
+   "errada": "5koeXuj7klU2vfVEbLqYUfd0gqK.jpg",
+   "certa": ""
+  },
+  "s:flordocaribeedicaoespecial": {
+   "errada": "h12BFCn33NccMbFNdMgVlpCEEOL.jpg",
+   "certa": ""
+  },
+  "s:fronteira": {
+   "errada": "xDemPkYXt1BHXSEV8NSX8hV0eJ6.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4686698/img"
+  },
+  "s:fullmoon": {
+   "errada": "tkc7AVyUoG9VEeDvukN0TVqa24C.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7115498/img"
+  },
+  "s:funkdocpopulareproibido": {
+   "errada": "bohMYRVSIG68md0zQobyWbV4S8e.jpg",
+   "certa": ""
+  },
+  "s:gift": {
+   "errada": "o2mQ0VlFJMNmQIExrj8EnrhVtxX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2735394/img"
+  },
+  "s:ginnyegeorgia": {
+   "errada": "uKval7QmEozy7R05FEvE3H9Qice.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10813940/img"
+  },
+  "s:girihaji": {
+   "errada": "uKval7QmEozy7R05FEvE3H9Qice.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8001106/img"
+  },
+  "s:girls5eva": {
+   "errada": "2PSVoTWWqJpUEkKcYsUwT1Yc0OV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11650492/img"
+  },
+  "s:globalcitizenfestival": {
+   "errada": "2uIiYBfxAXYPzy15E50h2GVJLyX.jpg",
+   "certa": ""
+  },
+  "s:go": {
+   "errada": "v9WYk0nigzR9NAEjeSmfI6s4XA2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27505053/img"
+  },
+  "s:golcontra": {
+   "errada": "yiTTeFYdfQqkBLJLbuyZqnXC2kE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14494944/img"
+  },
+  "s:grimm": {
+   "errada": "5hC8CertBqHbXNPcfm1LZ18VcjD.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1830617/img"
+  },
+  "s:gudetamaasaventurasdeumovinhopreguicoso": {
+   "errada": "nvg41UyDJ64XcY0jhJuo03UXCKX.jpg",
+   "certa": ""
+  },
+  "s:gugaguns": {
+   "errada": "aI80FbexrIZ4E9HYkd9BkoMrZML.jpg",
+   "certa": ""
+  },
+  "s:h2omeninassereias": {
+   "errada": "52KX7Y9yxYf2XojmbEMpMbbTA4L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0491603/img"
+  },
+  "s:hanakimi": {
+   "errada": "4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt38646611/img"
+  },
+  "s:harryemeghanescapandodopalacio": {
+   "errada": "iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
+   "certa": ""
+  },
+  "s:historiaesportivaamericana": {
+   "errada": "66rTi7wHI8IZ9lWClY876hTegNi.jpg",
+   "certa": ""
+  },
+  "s:historiasparanormais": {
+   "errada": "h5zl4U5YrTe7qvYW8vHcoiZSBAW.jpg",
+   "certa": ""
+  },
+  "s:historiaspossiveis": {
+   "errada": "69hornrvpKWIzBMCNzsVTZOggOw.jpg",
+   "certa": ""
+  },
+  "s:homens": {
+   "errada": "b53xHGj5Ys6O81D5v10mZQEPNSR.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10267146/img"
+  },
+  "s:houseofliescasadementiras": {
+   "errada": "cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1797404/img"
+  },
+  "s:indomavel": {
+   "errada": "v3IKvdL8GHLE3l38MevdWjFgYXg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31710822/img"
+  },
+  "s:inexplicavelamericalatinacomjohnleguizamo": {
+   "errada": "lP9b6NUqSAIe9LyKCStemuSAI6i.jpg",
+   "certa": ""
+  },
+  "s:investigacaocriminal": {
+   "errada": "1OOXYxrLLupCiUP78fDVGwaq0As.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5973572/img"
+  },
+  "s:irracional": {
+   "errada": "fWeFeaUvM3WZPxRoIyggfoiosFP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26676489/img"
+  },
+  "s:irracionalacienciadocrime": {
+   "errada": "fWeFeaUvM3WZPxRoIyggfoiosFP.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt16288838/img"
+  },
+  "s:itoldsusentaboutyou": {
+   "errada": "dJmAM0KbtEtm1ez6KiD7chQK7Md.jpg",
+   "certa": ""
+  },
+  "s:itsasin": {
+   "errada": "23fetcCsXnwhXNkwiEyG3ltXzik.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9140342/img"
+  },
+  "s:jayepamela": {
+   "errada": "f6iGmDOS6s2QZGKRdWiWf5mLBNu.jpg",
+   "certa": ""
+  },
+  "s:jibanopolicialdeaco": {
+   "errada": "a57H9UsS388Av2LSLKO9inNmY7j.jpg",
+   "certa": ""
+  },
+  "s:jogoscopadomundo": {
+   "errada": "c8ouqCc49VJeQt9PuDqMeJrhHYM.jpg",
+   "certa": ""
+  },
+  "s:jornadanasestrelassubalternos": {
+   "errada": "aiMnGnyNYxp1DSYN0LIPl6UxlWZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9184820/img"
+  },
+  "s:jovensbruxas": {
+   "errada": "lVpoG2ILzS4njYNx3Wiv50rHAnt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3443274/img"
+  },
+  "s:katla": {
+   "errada": "vRPDQP51i1Z2RuoIQaxVSj7Pd5R.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11102190/img"
+  },
+  "s:kyuukyokushinkashitafulldiverpggagenjitsuyorimokusogeedattara": {
+   "errada": "mGPwEkHxyErWoX7Z1sk2YuOKtQ8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13593022/img"
+  },
+  "s:ladroesdafloresta": {
+   "errada": "tNAFSZyLXGtydSExjGeZ1B544UE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14167344/img"
+  },
+  "s:lasfinest": {
+   "errada": "ncY99oMyS8kZvFcloSV4WNxqYjE.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7555294/img"
+  },
+  "s:leandroeleonardo": {
+   "errada": "f4ZxPMbvZ65l7uiVb4dI587oYKQ.jpg",
+   "certa": ""
+  },
+  "s:levemeparaondeasnuvensnascem": {
+   "errada": "6NoxYhG4ksBsPGtc7aIUtTAqWCM.jpg",
+   "certa": ""
+  },
+  "s:liaozhai": {
+   "errada": "9XfUjpDmFKLG9EYLzSTX2jj5JR8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt36721183/img"
+  },
+  "s:lincolnrhymeacacadapelocolecionadordeossos": {
+   "errada": "u0SpcYDdudUZhuNVSDQTvh0hsbu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9307990/img"
+  },
+  "s:listanegra": {
+   "errada": "ziy2LUOZOA3Ob5hGZAvKXCmvwe9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0222584/img"
+  },
+  "s:loopydeloop": {
+   "errada": "u0SpcYDdudUZhuNVSDQTvh0hsbu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0284757/img"
+  },
+  "s:loucacompulsao": {
+   "errada": "dgMjmFtS27KO7vaAgvPGYHGrfQM.jpg",
+   "certa": ""
+  },
+  "s:loveetranslation": {
+   "errada": "dgMjmFtS27KO7vaAgvPGYHGrfQM.jpg",
+   "certa": ""
+  },
+  "s:lupinthe3rdpart6": {
+   "errada": "5vEnasSUxuhV8WvsnuDCasuavAx.jpg",
+   "certa": ""
+  },
+  "s:maesamadas": {
+   "errada": "eO3lnmd5ubKoweXhrGpoieGhmkJ.jpg",
+   "certa": ""
+  },
+  "s:magnumpi": {
+   "errada": "ht0dsKCZxbPawKdTPLeNtnnbxim.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0080240/img"
+  },
+  "s:maniacodoparqueahistorianaocontada": {
+   "errada": "tJ1XKPR4C3jTQKVgO9zu5ENtTla.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33394662/img"
+  },
+  "s:mar": {
+   "errada": "6WwFZ5oOirY3JrfmRXlgnlYfanD.jpg",
+   "certa": ""
+  },
+  "s:margarita": {
+   "errada": "4oVWbd2NKglFG9UO46VhW4v6nFD.jpg",
+   "certa": ""
+  },
+  "s:maryegeorge": {
+   "errada": "4oWmHHU97xAZMIoAfCDQzxOy9Cc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt26246248/img"
+  },
+  "s:mashaeourso": {
+   "errada": "ze2ocNwb3d2R3DLmzdL7kNFrx50.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1884856/img"
+  },
+  "s:masterchef": {
+   "errada": "tyqJFv8DZ7TzqMG28ZIKVdigQyQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt3960178/img"
+  },
+  "s:matches": {
+   "errada": "eLlF5Vqd5o35baPWrWXXh0z04Vz.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9122802/img"
+  },
+  "s:merlisapereaude": {
+   "errada": "it9neWkjH4hEhEn6ZqMG15eenAg.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9415632/img"
+  },
+  "s:meudocemafioso": {
+   "errada": "7UHp4smGKQ5pNuLhsOSOLq17QRU.jpg",
+   "certa": ""
+  },
+  "s:moneyeviolence": {
+   "errada": "gwF3jnxoRhnp0D1alh5UgopnlW2.jpg",
+   "certa": ""
+  },
+  "s:motelmelatiaserie": {
+   "errada": "uyzx0JkWOOF3Mfcq4uiuIr2Ykju.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27161665/img"
+  },
+  "s:mundoemchamas": {
+   "errada": "yhzBXDsiZjQv0EaIAy2Z6csEjyU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8001092/img"
+  },
+  "s:mydeardonavan": {
+   "errada": "lPt0S6EmVAaGmqf5zcHHK6dYQ16.jpg",
+   "certa": ""
+  },
+  "s:mymelodyekuromi": {
+   "errada": "xN3i6kH84Z0100AWWmitvmnFqCH.jpg",
+   "certa": ""
+  },
+  "s:ncistonyeziva": {
+   "errada": "6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31512256/img"
+  },
+  "s:newtopia": {
+   "errada": "xxMItgjyvpSa514ips7Gj8McowQ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32199328/img"
+  },
+  "s:next": {
+   "errada": "8XV3chEOygFdZctqLVkWFxTJGXu.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9315054/img"
+  },
+  "s:nivelsecreto": {
+   "errada": "kqFWimBW9CGNx0XuTx8NkYHSmGG.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt33204697/img"
+  },
+  "s:normal": {
+   "errada": "jdf3GaBuyPBWnC84HtcJlyBawWb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13472154/img"
+  },
+  "s:nos4a2": {
+   "errada": "yCPGrd6fzbftuaH97OUS6tUdE4B.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5194792/img"
+  },
+  "s:obichovaipegarochamadodanatureza": {
+   "errada": "ez3iqVdbjVXCw58IucLELvtRYpw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28569084/img"
+  },
+  "s:obombeirosam": {
+   "errada": "xWHgaLmG7AHlYEW56sAwsNsrT8m.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0329829/img"
+  },
+  "s:ocontodaaia": {
+   "errada": "eJJvzADsstZAz4tmE5qa3jjPUkF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5834204/img"
+  },
+  "s:oestranguladordehillsideoestranguladordehillside": {
+   "errada": "aSStl0ExGQQArZLPxKF2N3hYlpM.jpg",
+   "certa": ""
+  },
+  "s:oggyeasbaratastontasepiya": {
+   "errada": "xWqpd7xu5eQLSjnFyT828TnBe8J.jpg",
+   "certa": ""
+  },
+  "s:ogolpedoamor": {
+   "errada": "5QWYsyYuVIdfF7GmUPBZDshILKr.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8200550/img"
+  },
+  "s:olegadodosanos90": {
+   "errada": "betkMwcCodw9QXUgMA23Ack2EgC.jpg",
+   "certa": ""
+  },
+  "s:omelhordemexicanicos": {
+   "errada": "tF4dl94nLabniP1TDeGa61OZTQI.jpg",
+   "certa": ""
+  },
+  "s:omelhordochespirito": {
+   "errada": "tF4dl94nLabniP1TDeGa61OZTQI.jpg",
+   "certa": ""
+  },
+  "s:onepiece": {
+   "errada": "aesLt9fsKSA6KCgGxA60VVxjtLk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0388629/img"
+  },
+  "s:onepieceaserie": {
+   "errada": "aesLt9fsKSA6KCgGxA60VVxjtLk.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11737520/img"
+  },
+  "s:onovatorenascido": {
+   "errada": "bFd3x79JItzVrQdj2J0O5cfiHOF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1602379/img"
+  },
+  "s:onovopapa": {
+   "errada": "4wmCltW4rMH4z2Fto1dGCIFUChO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt39325975/img"
+  },
+  "s:oprofessor": {
+   "errada": "t0hEVuk1cTJ1ryT81fRIJ0xkqet.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt20782190/img"
+  },
+  "s:oquefazemosnassombras": {
+   "errada": "t0hEVuk1cTJ1ryT81fRIJ0xkqet.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7908628/img"
+  },
+  "s:orastreador": {
+   "errada": "xvtWn3DfjiN6fBfOZmpJYfFNufr.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13875494/img"
+  },
+  "s:osegredodoranchoskinwalker": {
+   "errada": "lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10589968/img"
+  },
+  "s:osfiosdopassadoloshilosdelpasado": {
+   "errada": "mzWb2cy7iHqqYkG526YLppEEmvP.jpg",
+   "certa": ""
+  },
+  "s:oshowdopatrickestrela": {
+   "errada": "1g7pzfqsQdz2ZISXQsW4vITezcY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12915960/img"
+  },
+  "s:osjovenstitas": {
+   "errada": "7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0343314/img"
+  },
+  "s:osjovenstitasemacao": {
+   "errada": "7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2771780/img"
+  },
+  "s:osreisdetupelocrimeeconspiracaonosestadosunidos": {
+   "errada": "pSryd0p4sJry2NJTwV8g9znQcuB.jpg",
+   "certa": ""
+  },
+  "s:ossegredosdoeverest": {
+   "errada": "mCvGv54KwvIqiPXStDF9riMM79T.jpg",
+   "certa": ""
+  },
+  "s:ossimpsons": {
+   "errada": "1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0096697/img"
+  },
+  "s:ourskyy": {
+   "errada": "igYi93HONBaqgUaZnbOQiZ0SSRb.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9578852/img"
+  },
+  "s:ourso": {
+   "errada": "ze2ocNwb3d2R3DLmzdL7kNFrx50.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14452776/img"
+  },
+  "s:pennyworthaorigemdomordomodobatman": {
+   "errada": "jatkeB0a9RvlGJhhaeeZCekEKd0.jpg",
+   "certa": ""
+  },
+  "s:peternygardalemdamoda": {
+   "errada": "wOQubb0tRD3ohoaYnCIRzRIGiUH.jpg",
+   "certa": ""
+  },
+  "s:pitbabe": {
+   "errada": "qYOc2wXriD98soT8KhEj9sRDjAl.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt28209430/img"
+  },
+  "s:platonico": {
+   "errada": "hg8F2KbESVxiOVMHDu3RbNoDdwY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt34692112/img"
+  },
+  "s:players": {
+   "errada": "6bUjaMmBchvWYTR6TYSs02Wim1L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15314636/img"
+  },
+  "s:pontodevirada119eaguerracontraoterror": {
+   "errada": "rmPBtMPNBnvKacIb56LgMSdkhGM.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15260794/img"
+  },
+  "s:porquevoceeassim": {
+   "errada": "ivqi64qY0S3ZAimvjlqXLEH7D6W.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8540808/img"
+  },
+  "s:portrasdascameras": {
+   "errada": "kTdgkqSM5E6FDl94KVmC0iAoyKy.jpg",
+   "certa": ""
+  },
+  "s:powerrangersbeastmorphers": {
+   "errada": "sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt8022978/img"
+  },
+  "s:qnoolhodatempestade": {
+   "errada": "7tprukjJUH3f3Z4V9JDk4rGGuNw.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14215442/img"
+  },
+  "s:queens": {
+   "errada": "xNzCldRQYnE66GAT3DuQ8MyXZ27.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt42885410/img"
+  },
+  "s:quemeraela": {
+   "errada": "wbsG9jUs9FkYwggrJLGquuYMihF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5232622/img"
+  },
+  "s:quemsomosnosedicaodecolecionador": {
+   "errada": "ufOmPWHvHSNaKCTviUXUm0rmQVr.jpg",
+   "certa": ""
+  },
+  "s:quiz": {
+   "errada": "zfxmgk2qJjtNItGgPEeQxnOoT4o.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10228230/img"
+  },
+  "s:refugio": {
+   "errada": "fduPmBTeNtpMZeywIK4TEtLuRgH.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt15483276/img"
+  },
+  "s:reino": {
+   "errada": "cmowBj65IY7kJ3Dc6esUEzqnJnf.jpg",
+   "certa": ""
+  },
+  "s:rickemorty": {
+   "errada": "5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2861424/img"
+  },
+  "s:ricos": {
+   "errada": "5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13427680/img"
+  },
+  "s:rivais": {
+   "errada": "l1ufpjYSfQ0yqf860oXmlIaFS1M.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt21906238/img"
+  },
+  "s:rizzolieisles": {
+   "errada": "7D8imzmWsua7Plk5TRDX6q8M97u.jpg",
+   "certa": ""
+  },
+  "s:rockyhudsonoscowboysgays": {
+   "errada": "6QqB9WxeV9htZTr4LQ9VThIrUNh.jpg",
+   "certa": ""
+  },
+  "s:rollercoaster": {
+   "errada": "wDWiKWrAh6k3HusnAKM8KykdiI8.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt37896711/img"
+  },
+  "s:roma": {
+   "errada": "eBbxLx6Gzz7sG1oE8FXNQPjYOV7.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0384766/img"
+  },
+  "s:scoobydooescoobyloo": {
+   "errada": "4Qbn97SvuPScCynn64zOED3uzH3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0083475/img"
+  },
+  "s:scoobydoomisteriosa": {
+   "errada": "4Qbn97SvuPScCynn64zOED3uzH3.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1660055/img"
+  },
+  "s:sereias": {
+   "errada": "52KX7Y9yxYf2XojmbEMpMbbTA4L.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31429675/img"
+  },
+  "s:seriestvquackpackopatodonaldeseussobrinhos": {
+   "errada": "uEPXqucoItVx1r9w9apZ7mYV8Fl.jpg",
+   "certa": ""
+  },
+  "s:shades": {
+   "errada": "l8Axe38pOBSYK0SidzmtClm2Rwc.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt34728191/img"
+  },
+  "s:shadowlove": {
+   "errada": "u2aA8PZoVt95AMmWAAfZY1PQ5y4.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt32365655/img"
+  },
+  "s:sobpressaoplantaocovid": {
+   "errada": "y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+   "certa": ""
+  },
+  "s:sonhodeesrefesrefruya": {
+   "errada": "dZ9Trd5zlg6AnmR443KfKCJzzxX.jpg",
+   "certa": ""
+  },
+  "s:sovrevivendoemgrandeestilo": {
+   "errada": "ggM1EUJ4KbxMY5uyZ6X0zfznoHY.jpg",
+   "certa": ""
+  },
+  "s:starwarsandor": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt9253284/img"
+  },
+  "s:starwarsaventurasdosjovensjedi": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt20674124/img"
+  },
+  "s:starwarsewoks": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0088515/img"
+  },
+  "s:starwarshistoriasdosjedi": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt20723374/img"
+  },
+  "s:starwarsthebadbatch": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt12708542/img"
+  },
+  "s:starwarsvisions": {
+   "errada": "pr14JeqHiiQkm4w8EML23DHvwjv.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13622982/img"
+  },
+  "s:summertime": {
+   "errada": "qjtG8T18ZbgF8KMhcJFz5EDyASd.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt44922859/img"
+  },
+  "s:supermanaserieanimada": {
+   "errada": "qyCwyFztdccvu1Y62INkLFKp2Pp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0115378/img"
+  },
+  "s:supermanelois": {
+   "errada": "qyCwyFztdccvu1Y62INkLFKp2Pp.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11192306/img"
+  },
+  "s:tamingoftheheir": {
+   "errada": "7YNeG2dK4qNsqYAQ8yhkVN2JHej.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5801150/img"
+  },
+  "s:tarcisioegloria": {
+   "errada": "m1sJZonLyL0EG25qNc99Ml5DLlu.jpg",
+   "certa": ""
+  },
+  "s:taxitramas": {
+   "errada": "m1sJZonLyL0EG25qNc99Ml5DLlu.jpg",
+   "certa": ""
+  },
+  "s:thebestthing": {
+   "errada": "nhQS3j9GDWJj7u8BR7WaR4bTspo.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31840873/img"
+  },
+  "s:thebite": {
+   "errada": "bcFGWmhj1Fzobx1mtYBwQx7lT2U.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13323626/img"
+  },
+  "s:theblacklist": {
+   "errada": "ziy2LUOZOA3Ob5hGZAvKXCmvwe9.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2741602/img"
+  },
+  "s:theend": {
+   "errada": "s4xALAkOsYuT8ASQdxN77KPWpQU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt41018224/img"
+  },
+  "s:thehouse": {
+   "errada": "eYT0lEqErG0ULMLYkUH89JitCPU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7225594/img"
+  },
+  "s:theloudhouse": {
+   "errada": "eYT0lEqErG0ULMLYkUH89JitCPU.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt4859164/img"
+  },
+  "s:thematchmakers": {
+   "errada": "3p9VxyAXgBPTVEPxRqilGWvF6NV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt29274743/img"
+  },
+  "s:thenightigotpregnantbytheceo": {
+   "errada": "3p9VxyAXgBPTVEPxRqilGWvF6NV.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt42065432/img"
+  },
+  "s:therookie": {
+   "errada": "yCPGrd6fzbftuaH97OUS6tUdE4B.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7587890/img"
+  },
+  "s:titas": {
+   "errada": "7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt1043813/img"
+  },
+  "s:tokyorevengers": {
+   "errada": "XbjlgUJknGCv7cNuinxdaFUFNt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt13196080/img"
+  },
+  "s:tomejerryemnovaiorque": {
+   "errada": "XbjlgUJknGCv7cNuinxdaFUFNt.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt14833766/img"
+  },
+  "s:torredebabel": {
+   "errada": "cAzDicO5r4k27UtGlfdNhAcK7fY.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0161203/img"
+  },
+  "s:trabalho": {
+   "errada": "uDLxE0gaNqRmIWbFZkAvnsUNWkx.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt27619797/img"
+  },
+  "s:transplantumanovavida": {
+   "errada": "zT92V2rxlWgpjjKlGnDdGFd6YMm.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt10936342/img"
+  },
+  "s:tributo": {
+   "errada": "rx4ivQiquW2ExmgZsXpDJiwJ6JJ.jpg",
+   "certa": ""
+  },
+  "s:truelifecrime": {
+   "errada": "hfbA5fIvt0G0FAR4Elw9lTVYt3T.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11579700/img"
+  },
+  "s:truquesdamente": {
+   "errada": "5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt2078690/img"
+  },
+  "s:umanjodosinfernos": {
+   "errada": "lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+   "certa": ""
+  },
+  "s:umdia": {
+   "errada": "lcGQaSrWkkxGuh0JJqyN2TkuNqb.jpg",
+   "certa": ""
+  },
+  "s:umdistritodoalem": {
+   "errada": "3k9YHHlENlcIT8g2BqeXsaDI2Hh.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt31158593/img"
+  },
+  "s:unsolved": {
+   "errada": "5aNWF2WremPHFNH2K9awUFg8pW6.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt6233618/img"
+  },
+  "s:vampiros": {
+   "errada": "kptDNMjnrZl4DnF4OdpqovsYdea.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt11829316/img"
+  },
+  "s:veronica": {
+   "errada": "vOdJETEueGgUqJR4UvwTdUoJhvO.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0266200/img"
+  },
+  "s:victor": {
+   "errada": "8TiqXHlFeSKSJiM1w8fdlacL73M.jpg",
+   "certa": ""
+  },
+  "s:viuvasnegrasvadiasetrambiqueiras": {
+   "errada": "p4sPTt57b3ywSsKHIu8ErHOFRBx.jpg",
+   "certa": ""
+  },
+  "s:voce": {
+   "errada": "ivqi64qY0S3ZAimvjlqXLEH7D6W.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt7335184/img"
+  },
+  "s:voceeomeuamordestinado": {
+   "errada": "gv3iOYJU2yXHZxuDW34vq0b478R.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt5378720/img"
+  },
+  "s:xmen": {
+   "errada": "uTHQXfzwl0JlTpMsgOtJqvadjiL.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0103584/img"
+  },
+  "s:youngfamouseafrican": {
+   "errada": "EyrE3HJsMArVSORCnP0ooiAd9T.jpg",
+   "certa": ""
+  },
+  "s:yugioh": {
+   "errada": "veMmM3STfZo0IsexmtDZW9zB1RF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0249327/img"
+  },
+  "s:yugiohgx": {
+   "errada": "veMmM3STfZo0IsexmtDZW9zB1RF.jpg",
+   "certa": "https://images.metahub.space/poster/medium/tt0493334/img"
+  }
+ },
+ "donos": {
+  "f:13ojogador|2010": "2sn3dMJYxhxCJ6cMCXAtBUjAeg1.jpg",
+  "f:15minutosdeguerra|2019": "iwXNed7a2TERq4D7AUY3wltGrqw.jpg",
+  "f:18anosdepois|2024": "rYAAusd41OrNI0n4bCOrtdwXvwn.jpg",
+  "f:2035dimensaoproibida|2035": "6sMswNlvoCXK0wX14NRzSFRRIFs.jpg",
+  "f:2067|2067": "7D430eqZj8y3oVkLFfsWXGRcpEG.jpg",
+  "f:365diashoje|2022": "3104lH1U1XfUXo0ZLawnIjXS0NC.jpg",
+  "f:3genesis|2012": "uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
+  "f:47metersdownuncaged|2019": "mIzmRFJWjMiC0EgFu0kEjFFm221.jpg",
+  "f:7segundos|2005": "mnm2lbuQxkRJhg135Jwb5dicJVZ.jpg",
+  "f:8segundos|1994": "spR7fNK7vzp8uhPakXsFHbF9uKf.jpg",
+  "f:9asalvacao|2009": "6fe0PbMkDSaGEM6kj5RM5ToMuAL.jpg",
+  "f:9diasacordado|2020": "tMCH3MVjwiGdSu3IyO0Jao3K4dM.jpg",
+  "f:aaltura|2025": "1OJXVWNVPtAMM5Bc6aMgGu8pbBd.jpg",
+  "f:aarmadilhadosespiritos|2005": "xYlBOIJOwUdgeSHDwk40RGSxSK5.jpg",
+  "f:abaleia|2022": "wo9d6U70YFCjICNWpOZwl7rRkOA.jpg",
+  "f:abcdoamor|2005": "9BC3AqynC8nul1t40hLPF5ephb8.jpg",
+  "f:abrahamlincolncacadordevampiros|2012": "8Rli2nwRdQ1ZFdIXk54XjtKoL4a.jpg",
+  "f:abruxadeblair|1999": "jAKX4midH0vSm2XT54g5TWluQqw.jpg",
+  "f:academiadeviloes|2025": "4fkhzO6RFo6YL16oOZJak169I1L.jpg",
+  "f:acamaradomedo|2018": "trtIbNNY72gR1S8Ds2pPppdQ92y.jpg",
+  "f:acasadeverao|2026": "thYgwU7wrT1mb3SJklkmJnAzxTS.jpg",
+  "f:acasadevidro|2001": "hpyIEd02R0UmxImwdFwDKaqa8ZZ.jpg",
+  "f:acelerandoparaoamor|2021": "4JNDLdLXMoM9cKmMsKsMyN2JXYQ.jpg",
+  "f:acorridados100metros|2025": "ftUHKZfXONnjuOGGpNeFCeAXbYF.jpg",
+  "f:acuidadoradamansaogarrett|2023": "czE2SuSHEMuGjwvqMINqfqwTOcC.jpg",
+  "f:adamaeovagabundo|1955": "qKBA03V9LvfpvcNfUgAwdydRSA1.jpg",
+  "f:adogsjourney|2019": "1cQQY3UzpQOodoa71yej3elNkqF.jpg",
+  "f:adrenalina|2006": "igYUSWIdkSoMCAhOST4jB746pQB.jpg",
+  "f:adverse|2020": "e2rzzyY2qNJNGE0jhBkTFTjiFpm.jpg",
+  "f:aempregada|2025": "aoBcz7hOFPdJS9aWMr1z4Gk76rN.jpg",
+  "f:aescavacao|2021": "1XWxZs5JOA2itGObDzLZLZeCfaE.jpg",
+  "f:afacedaguerra|2018": "arlwPVSQg3fsBCDhwORpiHnZjYt.jpg",
+  "f:afamilianoel3|2022": "fhARqtq7lAdahwGgTPMVWmpd5LG.jpg",
+  "f:afamilianoel|2020": "fhARqtq7lAdahwGgTPMVWmpd5LG.jpg",
+  "f:afavorita|2018": "nszjkLW4C7sy365xaawzbjfV6vZ.jpg",
+  "f:afera|2011": "8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg",
+  "f:agarotadosseussonhos|1998": "1iafCMS7cZ1mbZIMznPu3xqXeOI.jpg",
+  "f:agrandeilusao|1937": "f7TwILxVN93lWIynkl5aZniuLnD.jpg",
+  "f:agruta|2020": "nBdoS8tjWubpEyQnqmM6tpZR3GU.jpg",
+  "f:aguerradosmundos|1953": "hhskI8zwPqzE3wWA3gDNSCvF22z.jpg",
+  "f:aguinada": "9FD3g56LemToqsptPxHQJGkeReB.jpg",
+  "f:ahoradosvalentes|2025": "dXa93VNH1uF3IJyOIKyxsHooAIY.jpg",
+  "f:ainvasao2|1998": "zT6jdeKbBlGHpkFbWF7HZNv7rUB.jpg",
+  "f:ainvasaoocupacaoalienigena|2020": "k4PqKV5M9lIxrFreEIRmo3f5WEd.jpg",
+  "f:ajuventude|2015": "hMUnFKLmd42tUgammOf8QIlRk9.jpg",
+  "f:alarmedeincendioabaixodaterra|2026": "tURYBXokwJf4ROrNTc8W3YGLait.jpg",
+  "f:alemdaescuridaostartrek|2009": "hHUHMuTwYBcQRMYK9z8jHZucnD3.jpg",
+  "f:alemdalendaofilme|2022": "mV7o1s7q60nIAAqPHo0rHzAFyy5.jpg",
+  "f:alemmundo|2024": "uKJx2O6a8H77Gb7eXtSvbOeJnNu.jpg",
+  "f:alendaembuscadomedalhaosagrado|2024": "32n2nn5TzwfLfhrYY9iK2YPvFlx.jpg",
+  "f:aletraescarlate|1995": "o2qTYlB7N3W4btFfR8InAR8EAmM.jpg",
+  "f:aliceumaacompanhanteparisiense|2019": "4vRRkOOMwiykXXXqFY3WlevcmOv.jpg",
+  "f:alienvspredador2|2007": "i4L66GQxKEEEvvpOybMyPI7G9Lb.jpg",
+  "f:alienvspredador|2004": "i4L66GQxKEEEvvpOybMyPI7G9Lb.jpg",
+  "f:alvodamafia|2025": "6lX4ueVaWLNYF3Y3oRdz8unDI3q.jpg",
+  "f:amadrasta|1989": "xx3s9HORABYz3F3ZVPtomSANpYu.jpg",
+  "f:amaldicaodabelaadormecida|2016": "i8M9qjL1j47MYjxKjnLKEBHtg8j.jpg",
+  "f:amaldicaodachorona|2019": "x7GUGVMn8c9sMZeD1jZRsLoGQUc.jpg",
+  "f:amaldicaodafreira|2018": "k7hUTY2ANJzKa1bc2XT1pitKEbE.jpg",
+  "f:amaldicoada|2016": "mCLRN9c3n4OAxmKxucZLDpeFB2Y.jpg",
+  "f:amanhecerviolento|1984": "rq9EOXrBIWvDb5bey2vrUHlIui1.jpg",
+  "f:amanhecerviolento|2012": "rq9EOXrBIWvDb5bey2vrUHlIui1.jpg",
+  "f:ameacaterrorista|2010": "l0uZPc7dTiD9uogumrb1SMWbKMQ.jpg",
+  "f:ameninadosmeusolhos|2024": "c4Be1Ph4t3xo33tH2Ve0gdjhYHl.jpg",
+  "f:americandoctor|2026": "sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
+  "f:americanninjaguerreiroamericano": "krou0du5PObaJizEmCWSPCSZzoq.jpg",
+  "f:amigosparasempre|2017": "p4aTmyNu6TMi2uscX81MDHJxMAg.jpg",
+  "f:amoradadoslobisomens|2023": "uBDVCOmPK3ETFereVgo6WGymxjZ.jpg",
+  "f:amorasegundavista|2002": "537Qff5hjaNuwfcvpVJNYvPUrHL.jpg",
+  "f:amordeanonovo|2024": "nU1geEfVPwzrsmLHTenl2mMrbBW.jpg",
+  "f:amorderedencao|2022": "o5qpPwlaAbOH2teRowl9ThzEF2r.jpg",
+  "f:amoresejogosdeverao": "nZfra58X0bWqBFUbXXCXWvkax7q.jpg",
+  "f:amoreterno|2019": "eypGGvlpSiEpbeGkczyJCKboS4F.jpg",
+  "f:amorquesufoca|2024": "8udxgyoKaqAvsF6MlkhxNePCFzs.jpg",
+  "f:amortedodemonioaascensao|2023": "pYHypEGMKtFTSQqfWC6IJFeaz1J.jpg",
+  "f:amortedodemonio|2013": "pYHypEGMKtFTSQqfWC6IJFeaz1J.jpg",
+  "f:amortesalvouminhavida|2021": "n2S4AMsZG7PZmSLgDhPCKk5VakT.jpg",
+  "f:anicegirllikeyou|2020": "uuF7Smx3CDzknb8RbuxfIAcJKoi.jpg",
+  "f:anjosdanoite1": "4DraJB84CY1UX6IKEjdQbWEJcUQ.jpg",
+  "f:anjosdodesierto": "nzq4o4aLy29Qg9GXqiILCJM7Y9p.jpg",
+  "f:anjosnaterra|2024": "nzq4o4aLy29Qg9GXqiILCJM7Y9p.jpg",
+  "f:annabelle3devoltaparacasa|2019": "xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
+  "f:anoitedoslobisomens|2024": "qC7kejOLqMtY2Y2uoeAQuYsesnW.jpg",
+  "f:anovaondadoimperador|2000": "iN4nsXWzASSjYUIHUkwSJQ6b2UW.jpg",
+  "f:antrazeuasobataque|2022": "p4y4gYJktuu6Y40nzljVPbqFkEG.jpg",
+  "f:anuvemrosa|2021": "cMebkU27UYVoPg1FA12uHp6ilkM.jpg",
+  "f:aordem|2024": "tIf9aUyNljda9MG1pjlOLHCZ3b0.jpg",
+  "f:aoutrafacedaguerra|2019": "arlwPVSQg3fsBCDhwORpiHnZjYt.jpg",
+  "f:apaisana|2025": "gspluUUTwGMT33rR6YietqRIjok.jpg",
+  "f:apenascorra|2016": "5f0J6hKQV1jVkTeAkn72dotVYed.jpg",
+  "f:apesardetudo|2016": "wQVdvFw9SEfNdLpwdMS4MHbjtty.jpg",
+  "f:apresenca|2024": "oLHF1FezbFzI8JjCGrQ8QynajUj.jpg",
+  "f:aprocuradafelicidade|2006": "vHGC2sSh7pBWXY0qzMdPD7fcjzS.jpg",
+  "f:aprocura|2014": "vHGC2sSh7pBWXY0qzMdPD7fcjzS.jpg",
+  "f:asagacrepusculoluanova|2009": "z39dbVwa1iIihdUDHGiRy4tc2Ov.jpg",
+  "f:asaventurasdepeterpan|1953": "bcmbrRVVs0RxNczCFC57onjHmkJ.jpg",
+  "f:asbonecasdocrime|2019": "q9XvpKgnvuLaqE14CmrO6buXvn7.jpg",
+  "f:asgarotasdatragedia|2017": "1nAhVGPiCTwUGdNV6vy8sUh6VMu.jpg",
+  "f:asmeninassuperpoderosasofilme|2002": "qUW6cgfzc7Sg2WG337HENcELiF0.jpg",
+  "f:asombraeaescuridao|1996": "z0YX50s5LGugHnMlDNwT0OJl04D.jpg",
+  "f:asprovadorasdehitler|2025": "k7Ouy2t1lO4D0EhkBZ1p90J14eZ.jpg",
+  "f:asquatroestacoesdoamor|2024": "3zMWw061NcXTugwIxea2v7xKSyd.jpg",
+  "f:asquatroirmas|1933": "dK6VOmWScM0UwLWsIkoO2cbfVha.jpg",
+  "f:assassinosemrastro|2022": "reugPYZl9HFJbPVlOPLdmUxoGIn.jpg",
+  "f:assassinossadicos2irmaosfamintos|2024": "oD8NCw26rrZQvRvQSqy4qGQXCMW.jpg",
+  "f:assassinos|1995": "j9mnvnCP8N9YjpoGiiLqwSTnFs1.jpg",
+  "f:astoryofderry|2012": "9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
+  "f:ateamorte|2021": "JJOQF1c90qs35YNE3QLhBQQJJe.jpg",
+  "f:ateoultimohomem|2016": "mPnU3yKuZpmLjkVXGplhkpX31LY.jpg",
+  "f:atequeamorteossepare|2006": "aHL7unZQgSFKn6TFhEV7oPzpjge.jpg",
+  "f:atrasdalinhafugaparadunkirk|2020": "5OFNp1wuHnph8ytCE5HWyAFTLrz.jpg",
+  "f:atravesdasombra|2015": "sy73Cp21kAxFuoC3DLn7u9Z4LP2.jpg",
+  "f:attraction2ainvasao|2020": "zT6jdeKbBlGHpkFbWF7HZNv7rUB.jpg",
+  "f:aultimamissao|2018": "d6Dxr0Euzh8cGzkJ8h7unBX3A8l.jpg",
+  "f:aultimaviagem|1960": "bojgIXdqn5VbvO8EtQVsLXrepSb.jpg",
+  "f:avozdaresistencia|2021": "sKNKpWSJBWyceOIdZjEl0yTzZt2.jpg",
+  "f:badboysateofim|2024": "vnFFZ6Y1sudcrfNCioQW4e8NW5X.jpg",
+  "f:beekeeperrededevinganca|2024": "6Gw8MMtwE87W7rbrlmL2GnajFc5.jpg",
+  "f:belamaldicao|2021": "i8M9qjL1j47MYjxKjnLKEBHtg8j.jpg",
+  "f:belezanegraumaamizadeverdadeira|2020": "xKhhceZfAzrfgetI7j69bVJimOL.jpg",
+  "f:bemvindadevolta|2020": "21XmXFGL6wAOJhdXoFtWLUHSkZ9.jpg",
+  "f:benhur|1959": "m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+  "f:betweenheavenandearth|1959": "ib8nk5TorHvpkMuZF8ReMcyKg3E.jpg",
+  "f:bigbug|2022": "afOW9clWoB4iWMtMG7XZWQpgS7o.jpg",
+  "f:billythekidoforadalei|2019": "2vlhQKwzEPoZC5cTfzLHrmKjbsk.jpg",
+  "f:birdboxbarcelona|2023": "3rlU3gwaKobcdrmIBTRfyGcE6ew.jpg",
+  "f:blindado|2009": "pZV5RHdFUor2SKp3ywVCjFtiSff.jpg",
+  "f:bobiwinethepeoplespresident|2022": "gehzAC8zE85Qiyn5HcXgiky7W1W.jpg",
+  "f:borderlandsodestinodouniversoestaemjogo|2024": "pZFUo4exLI3WuOaMhlj9plRdOta.jpg",
+  "f:brinquedoassassino|2019": "cFAA6XeDXsSOTfztEOlXU25leen.jpg",
+  "f:broadtrip|2026": "8gGtvGzwyQIZeHECopX9OeLPjYH.jpg",
+  "f:brothersbyblood|2020": "dyvC5WQoSt6NoW9mbuFurDyqAug.jpg",
+  "f:buscaexplosiva5campodebatalha|2017": "scT71EjoMhoFUAddEzLMYDnvPlM.jpg",
+  "f:buscandoumvelhoamor|2013": "1Bb0qw8MwrJwHox6Rl1uyWkhnHf.jpg",
+  "f:cacadoresdafronteira|2025": "qaKdcFfWp8SlN4V2P4zEM6PSnvs.jpg",
+  "f:cachinhosdouradoseostresursosmorteemingau|2024": "1CgmX7TLTYi1q79r2iGIe3yPmg.jpg",
+  "f:callmebyyourname|2017": "qnf5Onsk236CdE5Lff93IX69gHf.jpg",
+  "f:calormortal|2022": "yadBGd39zQSBGBY6qjlPr5q1btI.jpg",
+  "f:cancercomascendenteemvirgem|2025": "wXOoMFofymNspnhkJCKyy7qleGc.jpg",
+  "f:capitaoamerica|1990": "5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+  "f:capitaohookasmaresmalditas|2025": "6AWwDt0nUh68dISgAWU72SbjQGF.jpg",
+  "f:casacomigocara|2017": "9PP5gusHiYiu22dFiBi6WFrC3jw.jpg",
+  "f:caseicomminhachefe|1998": "mMppx1cm3dPiHTcBJlSBXYs7bz1.jpg",
+  "f:cassinoinischia|2024": "bQlT58ClG3YPUXj2QuQSAUvxNTS.jpg",
+  "f:castigosdatraicao|2023": "u90aWvBPYjUl8HZa2aUMmucQZoT.jpg",
+  "f:cegossurdoseloucos|1989": "tiAZPZjZdNy7KZi9oTKgo0BOhUc.jpg",
+  "f:celularumgritodesocorro|2004": "dGuEWEfHJydS4AfkcfPLDVADYI0.jpg",
+  "f:cemiterio|2024": "7PQD7f5vGYlk79JipIMGUaBQOgA.jpg",
+  "f:cenasdeumhomicidioumafamiliavizinha": "fgcJGltC0kIyrfYQHaEdgC0Wiwa.jpg",
+  "f:chamasdavinganca|1984": "w9BZFaK8MEwKjLtyFUS5zoPIYo1.jpg",
+  "f:chamasdavinganca|2004": "w9BZFaK8MEwKjLtyFUS5zoPIYo1.jpg",
+  "f:chamasdavinganca|2022": "w9BZFaK8MEwKjLtyFUS5zoPIYo1.jpg",
+  "f:charliebrown|1967": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1968": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1969": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1971": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1972": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1973": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1974": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1975": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1976": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1977": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1978": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1979": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1980": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1981": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1983": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1984": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1985": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1992": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|1996": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|2003": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|2006": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|2011": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:charliebrown|2022": "ft7y7pAhyHT0GoA5d4CDI33J8Zl.jpg",
+  "f:cherryinocenciaperdida|2021": "qbSsR0IfnxdXZqfRMpH2PgLAbPV.jpg",
+  "f:cherry|2021": "qbSsR0IfnxdXZqfRMpH2PgLAbPV.jpg",
+  "f:cinderela|2015": "97uGphrufb7Yr2sP6EmHqPrE3Vc.jpg",
+  "f:cinzasdevinganca|2019": "oHPuJ63bNmyW9hJ3zziJDPiDJcg.jpg",
+  "f:cinzas|1975": "9k2zKeUfcKkAz1dGt5MP6dZMm4G.jpg",
+  "f:cobweb|2023": "lI1sqGtJM3PRGVuXvCUPbqeKJGQ.jpg",
+  "f:colateral|2004": "qozr94Nq4bJDBAWTecOBbikOJEQ.jpg",
+  "f:colombianaembuscadevinganca|2011": "yfocdCwsdaJQNOpXacHet1S3QEN.jpg",
+  "f:conclave|2024": "wWn78TMMw8yOdr5sG0Yl9v4saoA.jpg",
+  "f:consequenciasirreversiveis|2021": "3Oy3JB82dcKs8U9oWX1PqIkLsui.jpg",
+  "f:continueassistindo|2017": "sVZA7YLdTNzMGjGOARpbF6NvhJI.jpg",
+  "f:contosdodiadasbruxas|2007": "1wr3hBGt8oqpwJENmtXHYW40h5E.jpg",
+  "f:contratoperigoso|2022": "hhIvC2zTlh84Ij4brEI84sZFuq4.jpg",
+  "f:controle|2003": "bXZs5jGPToGzNNRlG6o88zomZ0y.jpg",
+  "f:coracaosatanico|1987": "x29lRNO7o6Vhf4SFxL3JqFoMujH.jpg",
+  "f:coragemsobfogo|1996": "mU3u0QFxYDywMgEzR1AEsvvHiwI.jpg",
+  "f:cortafogo|2026": "6V0FLzciqJh7d1Y4zXyyqLAKnTs.jpg",
+  "f:crisedameiaidade|2016": "5qKBVvYSOCKIgtTgxEVKAaMhrOQ.jpg",
+  "f:crypto|2019": "dgjNKd3LueeMyMBci7WwzuyKIfV.jpg",
+  "f:cyborgodragaodofuturo|1989": "3EDL970loaMozKVT36ovPFf9tRD.jpg",
+  "f:davinasceumrei|2025": "4GK7WiXuIaLecQDJZkmL8xieTIa.jpg",
+  "f:deardavid|2023": "f3HkD0GxSuOZehm370aSAdgpGet.jpg",
+  "f:deforaparadentro|2004": "dhP3Ph2Bl8Wzmn6iIZ6tYuPbfBb.jpg",
+  "f:deforaparadentro|2018": "dhP3Ph2Bl8Wzmn6iIZ6tYuPbfBb.jpg",
+  "f:deixadosparatras|2000": "944LdA7uTyUO5vYc3hvqv5aRFow.jpg",
+  "f:demonslayerkimetsunoyaibacasteloinfinito|2025": "41XdjOXGQoH0HTDNqEfwKGvGgwm.jpg",
+  "f:denovonatal|2021": "mo13I9sQURkQCkGxbNjMSiUkGsI.jpg",
+  "f:desaparecidaocasolucieblackman|2023": "bz44Ug0pzMwV0kjNTeS4y1lxUar.jpg",
+  "f:descendentesaascensaodecopas|2024": "pOb3V9j4pt546e93CLMYudp9uZq.jpg",
+  "f:desce|2015": "pOb3V9j4pt546e93CLMYudp9uZq.jpg",
+  "f:desconhecida|2016": "mrCLkSELIJrQASroujzy6ZHhY4m.jpg",
+  "f:desejodematar|2018": "yo2FRPhsifn044quPVyMtYlnoyZ.jpg",
+  "f:despedidaemlasvegas|1995": "fqgYqr5Nse89cU9a7dVHhd5lrPg.jpg",
+  "f:deusnaoestamortoemdeusconfiamos|2024": "hMLnHK0DuMciSHWkXQz6V4xg9Of.jpg",
+  "f:devoltaaosanos90|2026": "pKgzdwNqFPKJNcibY37klP6ySqE.jpg",
+  "f:devoltaparaopresente|1999": "uagAZJ5Uo0UUqk2nn8Geom42Mdh.jpg",
+  "f:diariodeumbananaagotadagua|2025": "l2d5qlzHPwdbpjQZb0BAqms7Dqg.jpg",
+  "f:digamebaixinho|2025": "jafRpwC4P67XFNb0V7Ym4Usp20T.jpg",
+  "f:dinheirofacil|2023": "l3pI4Nbe9vRC2cd7WsHtiMGZW0T.jpg",
+  "f:dirtyangels|2024": "nzq4o4aLy29Qg9GXqiILCJM7Y9p.jpg",
+  "f:docevinganca3": "2cqLnsT4yDWBSGte02iYkFNB009.jpg",
+  "f:doisvirgensnaamerica|2016": "p2lwzQkgAJAo6mGsbtc18yqmYSJ.jpg",
+  "f:dormindocomasoutraspessoas|2015": "thYomS3wTYDTRZaM98ADMfBiDxm.jpg",
+  "f:downtonabbeyograndefinal|2025": "yr3VU1spstT79VIddR08JjJ7r0Z.jpg",
+  "f:dragonballzopoderinvencivel|1993": "qwgp3aihvSPONoQh0gqWU4LrPDb.jpg",
+  "f:dredd|2012": "3C9xnn1OFAeKl3862jBlx5cU8GA.jpg",
+  "f:drive|2011": "602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
+  "f:dual|2022": "wDEse2TQRiyfhdlusSXBdkDOQRj.jpg",
+  "f:dungeonsdragonshonraentrerebeldes|2023": "tt23D7Mkg0dHhsWn3aN0hbslaFw.jpg",
+  "f:duplaperigosa|2026": "jYpk5Zun4VTWrplO3m9BHANi4S5.jpg",
+  "f:edoce|2019": "2cqLnsT4yDWBSGte02iYkFNB009.jpg",
+  "f:educacao|2009": "g8qln0DJWgUiFLWIA2uS4VAprWC.jpg",
+  "f:eleeumgato|2023": "um5LJhvVVUWBKs0jcUCAaNHHRXt.jpg",
+  "f:elenaoestataoafimdevoce|2009": "nUNvLGc3QeywVlRU5LSDj8mAn43.jpg",
+  "f:elrectangulodeangeles|2024": "m7fNUusKPO6hLUEbEazLj5GywsJ.jpg",
+  "f:embuscadafama|2020": "6xIvGhsiZeY5wKTKw8o0Fi7bey8.jpg",
+  "f:emcimadomuro|2019": "9f1tTenIreJSKAxuPpICFhrzw4d.jpg",
+  "f:emritmodefuga|2017": "1rYTtQ14rPB3KOgk5TjkUqiQFch.jpg",
+  "f:encontroarriscado|2021": "QBln6hXjtvNdNr1wrN1QHouL7N.jpg",
+  "f:encontroselvagem|2015": "3BkVOKJjlXoLRlMrWDDujIudPuD.jpg",
+  "f:entresombras|2018": "dnYDS04jdceKDP56gak5lntcZfA.jpg",
+  "f:eprecisoacreditar|2012": "7plzDbtgpmUCQXVF4fyoW3u82qj.jpg",
+  "f:esqueceramdemim2perdidoemnovayork|1992": "qffLHZU9mU0zqmOISnjir2oDEsR.jpg",
+  "f:esqueceramdemim|1990": "qffLHZU9mU0zqmOISnjir2oDEsR.jpg",
+  "f:esquemaderiscooperacaofortune|2023": "fLxXvMcpsK8fGKguP3wZ7Urb2ao.jpg",
+  "f:estadodeemergencia|1974": "eCXmQTNfnDehgjDsyLT1sDQ3qi.jpg",
+  "f:estrelasalemdotempo|2016": "6A1Jn0tooQYgi2C8sNz5OaIW98C.jpg",
+  "f:eternamentedemaispramim|2021": "11AJFCi2WJb8A8IT2i5ry9P4Iew.jpg",
+  "f:euvoltarei|2023": "pTUmZO6ApTUaHLY75WKkR2bSx69.jpg",
+  "f:exorcismusapossessao|2010": "9mNSRW05Y80iS9HdwvP5SIq4oL5.jpg",
+  "f:exterminio|2002": "c7M0eV2HjmqlDXSzLQ490lzluDH.jpg",
+  "f:fairyland|2023": "eZ3OgBMzR3UZEbm9otRYFBwL8Ao.jpg",
+  "f:farejandovinganca2cidadedoslobos|2025": "ppiw8K6xKibFY9u9u7HUWeBskuX.jpg",
+  "f:fatale|2020": "1oNRdWY4qU8bN4yGwnoxt6MTliK.jpg",
+  "f:fatimaahistoriadeummilagre|2020": "uhOvDIvkSrqkdFk8Bn6f8UNuntK.jpg",
+  "f:feiticodotempo|1993": "rhiOgetrHuYAIJkGjReCDkbEBJ5.jpg",
+  "f:filmannoncedufilmquinexisterajamaisdrolesdeguerres|2023": "wDOYIEHFnUWnK1Mx8WgMUBJWp6E.jpg",
+  "f:fivenightsatfreddysopesadelosemfim|2023": "yFAACqnL06GI8K5hABfKxh3byEc.jpg",
+  "f:foradecontrole|2002": "mVv91KbPaP2ngPe8HoytUgWLBAh.jpg",
+  "f:forcaparaviver|2014": "u6LiyErHRh067TAj6ahuOZlvUla.jpg",
+  "f:franz|2025": "V3tt7bdqsKUj6vXeZK1E7VK8EW.jpg",
+  "f:friendsthereunion|2021": "ik6jrK2gt2lFLzcq6lyLEmu9KRg.jpg",
+  "f:furiasobrerodas|2003": "ysYTf7VEPAtHWDgBMqqfsKWKadF.jpg",
+  "f:furiasobrerodas|2011": "ysYTf7VEPAtHWDgBMqqfsKWKadF.jpg",
+  "f:galinhapintadinha3|2012": "dh5RAkisuHtTtd2lTzT52f1qHdB.jpg",
+  "f:gatosordido|2016": "tkr7K8Y0xV1oIzmyA10JZvR78Ku.jpg",
+  "f:gattacaaexperienciagenetica|1997": "jRYML3ItfUZOR62AIbGJqt5k53A.jpg",
+  "f:gdn|2026": "aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg",
+  "f:georgeclooneyleadingman|2024": "ghd6tDRCQsK2Y5L3dFt3OzQCrEO.jpg",
+  "f:gigoloeuropeuporacidente|2005": "uJMMXK7Jqfrce8hPxr30XOvXjXQ.jpg",
+  "f:glassonionummisterioknivesout|2022": "zQJcENHbZUpLQ8RKYt9wTzcXCwv.jpg",
+  "f:goosebumps2halloweenassombrado|2018": "iP5MbYaPiD5zIUmLGVEhIA83A9A.jpg",
+  "f:greatwhiteserialkillerseaofblood|2024": "nKbqTGE6gMgL50zBAdANO1lYZIM.jpg",
+  "f:greyhoundnamiradoinimigo|2020": "5l1DwjqjZVJzv4ecE2yPnXIIU3C.jpg",
+  "f:greyhound|2020": "5l1DwjqjZVJzv4ecE2yPnXIIU3C.jpg",
+  "f:guardioes|2021": "i2UpjQ5CI9STnyv1UZitM6QBqwv.jpg",
+  "f:guerranasestrelasoretornodejedi|1983": "llaJ35p5e23ygDbqd0H3otJLWsA.jpg",
+  "f:hackertodocrimetemuminicio|2016": "6zHdhfnreagE3Bv6n7BXtC8gk6r.jpg",
+  "f:hairsprayembuscadafama|2007": "6xIvGhsiZeY5wKTKw8o0Fi7bey8.jpg",
+  "f:halloween2|2009": "iP5MbYaPiD5zIUmLGVEhIA83A9A.jpg",
+  "f:hampsteadnuncaetardeparaamar|2017": "xsAV68tOqj8oN5ALIwhpzVkxA9V.jpg",
+  "f:hardcoremissaoextrema|2015": "hWhH3rD0rzh9L1S9FMeHZkiChU9.jpg",
+  "f:harpiapresencamaligna|2024": "82qGoDfjSqYjwSAfeforpgku0IH.jpg",
+  "f:harrypottereaordemdafenix|2007": "tIf9aUyNljda9MG1pjlOLHCZ3b0.jpg",
+  "f:henrydangerofilme|2025": "ycddfSBZPE7z9VK4PqYELodmbxl.jpg",
+  "f:herancamaldita|1995": "rZv3aUkNngyZeiCgAjOEF5n0tve.jpg",
+  "f:historiadeumassassino": "mjjzpozbBAi5Xd4Y2SWbXKkNQfT.jpg",
+  "f:hoax|2019": "hK7s0dsNLGyEFokHyvyyTj1KCYL.jpg",
+  "f:homemaranhalongedecasa|2019": "8V0hpq8BUzauB06eEfr7AmyTzbK.jpg",
+  "f:homemaranhasemvoltaparacasa|2021": "lrexJi7P336iIwtogSq2OP7AVGJ.jpg",
+  "f:honey3|2016": "fKb2kGQzlC0YUoqxzprgZUsxnQs.jpg",
+  "f:honorsociety|2022": "61CZ4JxyaI462sFfLPhtyzRg4vv.jpg",
+  "f:hospedeira|2025": "7Wj9NLJaEUF9Cf0ovhuK0J7rJG0.jpg",
+  "f:houroflead|2020": "blmzVfnGZLwNWXTkONLvuqdqAZR.jpg",
+  "f:humane|2024": "sngVFA61zXSYo3jOjMdwbx66yoq.jpg",
+  "f:iceman2oviajantedotempo|2018": "15YPjrQK1usLkdL8DZFXIfPiiVi.jpg",
+  "f:ilnibbio|2025": "grGoqx51yAvbBMt723FAtIxDfWo.jpg",
+  "f:indomaveis|2024": "dDrMtnVgtDeecIgNchb9F8JcO5w.jpg",
+  "f:instintoselvagem2|2006": "kkOu8gVgkbuSEPDQi0BGCl3rVTI.jpg",
+  "f:invasorzimeoflorpus|2019": "lYy5EBxl8cwpyejcy85LgSdf34m.jpg",
+  "f:invencivel|2014": "qwgp3aihvSPONoQh0gqWU4LrPDb.jpg",
+  "f:invocacaodomal4oultimoritual|2025": "40nHGUfypLhlr7gJx8At1IbYkaK.jpg",
+  "f:iooultimonaterra|2019": "s1zlj72JhgveCoLLUuYayGcVyhw.jpg",
+  "f:itacoisa|2017": "uYxz0lIiNgErrPhQbSjUdwYxtFc.jpg",
+  "f:itcapitulo2|2019": "qjKvLv6Z2D9QWEOdnsrffguazHk.jpg",
+  "f:itcapitulodois|2019": "qjKvLv6Z2D9QWEOdnsrffguazHk.jpg",
+  "f:it|2017": "uYxz0lIiNgErrPhQbSjUdwYxtFc.jpg",
+  "f:ivyebeanentramnadanca|2022": "33rar2W6gp0ErhHxFMYzQkbqFpD.jpg",
+  "f:izzylyonoreidogiro|2020": "fQwtAKGz8OxPrwamqhv7vlX5WJ.jpg",
+  "f:jamaicaabaixodezero|1993": "kd00JwQlamiCRm2AylUPgsXcxYx.jpg",
+  "f:jaomemoriaspostumas|2026": "zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
+  "f:jerrymaguireagrandevirada|1996": "15hzyOCCiPbSQkgtUr4sdOJjQwO.jpg",
+  "f:jesus|1979": "9bdfGfWj3Ef9Gucrxysbcwyx7Uo.jpg",
+  "f:jimknopfelucasomaquinista|2018": "aaLmU8t6gxF44DhNgr5SpRGVE3P.jpg",
+  "f:jogadorno1|2018": "2sn3dMJYxhxCJ6cMCXAtBUjAeg1.jpg",
+  "f:jogoassassino|2018": "pPmxLP2eMJEFiY7KZ3WkSFQ1b20.jpg",
+  "f:jogodebruxas|2023": "jnJpUGzPdey2bj0jDtODGRu1SBY.jpg",
+  "f:jogoperigosovitimasdalegado": "r3cbG9vXgbP3PypCR9ILP7b6aSE.jpg",
+  "f:jogosmortaisiii|2006": "8LOtN2XDwAOB6xsjOhE1gi62XWg.jpg",
+  "f:jogosmortaisvi|2009": "5Yz4P9DCQS1Jb8XtvMDsSykc8Ta.jpg",
+  "f:jogosmortaisv|2008": "5Yz4P9DCQS1Jb8XtvMDsSykc8Ta.jpg",
+  "f:jogosvorazesemchamas|2013": "m1lky5ftnhLRpkoYWKssH8qvlRU.jpg",
+  "f:johnwickdevoltaaojogo|2014": "lBcQGk1ygGM2wYmpypFrPp0YohN.jpg",
+  "f:jurassicworldrecomeco|2025": "zuEC2i3I2P7QIcLoUJNBwqRYO4S.jpg",
+  "f:jurassicworldreinoameacado|2018": "pi23N55j5ezB2wvybgAFuSGrVHB.jpg",
+  "f:justinbiebernossomundo|2021": "iCzzCUgsFSlaEbgKKmJttSAUXGr.jpg",
+  "f:kalki2898ad|2024": "rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
+  "f:karatekidlendas|2025": "gnuSSOVBVWlKL8dFEGKRoOiiKTS.jpg",
+  "f:killerman|2019": "6wmE7rJ0YvGcDe5wBb3on7zludk.jpg",
+  "f:kingsmanocirculodourado|2017": "qo7MKvaaow436wqwYlPbq5zNhqM.jpg",
+  "f:kokodikokoda|2019": "45AhARdSylYfml2Vkq2UFuafXty.jpg",
+  "f:lamadone|2025": "cUKcTFW9ScAPqDRfIAtwsF5N6iI.jpg",
+  "f:lambadaadancaproibida|1990": "joJZ7GSY0ZeJwFKUA8Nd0ItZyhV.jpg",
+  "f:ligadajusticacrisenasinfinitasterraspartetres|2024": "xwmo4ZGTyGe82LL6E2yoCmf5OVv.jpg",
+  "f:ligadajusticapontodeignicao|2013": "vskdMrZjpNO4iOO3DvKG3iEzvVn.jpg",
+  "f:ligadospelosangueboundbyblood|2021": "dyvC5WQoSt6NoW9mbuFurDyqAug.jpg",
+  "f:ligadospelosangue|1993": "dyvC5WQoSt6NoW9mbuFurDyqAug.jpg",
+  "f:limitedahonra|2017": "2Z5w1GVHSU6qPTGMnGuoIQWKtNO.jpg",
+  "f:lutapelafeahistoriadopadrestu|2022": "hgbPZfE7kIB8QXppksiexuZKoE2.jpg",
+  "f:m3gan|2022": "d9nBoowhjiiYc4FBNtQkPY7c11H.jpg",
+  "f:manchesterabeiramar|2016": "cy7fOIXX0MO2HXnTE3Lf0NwjQfN.jpg",
+  "f:marthaargerichconversasnoturnas|2002": "ypwq2GDMuB50tCTHTETwgixSy5V.jpg",
+  "f:mazzaropiocineastadasplateias|2002": "rAcTZc4bxkcOnhX3hlfiGuH32Q3.jpg",
+  "f:mazzaropi|2013": "6Hjz8BhdKCzTEaLsa4G92oZ1U7a.jpg",
+  "f:mechamepeloseunome|2017": "qnf5Onsk236CdE5Lff93IX69gHf.jpg",
+  "f:medoprofundoosegundoataque|2019": "mIzmRFJWjMiC0EgFu0kEjFFm221.jpg",
+  "f:meetmeinthemargins|2026": "8H82OZ0JFuFQqFFzxtmiSE1dI58.jpg",
+  "f:meiogravida|2025": "qh4H7H0XYv9TJ0ZSFsOc64NUG1W.jpg",
+  "f:memory|2022": "reugPYZl9HFJbPVlOPLdmUxoGIn.jpg",
+  "f:mensagemparavoce|1998": "xWReGRSFuAr7tuPA3k67gtThix1.jpg",
+  "f:mercyblack|2019": "6e0eblwQS11J5ZBb5PNoigCKWGB.jpg",
+  "f:meuamigototoro|1988": "23KKTxDg6rxZVc66bloQQdPSr29.jpg",
+  "f:meumalvadofavorito4|2024": "s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
+  "f:meupaieolendariotita|2023": "fl0JWXNFrW0s5bkWkfIVao7MwUZ.jpg",
+  "f:milleniumagarotanateiadearanha": "gdOGc31t1DGEkiqPULVuFvTiXZn.jpg",
+  "f:millenniumagarotanateiadearanha|2018": "gdOGc31t1DGEkiqPULVuFvTiXZn.jpg",
+  "f:minhaculpa|2023": "a59iGvF609yAZ5tfZUoQ3XipeQH.jpg",
+  "f:minhamaeeumapeca2|2016": "eDApDWU6r9zxk9MZLc6rfnBb3vu.jpg",
+  "f:minhavinganca|2021": "2cqLnsT4yDWBSGte02iYkFNB009.jpg",
+  "f:missaofinal|2018": "yKQjrwgEkPOGel3JKT2neJzu0jh.jpg",
+  "f:missaoimpossiveloacertofinal|2025": "yKQjrwgEkPOGel3JKT2neJzu0jh.jpg",
+  "f:missaoimpossivel|1996": "yKQjrwgEkPOGel3JKT2neJzu0jh.jpg",
+  "f:missaoresgatevinganca|2025": "ubTSiHBDqxokwAFTgmReY79XCw1.jpg",
+  "f:misterioemparis|2023": "pf1dQDb55mJ13KQMEYa4O0fni64.jpg",
+  "f:monstro|2003": "cvdCMFP0pNYXtWXVuRD5Hqp6vuT.jpg",
+  "f:morandocomoex|2021": "9rKQrU9vNnYUaQPXHGjAFjespVV.jpg",
+  "f:moscowondeoinesperadosempreacontece|2021": "rpx5ovQiayGfAi9DmrjMLbzdapi.jpg",
+  "f:muzzlecityofwolves|2025": "ppiw8K6xKibFY9u9u7HUWeBskuX.jpg",
+  "f:myweirdschool|2025": "y0rRAxg4WBC91IKRAaGckQysrG0.jpg",
+  "f:namiradosassassinos|2012": "5budCsk6JFqMqDxaNepW1Py5s78.jpg",
+  "f:naoalimenteascriancas|2024": "lapUdWQkuMvrTLHj6f1eMP9YtAy.jpg",
+  "f:naonaoolhe|2022": "eyOw2kAOad2MNVsjMFmfzavB51h.jpg",
+  "f:nasolidaodanoiteassassinatosnamansaobansal|2025": "9bZc7kigr1L9UDlDBELH0OXvC42.jpg",
+  "f:nasprofundezasdomarsemfim|1999": "gYWT6sqZ5eDH5n8sqY6qrIZsHqE.jpg",
+  "f:natalsangrento|2012": "tGKI0beu1B7eLEkMAMT5nNToKFZ.jpg",
+  "f:natalsempreeparasempre|2019": "w9JKc9hmB5AsNtINi6BvLYUhH61.jpg",
+  "f:negociosforadecontrole|2015": "tU4U3FR7WoDWphFakkIuiktOb99.jpg",
+  "f:nomadland|2020": "pLwarSuyUjw6vF0U6JhlHzAa1Gp.jpg",
+  "f:nossaculpa|2025": "tPq8xqhsTYZzUGwMKuksa0eyeGZ.jpg",
+  "f:notempodedeus|2015": "tsJk5a0Az90IZMT0MkvAOkJxzqy.jpg",
+  "f:novayorksitiada|1998": "kqUhqsiPdJBh0L21OjmuBzdl9OC.jpg",
+  "f:novayork|1992": "9MSUfsUmOFP0v4HFn1k0faZkH25.jpg",
+  "f:oak|2024": "lcjQ3b8LS464bl36Br9HXni6Y0c.jpg",
+  "f:oassassinatoderachelnickell|2026": "ArCOJVC5fYvmsxEyzoxvgugJnon.jpg",
+  "f:oassassinobtk|2005": "htsK4pcE3k7EtFRgEnoOujXDV1F.jpg",
+  "f:obalconista3|2022": "AqkD9kVLULmbMdeCJKktriaUnC1.jpg",
+  "f:obingomacabro|2021": "rTE4Dd4qU3Zabto5CkltlwYRSuZ.jpg",
+  "f:observadores|2021": "bOFs0xHCOSTvIUYL0LDd5qcuuDB.jpg",
+  "f:ocaminhodoperdao|2010": "vKdZchcJoXtvz7LCoM1bj65zgRC.jpg",
+  "f:ocaminhoparaeldorado|2000": "oaj2kKqOyFEo4Mj2Y12rwbjgv8u.jpg",
+  "f:ocaminhoparaocoracao|2022": "cQWCxsq5weZNnJ9Jen6hliN49rX.jpg",
+  "f:ocampeao|1979": "cQWCxsq5weZNnJ9Jen6hliN49rX.jpg",
+  "f:ocarnavaledepele|2025": "75N4rVhyIsw2qQqYSnoxWaw3GBE.jpg",
+  "f:ochamadodafloresta|2020": "1SIlV2p8355FAuKTGje9ZgtXujN.jpg",
+  "f:ochamado|2002": "4skN151KEKtJQSLJ7zkWSDGE0DJ.jpg",
+  "f:ocloset|2001": "gXSYeYlbx3XYHi9zeZdvjEKatTZ.jpg",
+  "f:ocomecodonatal|2019": "j4RVAtM99Q4gJX7xrp6rVzOZCzA.jpg",
+  "f:ocondedemontecristo|2002": "zpg7yCvUVhFZUzSnI8qETAUhCt3.jpg",
+  "f:oconfronto|2001": "4vLhF6R3lmhTjTVUdK4gI1s5a8v.jpg",
+  "f:ocontador|2016": "d74WpIsH8379TIL4wUxDneRCYv2.jpg",
+  "f:ocorpodaoutra|2021": "AmdzJd8Z37Q85FtPiwhBwXC2IJr.jpg",
+  "f:ocultodechucky|2017": "sPwKVpuWmw9OAhs9hgxVf2n3P7Y.jpg",
+  "f:odiario|2024": "7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg",
+  "f:oestranhomundodejack|1993": "g6zcll9bcAmoVNiMxt4wmVwTl5f.jpg",
+  "f:ofeitico|1996": "tpMOTFPD61Y0xfx0JKpGRoWg9sT.jpg",
+  "f:ogangsteropolicialeodiabo|2019": "nLNKX18xxW6RpkARYrmxDZvuB8r.jpg",
+  "f:ogato|2003": "sf1LYJHEw8SL5yanxtuUwlUdZKn.jpg",
+  "f:oimpossivel|2012": "yKQjrwgEkPOGel3JKT2neJzu0jh.jpg",
+  "f:oincrivelmagicoburtwonderstone|2013": "jN0qy0kzynK1PhQt03nfdg9v23F.jpg",
+  "f:ojuizo|2019": "zVdOTQ7ioVKhIwEMxILfqTbqzsq.jpg",
+  "f:oldboydiasdevinganca|2013": "vLbmmqa3Ys03biY6kkzMEHdIGBD.jpg",
+  "f:olegadobourne|2012": "9WdJnxWmEHXctz0wZLtVyQ9N4ZC.jpg",
+  "f:oliver|1968": "AqjEHCoGou8QjY5Yh9JyQ57ut9Z.jpg",
+  "f:omalnaoexiste|2023": "cfEsxQUoJTAk9rwg6A58s7m7bjn.jpg",
+  "f:omisteriodacasadolago|2022": "pvljuudKCx99ILd4fFAgU5tXv8U.jpg",
+  "f:omisteriodosamba|2008": "s2lS5pi8toAK9abaXn9USIApJCv.jpg",
+  "f:omniscientreadertheprophecy|2025": "wDt1suCiTLJTKbE9JUyhGTeImua.jpg",
+  "f:ongoru|2026": "2dlXexLn0PJzzsqVRlxaREBNTJ4.jpg",
+  "f:onoivodaminhamelhoramiga|2011": "2ZqBcpueADR7HJsPkbDLngAE8d3.jpg",
+  "f:onucleomissaoaocentrodaterra|2003": "8fgCPqrF94rfXw4cSJjexxcGL8l.jpg",
+  "f:opacto|2023": "pTQZT9R6YjKrweJ0llPtq57j1Z0.jpg",
+  "f:opadeiro|2007": "2deqSt3Z3OXgBfLvUn9jASrKa1c.jpg",
+  "f:operacaofoxhunt|2025": "qd3it6YwCa199m7nYwelAqeB1G6.jpg",
+  "f:operdoado|2021": "6qDIG0G0ARjgej8pOoazZqzi3Uz.jpg",
+  "f:opolicialeodiabo|2019": "nLNKX18xxW6RpkARYrmxDZvuB8r.jpg",
+  "f:oprecodeumavida|2022": "cs6UlHXUrdN2bQPe4pCPUMUAyMD.jpg",
+  "f:opredadoracacada|2022": "fN3BwP708vnmCTQpCMJrmzv6mN6.jpg",
+  "f:oprimeirotiroalendadewyattearp|2019": "ljv0GaDP1BDt8HbxTMlU6ylnoaJ.jpg",
+  "f:oprincipedonatalobebereal|2019": "3K0pmPNutVzuZ0gmy4din6kMKhw.jpg",
+  "f:oprincipedonatal|2017": "3K0pmPNutVzuZ0gmy4din6kMKhw.jpg",
+  "f:oquartodosdesejos|2019": "5HzK757cMoFxbRGxn8xo3gBUJcu.jpg",
+  "f:oquebranozeseosquatroreinos|2018": "qQziRQeYUIc9I3lVEcdwQJGy5dS.jpg",
+  "f:oqueeumamulher|2022": "6e4AxyAHSSgnBH0ns35RdyzZG97.jpg",
+  "f:orefematentadoemmadri|2023": "aDx49ejZlYewu89zn16JN7pMFeP.jpg",
+  "f:orefugio|2020": "qxjTZevSeeqULA33ZlktsSltr26.jpg",
+  "f:orefugio|2026": "qxjTZevSeeqULA33ZlktsSltr26.jpg",
+  "f:oreinoanimal|2023": "69ZVRhrnIeF68XX2Piu8qkc5tRZ.jpg",
+  "f:oreinodospesadelos|2023": "4L3KEAR1XcpdrXMtAmHaVGhCDXb.jpg",
+  "f:oritmodavinganca|2020": "jZXUktfFwCT6zrz830SmupHClsV.jpg",
+  "f:oritual|2017": "fQv7neaPTFjBzvKkysAA6FXDIz7.jpg",
+  "f:oritual|2025": "fQv7neaPTFjBzvKkysAA6FXDIz7.jpg",
+  "f:oscacafantasmas2|1989": "hacjLeFkaqtsb3r9waXUeSoPUnn.jpg",
+  "f:oscacafantasmas|1984": "hacjLeFkaqtsb3r9waXUeSoPUnn.jpg",
+  "f:oscarasmalvados2|2025": "dbpNAldCtWjotI4vEiphPrz8DJh.jpg",
+  "f:osegredodelyla|2023": "kzbKcWmge20gbD1hnsUVILHRvsv.jpg",
+  "f:osequestrodometro123|2009": "bFU7CYHAaiOYN7nLCRgw60fIkJR.jpg",
+  "f:osequestro|2017": "7vKAdGqnYWWMw4bTrvWA2WBbNSm.jpg",
+  "f:osequestro|2023": "7vKAdGqnYWWMw4bTrvWA2WBbNSm.jpg",
+  "f:osestranhoscapitulo2|2025": "bMrUruq2lT3b7xwC5y3vEidGYfZ.jpg",
+  "f:osestranhos|2008": "bMrUruq2lT3b7xwC5y3vEidGYfZ.jpg",
+  "f:osfantasmasdasegundafeira|2022": "7NudZ8Q8cVt5jf5VAzkK59tLBus.jpg",
+  "f:osfuteboleiros|2018": "8ONtcNySNiAogcZWODCCGB1R6ZB.jpg",
+  "f:osirmaoscaradepau2000|2000": "nCoY8UK2x4DWpICipL40Hg4cDmO.jpg",
+  "f:osjovenstitasmissaotoquio|2006": "oGBqTcA3sTLbcUy4s07RIYcGy2J.jpg",
+  "f:ospaqueras|1969": "8huDkXAamso5ea36w8JqcA7qNIt.jpg",
+  "f:ossmurfs2|2013": "52p2PtBAebB0HwvfY5YIowT7sFI.jpg",
+  "f:ostresmosqueteirostrapalhoes|1980": "aWvE2QfjyRMQVUPiiiU0CLVO8xL.jpg",
+  "f:otelefonepreto2|2025": "p3epSUdF9qSWWHTBlA3mJ0w2i2Y.jpg",
+  "f:otemperodavida|2003": "t7FRLhxW4uCrX6PiUKxj66CdM8h.jpg",
+  "f:otempoquenosresta|2025": "t7FRLhxW4uCrX6PiUKxj66CdM8h.jpg",
+  "f:otrolldamontanha2|2025": "4WOmwPpQ2NeACRm2FMDnVhevb7G.jpg",
+  "f:otumulodosvagalumes|2005": "dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg",
+  "f:oultimorefugio|2024": "95pve5bSSHQ695P5bKivC8oe2QY.jpg",
+  "f:oultimoritual|2021": "40nHGUfypLhlr7gJx8At1IbYkaK.jpg",
+  "f:oultimosuspiro|2018": "prkigyI1SgeJ9yTdPw5kxsp2XkK.jpg",
+  "f:ovendedordepassados|2015": "yEDegnyXrIDoTKCWHvqCuOhzgOB.jpg",
+  "f:overaoquemudoutudo|2024": "skM2u0a6P8c4pDERYK2y2iNst5l.jpg",
+  "f:ovingadordaiugoslavia2|2024": "fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg",
+  "f:ovingadordaiugoslavia|2017": "fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg",
+  "f:o|2001": "vzmIilvyxhhS5mOtUNBbEaAA9dQ.jpg",
+  "f:paddington2|2017": "bVAplALQBfKNRrAdOWol6T49Yw6.jpg",
+  "f:paiemdosedupla2|2017": "inZWZUAOSKUHYB91ZEKrvgJufM7.jpg",
+  "f:paixaoobsessiva|2017": "1UJjJCZLHbeBidD9RxVZLDZXypn.jpg",
+  "f:panico4|2011": "6yTKpQpSzxWweaVEvhZMfGO0m1Z.jpg",
+  "f:paniconafloresta3|2009": "nFpU0naw8VeaaoWhXRla05WjyTm.jpg",
+  "f:paniconafloresta4|2011": "6yTKpQpSzxWweaVEvhZMfGO0m1Z.jpg",
+  "f:paniconamontanha|2021": "zsATKx7B970yqPNri093CE7DUBW.jpg",
+  "f:paniconolago3|2010": "pms0w4qAQ0roWzd8T1AcKtZHpEz.jpg",
+  "f:papagaios|2025": "a5PPcTeRdlV5VfvtoTlVR1EC8dG.jpg",
+  "f:peoplejustdonothingbiginjapan|2021": "d2wft3qQX1fCqPTUdujwxhj9S23.jpg",
+  "f:pequenasiberia|2025": "uIgwLgltdbJtJHwkemdl32w27Ye.jpg",
+  "f:perdereganharumpouco|2023": "d45rHJsby26TSakc5ahkdmE72YH.jpg",
+  "f:perdidopracachorro2|2011": "czTdyOQmxRmziru9e4ZElHM7rhB.jpg",
+  "f:perfeicao|1985": "z693uKD7j3zcdX0zVMQPIA3cSZf.jpg",
+  "f:perigodasprofundezas|2024": "dsXqBhf0pYlrnFshx63mXftQ9Uf.jpg",
+  "f:perola|2022": "xxMltz3kizRdQbnZznGEuF16cik.jpg",
+  "f:peterpanpesadelonaterradonunca|2025": "5p0wQ24CWJ4rBxcJtBNs0uc4ech.jpg",
+  "f:peterpan|1953": "bcmbrRVVs0RxNczCFC57onjHmkJ.jpg",
+  "f:peterpan|2003": "bcmbrRVVs0RxNczCFC57onjHmkJ.jpg",
+  "f:peterpan|2015": "bcmbrRVVs0RxNczCFC57onjHmkJ.jpg",
+  "f:planetadosmacacosaguerra|2017": "n336SuXSxpQkrzWJbSAeWFcKWy4.jpg",
+  "f:planoemfamilia2|2025": "aLgvLNWETZ2wtPzU3E7lavEpCJw.jpg",
+  "f:planoemfamilia|2023": "aLgvLNWETZ2wtPzU3E7lavEpCJw.jpg",
+  "f:poderalemdavida|2006": "dt6YQouXmXAwFktUA1F5xwajNlh.jpg",
+  "f:poderesextraordinarios|2018": "fKJECMy7sikWhlCu0qUJkzZbF7J.jpg",
+  "f:poderpolicial|2024": "5nYbyTa3w8Ijid53exglHX25A3x.jpg",
+  "f:pokemonmewtwocontraatacaevolucao|2019": "54TouWa5dWkxPtuzoqVEbgUWBVT.jpg",
+  "f:pokemonofilmemewtwocontraataca|1998": "54TouWa5dWkxPtuzoqVEbgUWBVT.jpg",
+  "f:portoprincipe|2023": "jY2o0TPvATZ1bIpP8UUEPJvVrkP.jpg",
+  "f:powerrangersofilme|1995": "2cwqXv7yGZH1csl8xshmaJurNZM.jpg",
+  "f:praniknarozeninam|2023": "adodWgk2sQ7qcZQjRA3ViD1yJM2.jpg",
+  "f:predadorassassinodeassassinos|2025": "j9mnvnCP8N9YjpoGiiLqwSTnFs1.jpg",
+  "f:predadorterrasselvagens|2025": "7AYPGnLTmU6zDtMMAWqeUkCi7Tw.jpg",
+  "f:preparacaoparaaproximavida|2025": "2JfZejAw4wZtI7sJDBnLkrjvzlN.jpg",
+  "f:presenteamaldicoado|2021": "23uSJrE1MlFgFBhLZGqBPRLpGPp.jpg",
+  "f:presentemaldito|2025": "mPXAjDpPmqt4I6xaKridg0zZ5mR.jpg",
+  "f:prey|2022": "fN3BwP708vnmCTQpCMJrmzv6mN6.jpg",
+  "f:primetimepreachers|2026": "2DhObi3tET5JtvGP1BwvXdbkQv2.jpg",
+  "f:procuraredestruir|2020": "uLurpF4Ay29oTnfsJJBXwWNuCmS.jpg",
+  "f:professormarstoneasmulheresmaravilhas|2017": "9Mk4VMhOnRa6lTMNcJ7lpxbRsrr.jpg",
+  "f:projetonataldossonhos|2020": "3MxP1rjMaTIuGCSXbH1GvC9RJxx.jpg",
+  "f:propostaindecente|1993": "lprpE4mfo0Fek6Gk88NQ5LSIhqT.jpg",
+  "f:purplerain|1984": "vkQmzaSuDj8QyXmwNhCceCAmwUe.jpg",
+  "f:quandoamortesussurra2|2024": "5Vl2YhdDrI1ytY67tN9zjTpHKeQ.jpg",
+  "f:quasemorta|2023": "aVasblXf2bU7SSLiygd0ra84sUM.jpg",
+  "f:quatrohistoriasdedesejo2|2023": "hPJ8I4ehMFEp9bmOg12Ay7gg021.jpg",
+  "f:quebrandoasregras4|2021": "saL9WwmfVoaoeg1tVjyetnF1FEk.jpg",
+  "f:quebrandoregras3naoserendam|2016": "1ws12NsCd7aTOcUget1sAh8PO1z.jpg",
+  "f:queenandslim|2019": "qfIJOmsiBcum6EGosiy5gTF6ihk.jpg",
+  "f:quemaleufizadeus2|2019": "pgz1Yq4sn0ClNKhy3pKvLl0kAeY.jpg",
+  "f:quemmatoupixote|1996": "ham9Qy2FVuyIHiaznkC4971hrDZ.jpg",
+  "f:queridodavid|2023": "f3HkD0GxSuOZehm370aSAdgpGet.jpg",
+  "f:reencontrandooamor|2016": "ibjfsnOWM33lOSbLrEvkF70yU4c.jpg",
+  "f:reflexoesdeumliquidificador|2010": "wVIbeWPhyGJE5rGRbUWeLyNJ6JX.jpg",
+  "f:reiarthuralendadaespada|2017": "vVvc4XRnUMGBMAhtWVzHdySIJzm.jpg",
+  "f:reinoanimal|2010": "69ZVRhrnIeF68XX2Piu8qkc5tRZ.jpg",
+  "f:relic|2020": "3wZ0gxLqsPleneFSTZILmM3BE8Q.jpg",
+  "f:resgateemgrandealtitude|2025": "uSRYJ3rdfQB17kZw1SV43FFQ8kl.jpg",
+  "f:retornoaseul|2022": "qpHImBbjf8mZlmRL5aE3tftapbR.jpg",
+  "f:revoltadosmales|2021": "cIOpnXEil7KyVlEAd4aqdGXBz3e.jpg",
+  "f:revolutionrent|2019": "fuuxg6rfd2KOISI7sKQpsBCOHHb.jpg",
+  "f:rikiorinocerontecorajoso|2020": "gUcmK9VcMLRMPvpbaKW0Rqekrcx.jpg",
+  "f:ripd2riseofthedamned|2022": "g4yJTzMtOBUTAR2Qnmj8TYIcFVq.jpg",
+  "f:robinhoodaorigem|2018": "aGkgDTOfgiXUIWC52tjFUZnzrWZ.jpg",
+  "f:roboselvagem|2024": "gAHNIZKG8fmK7njOTpMmLKJXiag.jpg",
+  "f:royalteenprincesamargrethe|2023": "tB12J8SZTlQZbmQLPqQEP3dnF2j.jpg",
+  "f:rrrrrrrnaidadedapedra|2004": "nq3tnnoLpJFoODLzOq5ZHPuJ8N8.jpg",
+  "f:russellbrandopensecret|2026": "y69KNVpj3emldDfZ8lV2DuHYdye.jpg",
+  "f:sanguedepistoleiro|1958": "iehRN7KNPu5KpzR1Sw35tJugBeO.jpg",
+  "f:sanguefrio|2023": "iehRN7KNPu5KpzR1Sw35tJugBeO.jpg",
+  "f:scoobydooofilme|2002": "Nu9v0wUacgq73ggOAKsz4ZtZ2K.jpg",
+  "f:scoobydoo|2002": "Nu9v0wUacgq73ggOAKsz4ZtZ2K.jpg",
+  "f:scoobyofilme|2020": "Nu9v0wUacgq73ggOAKsz4ZtZ2K.jpg",
+  "f:scottpilgrimcontraomundo|2010": "l7EGWWmBiXsL7L2yBV69shGUclH.jpg",
+  "f:segurancadeshopping2|2015": "dJ52hQePdIAUVcDEIMmeTUr4vhY.jpg",
+  "f:selena|1997": "j8xX3yBAFOayfSaImgLZPnAcdWz.jpg",
+  "f:sempreaoseulado|2009": "x1wvmDOD6OBBNhoTAFNfZ5eRofa.jpg",
+  "f:semprevioaviso|2024": "8gcW6GZ6N7pVivQtqo0gF7a66Rk.jpg",
+  "f:semrastros|2020": "blmzVfnGZLwNWXTkONLvuqdqAZR.jpg",
+  "f:semsaida|1987": "hiGt4yWdE3HD8CcLnicmjmK1ypc.jpg",
+  "f:semsaida|2011": "hiGt4yWdE3HD8CcLnicmjmK1ypc.jpg",
+  "f:semsaida|2022": "hiGt4yWdE3HD8CcLnicmjmK1ypc.jpg",
+  "f:sepultadovivo|1990": "r4YtUC2fH3dtSXCUKaxDXfniHdw.jpg",
+  "f:seriouslysingletoo|2026": "xg15Y9qSxMwXULRSO5vNLtTBNeK.jpg",
+  "f:sextafeira13parte3|1982": "2JUrKzYAMSjlYwmfP2OXgNHjBms.jpg",
+  "f:sextafeira13|1980": "rdrVW0qN16Ho8BDwmcqW9oLQtn3.jpg",
+  "f:sextafeiramuitolouca|2003": "zcCZ7LaN6Ly20Tu6Hdw44RRiBEI.jpg",
+  "f:shadesofdesire|2023": "iyp0W828SdsN7VxwMr0Yo9ZjyUp.jpg",
+  "f:shadowforcesentencademorte|2025": "bTBBZ8ZTf4Yg3JOZ3swl6sUwpIY.jpg",
+  "f:shirleyparapresidente|2024": "nQebhPtuFAP7VOe8j0nzM4aHq79.jpg",
+  "f:shopkinsaventuraselvagem|2018": "u6SuXzWrfX5OmSznf3J175DG5X7.jpg",
+  "f:sicarioterradeninguem|2015": "iz8j7Cii58IzvYq4YQeMNXiwE7B.jpg",
+  "f:signalone|2026": "bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
+  "f:silencio|2016": "jhI6yOoWaLZwlnmBuEdqr3T3Zzx.jpg",
+  "f:sing2|2021": "3GR2a4IGp83ekkKQLB08IcUmc2S.jpg",
+  "f:skinamarinkcancaodeninar|2022": "yYI9HBPxVzPZosQBJOXV2QGdcZK.jpg",
+  "f:snoopyapresenta12diasdobeagle|2026": "AccTOvxpGMfPM8mO8GrAxUY8zix.jpg",
+  "f:soberano|2025": "fAqJZenV3MOusy1ldi9asHve8YK.jpg",
+  "f:sobocodigodahonra|2025": "d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg",
+  "f:socialmediakilledthemoviestar|2026": "fS780VbvIsPtDXHkRvDBBHDtTAz.jpg",
+  "f:socorrovireiumagarota|2019": "b4Vt2IKLYpCRvouqGNj4hbft4Vk.jpg",
+  "f:soldadouniversaloretorno|1999": "gyEU0k0oMbqMysyZr4xVUegxpSl.jpg",
+  "f:sorte|2022": "f1Fc5IPLbOsGidnudNpL2RTVoKm.jpg",
+  "f:southparkpostcovid|2021": "cwzVL5KCadmQKZS6jC0j7hw86o.jpg",
+  "f:spidermanfarfromhome|2019": "8V0hpq8BUzauB06eEfr7AmyTzbK.jpg",
+  "f:sprayjet|1986": "wTtkYbCxgxm3ZzFujQZ62XaJDJF.jpg",
+  "f:springsteensalvemedodesconhecido|2025": "ZbKU1buIabrW4b5seDoHY5HkeF.jpg",
+  "f:starfishvozesesegredos|2018": "9dzSOqAT2SiXuURJGAJJMTQpdxs.jpg",
+  "f:startreksecao31|2025": "eW1F4mCDLx0ydW8PlMq0uqvVDty.jpg",
+  "f:starwars6|1983": "llaJ35p5e23ygDbqd0H3otJLWsA.jpg",
+  "f:streetflow2|2023": "ei6d2JFKaS0vJHReUP8hEfNBjPa.jpg",
+  "f:streetflow|2019": "ei6d2JFKaS0vJHReUP8hEfNBjPa.jpg",
+  "f:superinteligencia|2020": "uupcc4ZF7BV4ofsSIArOkffXwWy.jpg",
+  "f:superintelligence|2020": "uupcc4ZF7BV4ofsSIArOkffXwWy.jpg",
+  "f:swatforcaletal|2019": "lr7fU8UsJio5sYFPeWy5OLgYsHT.jpg",
+  "f:sweetriver|2020": "9kP8AGABidt3KTW9GD3s8SfdsFL.jpg",
+  "f:swordartonlineprogressivescherzodocrepusculosombrio|2022": "tPCpAZmw1wUMxkVWvOgFmaZq4zp.jpg",
+  "f:syndabocken|2023": "fYdBJVjdCFG0CP4sT7TX79rkIHX.jpg",
+  "f:talltales|2019": "wB9Q95jA8B0cMZQDTsVn3pRfHcX.jpg",
+  "f:taolegalquantovoce|2020": "uuF7Smx3CDzknb8RbuxfIAcJKoi.jpg",
+  "f:terapiadecasal|2020": "lXvccIkJtVlnrRJcCveQ5rZT5IZ.jpg",
+  "f:terrorabordo|1989": "1i5j9mz9uFueuBcRVjDeA4Jh5AB.jpg",
+  "f:texanoporacidente|2024": "6c4v8x9xHHLX5FRTUewLNLwj1M8.jpg",
+  "f:thebananasplitsmovie|2019": "3ut1Ji6mEkO3bHW4xUEazNOb32W.jpg",
+  "f:theburntorangeheresy|2019": "blApdSV7109sOhLijJ2T09XWFwW.jpg",
+  "f:thecallofthewild|2020": "1SIlV2p8355FAuKTGje9ZgtXujN.jpg",
+  "f:thegirlwhoescapedthekararobinsonstory|2023": "o9hwOE1FeOelkNxfsGtTNrlWnyq.jpg",
+  "f:thehillofsecrets|2022": "cIKKT6L5VcShADUUzybUC5T4ou8.jpg",
+  "f:thekillroom|2023": "ciEZWh4fkq394ToQBr91UDUK45O.jpg",
+  "f:thelastrifleman|2023": "iHdKtUUnZu0pAprpkr1Wdw7DlJr.jpg",
+  "f:thelegion|2020": "wstr4JUXrNKxOShC8203odHohu0.jpg",
+  "f:thenightingale|2018": "ghcC57Zl7qmOZWFqvc6aPBUC2fA.jpg",
+  "f:thephantomoftheopen|2021": "6bcrhJQLoLNsYX4UGTOMQkCiACA.jpg",
+  "f:therequin|2022": "sCoYlaYSvalyewEUcz1XW0J0USe.jpg",
+  "f:thevirtuoso|2021": "tw2bWYb3bn6TcqxpBe5OOKfZR5X.jpg",
+  "f:theycalledhimmostlyharmless|2024": "i3Ngi39RT9kxTPyGN5CwK2XEZrk.jpg",
+  "f:thomaseseusamigoshistoriasdaferrovialocomotivasmuitoprestativas": "xJdtIFDbyRzv6riMZqM7h8KPo9R.jpg",
+  "f:tigerlandacaminhodaguerra|2000": "pnFdCvxxL44sPLkKEIJCUaIZa7M.jpg",
+  "f:time|2006": "uqEzxvGDYNzoQE7rayv7gRXBomt.jpg",
+  "f:todoosilencio|2023": "w8Cm2osJM9BAQ80QuDDvKL0LUCF.jpg",
+  "f:tomejerryvelozeseferozes|2005": "dlKofOSw1fY9BUCy03UOca0OIJg.jpg",
+  "f:tomorrowlandumlugarondenadaeimpossivel|2015": "i7vf2ByJw8V7FLQNc2HYxHTNned.jpg",
+  "f:tonedeaf|2019": "dB5E8C0hKcEmAGsG2dtVm2OtW4M.jpg",
+  "f:torasanwishyouwerehere|2019": "eSXtUxkQunOs9S4tT51PpsH7yRM.jpg",
+  "f:toryca2|2022": "84GIm1NIcIxCrPuoLlsaQzZFVH3.jpg",
+  "f:transacaoperigosa|2024": "695gJKDC06f7Pd6Z3u37LzhSpaN.jpg",
+  "f:triplox2|2005": "eCXmQTNfnDehgjDsyLT1sDQ3qi.jpg",
+  "f:trocadebebes2|2024": "7I1FfHcWSHJYzpKurFOCZ31dyl9.jpg",
+  "f:trofeudesangue|2025": "4dpEIgAonNKqFDSuts71ErDZC9J.jpg",
+  "f:trolls3juntosnovamente|2023": "pUq0VtmlyAm9pFvoKWPBieEOcU8.jpg",
+  "f:truquedemestre|2013": "xUddC5HTjMWmClD007QBWR0BLHY.jpg",
+  "f:tudomenosnatal|2021": "rrK5pcnpVRE9ayKmyXNr03F1ul4.jpg",
+  "f:tudopelaarte|2019": "blApdSV7109sOhLijJ2T09XWFwW.jpg",
+  "f:twinlessumgemeoamenos|2025": "2DDiHWvCRwCWXUjv1xdMefzsrCh.jpg",
+  "f:umahistoriadeamoramericana|2020": "dCb849xOl78oXoss80wsId8whC8.jpg",
+  "f:umahistoriadederry|2013": "9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
+  "f:umahistoriadesobrevivencia|2023": "pfW4P8yF9OEyg1VUKTr39NW6KXi.jpg",
+  "f:umairmanadaperfeita|2018": "iDnKO3Dff1p1MQ7dryLRVXIJyrs.jpg",
+  "f:umalibiperfeito|2014": "xz2GPDlXuVfH8FgL81dqSSsSF0Q.jpg",
+  "f:umalibi|2022": "xz2GPDlXuVfH8FgL81dqSSsSF0Q.jpg",
+  "f:umamoraaltura|2016": "1OJXVWNVPtAMM5Bc6aMgGu8pbBd.jpg",
+  "f:umamorverdadeiro|1998": "c5FtYvPyqEMkPrfDl9JC9LQYV8s.jpg",
+  "f:umaprovadecoragem|2024": "31092QuIGplIz0Tmds5LytzU0yY.jpg",
+  "f:umasegundachance|2013": "2MxSsgIwZYnYuDbfzsKtrEMK9Pr.jpg",
+  "f:umasegundachance|2023": "2MxSsgIwZYnYuDbfzsKtrEMK9Pr.jpg",
+  "f:umdrinknoinferno2texassangrento|1999": "mqNwRG6UtCpESP6wnr1OUUyo9hR.jpg",
+  "f:umgritodesocorro|2013": "dGuEWEfHJydS4AfkcfPLDVADYI0.jpg",
+  "f:umguardaflorestal": "dE1VakahNpdAI7xYF2ia6ryEkL5.jpg",
+  "f:umhomemdefamilia|2000": "y5NhCKNzua21rQYiFNq7t4kUyHv.jpg",
+  "f:umhomemdefamilia|2017": "y5NhCKNzua21rQYiFNq7t4kUyHv.jpg",
+  "f:umjantarquaseperfeito|2019": "17J49tGsoIsBy0GIl7LcH9eR068.jpg",
+  "f:umjogodeseducao|2022": "8hz0wNOmjlhpLolmND3e471K5T5.jpg",
+  "f:umlugarsilenciosodiaum|2024": "pN9BtzUeqPIKybAu9baihz6YzyO.jpg",
+  "f:ummisteriochamadocasamento|2017": "w4akSVUWpzxacA6EqpJwQ2UMIU1.jpg",
+  "f:umnataldiferente|2009": "vIrXBZhEI1ZxMhFpuGUhngLST7i.jpg",
+  "f:umnoivoeduasnoivas|2025": "cQkHnNtdsJhpwLKchAGmnAqhLDi.jpg",
+  "f:umpesadelosemfim|2024": "yFAACqnL06GI8K5hABfKxh3byEc.jpg",
+  "f:underwrapsumamumianohalloween|2021": "bIEJGvcNduz1i3YOH4KoPzdjMPR.jpg",
+  "f:upgradeascoresdoamor|2024": "rqfqLTNpueBtdtMO0QZ8XzQaDi1.jpg",
+  "f:ursinhopoohsangueemel|2023": "uJXJlO7Y35729AwVSe5tt1JScEK.jpg",
+  "f:valanvaledosanjos|2019": "gmUgxxki8WcaPANgi5uUeq6EmSU.jpg",
+  "f:velozesfuriosos6|2013": "h8SD0Kkqv3PUBneQX9tFsDrFu8.jpg",
+  "f:velvetloungenoitesdecaca|2026": "wRufUkj6gttzpKpHVhdtey6FKSt.jpg",
+  "f:venusnegra|2010": "5QPC6ui6rAfqF1SMAjDg3aR1NfC.jpg",
+  "f:veraoasummerromance|2019": "dLToNkE52Fjig78MWisKmUOniG1.jpg",
+  "f:vicioperfeito|2023": "1bFE8TlLU7r3IwwGHN7au8xPIds.jpg",
+  "f:vivooumortoummisterioknivesout|2025": "rdxMmkArDAfu1UxdOq6H22GtPdV.jpg",
+  "f:vivooumorto|2023": "rdxMmkArDAfu1UxdOq6H22GtPdV.jpg",
+  "f:voltandoparacasanoescuro|2021": "uuZr3QWULCxsNQOO3FxUZUKtyID.jpg",
+  "f:voltandoparacasa|2002": "uuZr3QWULCxsNQOO3FxUZUKtyID.jpg",
+  "f:werewolves|2024": "qC7kejOLqMtY2Y2uoeAQuYsesnW.jpg",
+  "f:whiplashembuscadaperfeicao|2014": "z693uKD7j3zcdX0zVMQPIA3cSZf.jpg",
+  "f:whokilledthebankerswidow|2026": "kAhx6q4HqqpBzg6k4yWTDLUoDRI.jpg",
+  "f:wildcatprisioneiradeguerra|2021": "bE2vVe6lREydPEOh4iB2TjGIpye.jpg",
+  "f:wormtown|2025": "lE10ww38b7XA5LIagIsVQj9a8Hn.jpg",
+  "f:wrathofman|2021": "rNz8wy63GAabztAUkO4xMGk3upx.jpg",
+  "f:zoopocalipseumaaventuraanimal|2024": "3LebEv3p6sOA9HyLGlEISYagoPF.jpg",
+  "s:3hz": "b9R1paAYG8HpzPs6JS7hxmKgO8t.jpg",
+  "s:90diasparacasar": "Tk6MrVViPzda1feKPuV8v5gMjT.jpg",
+  "s:90diasparacasarantesdos90dias": "Tk6MrVViPzda1feKPuV8v5gMjT.jpg",
+  "s:aagencia": "mRgfl4J0tVt3twmQ3C2zs8N5rG9.jpg",
+  "s:abatalhados100": "eil4HqrB6LXko0E6ec7yAsleEQA.jpg",
+  "s:acacada": "u0SpcYDdudUZhuNVSDQTvh0hsbu.jpg",
+  "s:acessototalpalmeiras": "jXyl8ytomEOkT0SeHyQVDdMIimQ.jpg",
+  "s:aeradoshumanos": "dVjBIEMvCiOf3XbgtEWQjAUqyFW.jpg",
+  "s:aescoladoalem": "y3mmy2IJvLu7InRlXqGtraIB19y.jpg",
+  "s:agataeorato": "1yPFfKazpHRgzxZKrcfMIUcaREM.jpg",
+  "s:agencia": "mRgfl4J0tVt3twmQ3C2zs8N5rG9.jpg",
+  "s:agente86": "czVnqeZZVBoniOO3iYB3nSvuSWO.jpg",
+  "s:agentesdashielddamarvel": "6WwFZ5oOirY3JrfmRXlgnlYfanD.jpg",
+  "s:aindomada": "qa3DYa4aA71kdxP1wIvy1kQLxGI.jpg",
+  "s:alascasabedorianativa": "k2B6QSoyAgK0PG6qq4WzkmTeGOO.jpg",
+  "s:alemaoosdoisladosdocomplexo": "ej48EXSF9fVdPlW8lkTwEvzXBdH.jpg",
+  "s:alienigenasdopassado": "dlFaRJ3LwVBrZ3KV4OK4QRScY7p.jpg",
+  "s:alifalif": "1AlvcolDeKqpJ0M3CayzYwrhAFO.jpg",
+  "s:alistaterminallobonegro": "t9aBguODhgTdWW2nQjGBAHiLhHb.jpg",
+  "s:amaldicaodaresidenciahill": "mQQGdDgn4WpUL9PXssHecWkjfi1.jpg",
+  "s:amaldicaodeoakisland": "xFOxYucdxa7Tw2QqQN6939pdcq5.jpg",
+  "s:amanatamanat": "1AlvcolDeKqpJ0M3CayzYwrhAFO.jpg",
+  "s:amordementirinha": "eAf1PkvPMqZWm320aY8DN0Gjofn.jpg",
+  "s:amorsombrio": "u2aA8PZoVt95AMmWAAfZY1PQ5y4.jpg",
+  "s:anegociadora": "r5jG1H9EmizetqzsMQCGvolQYfL.jpg",
+  "s:apacheavidadecarlostevez": "jN50JvMxnVmctBeKxZenQ2qHyL6.jpg",
+  "s:apenasumolhar": "tUrJ1LPVW3p8K4yKC9dIePSlyGG.jpg",
+  "s:aproximavitima": "mzjDrUCgErrWvjyiTTL6OUYysRA.jpg",
+  "s:arquivandooamor": "ecZy9v3Vd0nGLhN6IKmn9i189WR.jpg",
+  "s:asfilhasdasenhoragarcia": "qbc5D6xEuYzqxxOuzyHOav2SgrW.jpg",
+  "s:asograquetepariu": "p5gdZUmXHEhapJBuSn7Dov650kl.jpg",
+  "s:aunidade": "nYkYmNFfKydgrcO45oNjOnW0FDJ.jpg",
+  "s:averyenglishscandal": "tJOrLWaFOveLiX2eQneK5oWEHwr.jpg",
+  "s:avingancadeanalialavenganzadeanalia": "f3gh3r1WimARRKnmn7fgV0Hu2LX.jpg",
+  "s:barrabravas": "wVsbOle5wUEEX127yD7kxXAFKvW.jpg",
+  "s:ben10supremaciaalienigena": "kP5ymRF6kFvox4CFJCEBK0NnSLq.jpg",
+  "s:beybladeburst": "fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+  "s:beybladeburstturbo": "fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+  "s:beybladex": "66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+  "s:bigbangateoria": "1oODZKc1dpQZvtZPaZVWR11dzEI.jpg",
+  "s:bobsburgers": "iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+  "s:cacaucacau": "nNCFBKZ68fmr008moWSzLdu2mUP.jpg",
+  "s:caminantesatrilhadomedo": "guBNE8M4o4kaoQsp7qGW6sNdNvl.jpg",
+  "s:candyumahistoriadepaixaoecrime": "dhdcNOgApEpdwmwtUqWekHRdzwM.jpg",
+  "s:cangaconovo": "5z3QpmUFQgszv2aOlLS7pekPpkI.jpg",
+  "s:captivehistoriassobrerefens": "9x27AnEbcQ64IBtMNFSfgy7S4GP.jpg",
+  "s:cargapesada": "9jz89yRGaizbKJZN9CV7697U4B8.jpg",
+  "s:carnavaldasabrina": "9KY2nKh5RhCVGlz519H1MyPH5Uq.jpg",
+  "s:casados": "6JcBPXNsEwAkiiZM9ch1kHBVAxz.jpg",
+  "s:casamentoedivorcio": "y4cmq0P14YqaqperqiICJEIWXHo.jpg",
+  "s:casteloratimbum": "p9Yo9plrovUUl8sa3UFt3Q9bxpE.jpg",
+  "s:cavaleirodalua": "tkc7AVyUoG9VEeDvukN0TVqa24C.jpg",
+  "s:chapolineoscolorados": "hxb5sC1ZMXN4bEs1t6RKmLWhqt0.jpg",
+  "s:chefstablelendas": "bCzhHCqjOKqG8Sh4XsKQ6UVw4YZ.jpg",
+  "s:chicagopddistrito21": "3k9YHHlENlcIT8g2BqeXsaDI2Hh.jpg",
+  "s:chicoanysioumhomemaprocuradeumpersonagem": "6ASge54fBjPgPX8SbTDa7JeopEI.jpg",
+  "s:chocolatecompimenta": "vPh5Fo4ptnHrI8Ku0QplHrSoeDe.jpg",
+  "s:classedosheroisfracos": "kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg",
+  "s:contos": "5hC8CertBqHbXNPcfm1LZ18VcjD.jpg",
+  "s:crazylove": "4RmRd8mNsSNc6nKEUh0NU2mNXPV.jpg",
+  "s:criaturinhas": "z5zajY25wQRFWnpH05YAjlNpZ08.jpg",
+  "s:dahmerumcanibalamericano": "67ujv4O6AalmGu3UaVSNdcw8juT.jpg",
+  "s:dandadan": "vtQug1eOyeU2VXIpNoDF1lTlcH4.jpg",
+  "s:despachosdeoutrolugar": "2GD6yW9V83Lxmas7ZqSit4R9UL1.jpg",
+  "s:diariosdeumvampiro": "lcGQaSrWkkxGuh0JJqyN2TkuNqb.jpg",
+  "s:dirtyjohnogolpedoamor": "5QWYsyYuVIdfF7GmUPBZDshILKr.jpg",
+  "s:doishomensemeio": "b53xHGj5Ys6O81D5v10mZQEPNSR.jpg",
+  "s:donadagravida": "3IB4i5gdWQF8KGvt5dwjRv2lMfM.jpg",
+  "s:dossiechapecoojogoportrasdatragedia": "uOihR7ODsWOhji9FvHl4NLnBFGk.jpg",
+  "s:dot": "q3yGxx4rNbSLFHG2VJ74UxXVnSl.jpg",
+  "s:dr4g0n": "ikt7ZQhKKM9qkEpc6FTjjqhYbK9.jpg",
+  "s:eraumavez": "wbsG9jUs9FkYwggrJLGquuYMihF.jpg",
+  "s:eric": "h3CKNeJ0NEsCEzlW4BHEp6in7Zz.jpg",
+  "s:espiritosnaescola": "y3mmy2IJvLu7InRlXqGtraIB19y.jpg",
+  "s:estrelafascinantepatrine": "2pxIl32GtXBHxZLwZtqbx2jYcoa.jpg",
+  "s:euvoceetodaumavida": "sYkRAzoXpNdxHdvxqwGJsdv4KQn.jpg",
+  "s:feliznataletal": "dhPNAzsq8gIRjMi86gPHN8PIoaf.jpg",
+  "s:feraferida": "h12BFCn33NccMbFNdMgVlpCEEOL.jpg",
+  "s:filmclub": "5koeXuj7klU2vfVEbLqYUfd0gqK.jpg",
+  "s:fronteiras": "xDemPkYXt1BHXSEV8NSX8hV0eJ6.jpg",
+  "s:fumetsunoanatae": "bohMYRVSIG68md0zQobyWbV4S8e.jpg",
+  "s:girlsquad": "2uIiYBfxAXYPzy15E50h2GVJLyX.jpg",
+  "s:goliath": "yiTTeFYdfQqkBLJLbuyZqnXC2kE.jpg",
+  "s:guardioesdamansaodoterror": "nvg41UyDJ64XcY0jhJuo03UXCKX.jpg",
+  "s:guerrasombraeaguafresca": "aI80FbexrIZ4E9HYkd9BkoMrZML.jpg",
+  "s:hanna": "iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
+  "s:highschoolmusicalaserieomusical": "66rTi7wHI8IZ9lWClY876hTegNi.jpg",
+  "s:hightown": "69hornrvpKWIzBMCNzsVTZOggOw.jpg",
+  "s:historiasecretadopopbrasileiro": "h5zl4U5YrTe7qvYW8vHcoiZSBAW.jpg",
+  "s:houseofguinness": "cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
+  "s:howimetyourmother": "578tlvbrpFwc959bQTT93W2RYA.jpg",
+  "s:inconvenienciashistoricas": "lP9b6NUqSAIe9LyKCStemuSAI6i.jpg",
+  "s:inyourheart": "dJmAM0KbtEtm1ez6KiD7chQK7Md.jpg",
+  "s:istoecienciacommarkrober": "23fetcCsXnwhXNkwiEyG3ltXzik.jpg",
+  "s:jamestown": "f6iGmDOS6s2QZGKRdWiWf5mLBNu.jpg",
+  "s:jericho": "a57H9UsS388Av2LSLKO9inNmY7j.jpg",
+  "s:joaosemdeusaquedadeabadiania": "c8ouqCc49VJeQt9PuDqMeJrhHYM.jpg",
+  "s:jornadanasestrelasanovamissao": "wtraXjUqwVAcFiBEM1BywyrxoF4.jpg",
+  "s:jornadanasestrelaspicard": "aiMnGnyNYxp1DSYN0LIPl6UxlWZ.jpg",
+  "s:jornadanasestrelasvoyager": "6X6NT6e6p0sJzwsZD5LpNk5izVp.jpg",
+  "s:kungfu": "ncY99oMyS8kZvFcloSV4WNxqYjE.jpg",
+  "s:laracomz": "f4ZxPMbvZ65l7uiVb4dI587oYKQ.jpg",
+  "s:lastlight": "eO3lnmd5ubKoweXhrGpoieGhmkJ.jpg",
+  "s:leieordemunidadedevitimasespeciais": "nYkYmNFfKydgrcO45oNjOnW0FDJ.jpg",
+  "s:lov3": "5vEnasSUxuhV8WvsnuDCasuavAx.jpg",
+  "s:magiarecordpuellamagimadokamagicasidestory": "syBNkb4sSD1cqMJEnlwwcQGt4Qu.jpg",
+  "s:magnum": "ht0dsKCZxbPawKdTPLeNtnnbxim.jpg",
+  "s:manhasdesetembro": "tJ1XKPR4C3jTQKVgO9zu5ENtTla.jpg",
+  "s:mareofeasttown": "4oVWbd2NKglFG9UO46VhW4v6nFD.jpg",
+  "s:marydemorte": "4oWmHHU97xAZMIoAfCDQzxOy9Cc.jpg",
+  "s:masterchefeua": "tyqJFv8DZ7TzqMG28ZIKVdigQyQ.jpg",
+  "s:matchnasestrelas": "eLlF5Vqd5o35baPWrWXXh0z04Vz.jpg",
+  "s:matices": "l8Axe38pOBSYK0SidzmtClm2Rwc.jpg",
+  "s:medicosemcolapso": "uBGtTy0fYFGJf7Xj8j82g3lNtJn.jpg",
+  "s:mentesextraordinarias": "it9neWkjH4hEhEn6ZqMG15eenAg.jpg",
+  "s:meuchefe": "lPt0S6EmVAaGmqf5zcHHK6dYQ16.jpg",
+  "s:meuduble": "7UHp4smGKQ5pNuLhsOSOLq17QRU.jpg",
+  "s:monarcholegadodocountry": "gwF3jnxoRhnp0D1alh5UgopnlW2.jpg",
+  "s:monstrosnotrabalho": "uDLxE0gaNqRmIWbFZkAvnsUNWkx.jpg",
+  "s:morangoscomacucar": "uyzx0JkWOOF3Mfcq4uiuIr2Ykju.jpg",
+  "s:myboss": "lPt0S6EmVAaGmqf5zcHHK6dYQ16.jpg",
+  "s:mydaemon": "xN3i6kH84Z0100AWWmitvmnFqCH.jpg",
+  "s:myheroacademiavigilantes": "3INu3n1sUa9K3O5OTPrqvJOetbd.jpg",
+  "s:nadaeoquepareceser": "3onGscw9QpSe3YsqQDU5HJwAIEv.jpg",
+  "s:ncissydney": "6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg",
+  "s:nerdofthedead": "8XV3chEOygFdZctqLVkWFxTJGXu.jpg",
+  "s:newkidsinthewild": "xxMItgjyvpSa514ips7Gj8McowQ.jpg",
+  "s:oblefede1milhao": "xWHgaLmG7AHlYEW56sAwsNsrT8m.jpg",
+  "s:ochefedacasa": "pBTbV9x3JiPWfWsr87LEQaBM61V.jpg",
+  "s:odoutrinadoraserie": "aSStl0ExGQQArZLPxKF2N3hYlpM.jpg",
+  "s:offroad": "xWqpd7xu5eQLSjnFyT828TnBe8J.jpg",
+  "s:ojovempapa": "4wmCltW4rMH4z2Fto1dGCIFUChO.jpg",
+  "s:olago": "betkMwcCodw9QXUgMA23Ack2EgC.jpg",
+  "s:omardatranquilidade": "tF4dl94nLabniP1TDeGa61OZTQI.jpg",
+  "s:omundodoscasados": "6JcBPXNsEwAkiiZM9ch1kHBVAxz.jpg",
+  "s:operacaopacifico": "mzWb2cy7iHqqYkG526YLppEEmvP.jpg",
+  "s:opoder": "b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg",
+  "s:oproblemados3corpos": "aqM8F5q59Z7sKAxKNXOKsu0rEJJ.jpg",
+  "s:orancho": "lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg",
+  "s:orefugioatomico": "fduPmBTeNtpMZeywIK4TEtLuRgH.jpg",
+  "s:oresidente": "mQQGdDgn4WpUL9PXssHecWkjfi1.jpg",
+  "s:osceltasahistorianaocontada": "hKfiEONp0FU0rZBbzJlkLLr03c9.jpg",
+  "s:osegredodeferiha": "dZ9Trd5zlg6AnmR443KfKCJzzxX.jpg",
+  "s:osenhordosaneisosaneisdepoder": "b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg",
+  "s:osgigantes": "1iFq0sna4MGLwRBtTiWHd6rPtYi.jpg",
+  "s:osqueridinhosdebyronbay": "pSryd0p4sJry2NJTwV8g9znQcuB.jpg",
+  "s:osrunaroundsmusicaesonhos": "mCvGv54KwvIqiPXStDF9riMM79T.jpg",
+  "s:ourskyy2": "igYi93HONBaqgUaZnbOQiZ0SSRb.jpg",
+  "s:patria": "7tprukjJUH3f3Z4V9JDk4rGGuNw.jpg",
+  "s:pccpodersecreto": "jatkeB0a9RvlGJhhaeeZCekEKd0.jpg",
+  "s:perceptiontruquesdamente": "5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg",
+  "s:pescamortaloretornodoviking": "wOQubb0tRD3ohoaYnCIRzRIGiUH.jpg",
+  "s:planetaazul": "6bUjaMmBchvWYTR6TYSs02Wim1L.jpg",
+  "s:poldarkheroideguerra": "kTdgkqSM5E6FDl94KVmC0iAoyKy.jpg",
+  "s:polosopostos": "rmPBtMPNBnvKacIb56LgMSdkhGM.jpg",
+  "s:portadosfundosnomercadoplay": "1ygTEhOo49RAENfq9NTZ7RQ0MTq.jpg",
+  "s:powerrangersmightymorphin": "kfNR6ikOdffQnjzo8XHibYfv2Mh.jpg",
+  "s:predadores": "sO4zfgOpn8gzfIBjgijT7unCivz.jpg",
+  "s:predadoresdomundoanimal": "sO4zfgOpn8gzfIBjgijT7unCivz.jpg",
+  "s:presente": "o2mQ0VlFJMNmQIExrj8EnrhVtxX.jpg",
+  "s:quemundoeesse": "ufOmPWHvHSNaKCTviUXUm0rmQVr.jpg",
+  "s:rainhasdoreinoanimal": "xNzCldRQYnE66GAT3DuQ8MyXZ27.jpg",
+  "s:renascendocomonovato": "bFd3x79JItzVrQdj2J0O5cfiHOF.jpg",
+  "s:repatriado": "nuLMODGCjNo5eBpQG7LjD65BaLY.jpg",
+  "s:rickandmortytheanime": "7D8imzmWsua7Plk5TRDX6q8M97u.jpg",
+  "s:rioheroes": "6QqB9WxeV9htZTr4LQ9VThIrUNh.jpg",
+  "s:scandal": "rBV41EhFwidmRVHfbuHOWqS5Md.jpg",
+  "s:scandalosbastidoresdopoder": "rBV41EhFwidmRVHfbuHOWqS5Md.jpg",
+  "s:semlimites": "v3IKvdL8GHLE3l38MevdWjFgYXg.jpg",
+  "s:semprefuieu": "uEPXqucoItVx1r9w9apZ7mYV8Fl.jpg",
+  "s:snowfall": "y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+  "s:sophieassassinatoemwestcork": "ggM1EUJ4KbxMY5uyZ6X0zfznoHY.jpg",
+  "s:submundodocrime": "8zSAxoPCzaNvugjeROqiMKRTyks.jpg",
+  "s:submundoyeraltiunderground": "8zSAxoPCzaNvugjeROqiMKRTyks.jpg",
+  "s:sullivanscrossingumlugarpararecomecar": "oMHXc848yjkQJiNu1RhqARWJx3x.jpg",
+  "s:taktopdestiny": "m1sJZonLyL0EG25qNc99Ml5DLlu.jpg",
+  "s:tetoparadois": "bcFGWmhj1Fzobx1mtYBwQx7lT2U.jpg",
+  "s:theearlyspring": "nhQS3j9GDWJj7u8BR7WaR4bTspo.jpg",
+  "s:theendgameumcontodevinganca": "s4xALAkOsYuT8ASQdxN77KPWpQU.jpg",
+  "s:theflemishbandits": "tNAFSZyLXGtydSExjGeZ1B544UE.jpg",
+  "s:thegooddoctor": "v9WYk0nigzR9NAEjeSmfI6s4XA2.jpg",
+  "s:thekillingsatparrishstation": "9XfUjpDmFKLG9EYLzSTX2jj5JR8.jpg",
+  "s:thelegendofrosyclouds": "6NoxYhG4ksBsPGtc7aIUtTAqWCM.jpg",
+  "s:tomaladaca": "d00Hpwh70yAapKSmaIhBhTFn3HN.jpg",
+  "s:toyoureternity": "bohMYRVSIG68md0zQobyWbV4S8e.jpg",
+  "s:travessurasdameninama": "rx4ivQiquW2ExmgZsXpDJiwJ6JJ.jpg",
+  "s:tresmetrosacimadoceu": "qjtG8T18ZbgF8KMhcJFz5EDyASd.jpg",
+  "s:truelifecrimereinounido": "hfbA5fIvt0G0FAR4Elw9lTVYt3T.jpg",
+  "s:twinpeaks": "lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+  "s:umarosacomamor": "4AZcJn0V3laoilTifty7JBRQxat.jpg",
+  "s:umbelodia": "8E6jdv04aorcUeUldebCm4gyZ3U.jpg",
+  "s:umbelodiaparamorrer": "8E6jdv04aorcUeUldebCm4gyZ3U.jpg",
+  "s:uniaodesangue": "5aNWF2WremPHFNH2K9awUFg8pW6.jpg",
+  "s:unmasked": "8G1dtKgx33A0NY1WhOSfwpFFMv1.jpg",
+  "s:vai": "ez3iqVdbjVXCw58IucLELvtRYpw.jpg",
+  "s:veronicamars": "vOdJETEueGgUqJR4UvwTdUoJhvO.jpg",
+  "s:viagemaportugal": "ksjxLmPGzaEU7DahbJC82KU28yM.jpg",
+  "s:viapublica": "8TiqXHlFeSKSJiM1w8fdlacL73M.jpg",
+  "s:virgens": "p4sPTt57b3ywSsKHIu8ErHOFRBx.jpg",
+  "s:voceemeuamorsevdigimsensin": "gv3iOYJU2yXHZxuDW34vq0b478R.jpg",
+  "s:yargisegredosdefamilia": "2oMk0CFflhAodqPJD1Kua9RKpDD.jpg",
+  "s:yasuke": "EyrE3HJsMArVSORCnP0ooiAd9T.jpg"
+ }
+}

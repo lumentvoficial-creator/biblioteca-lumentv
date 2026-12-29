@@ -70,6 +70,11 @@ jobs:
           pip install --quiet "transformers<5" sentencepiece sacremoses
           python scripts/sinopses_pt.py
 
+      - name: Desfazer capas trocadas
+        if: ${{ !cancelled() }}  # vale mesmo se o fornecedor nao responder
+        continue-on-error: true
+        run: python scripts/capas_certas.py
+
       - name: Arquivos leves para o app
         if: ${{ !cancelled() }}  # vale mesmo se o fornecedor nao responder
         continue-on-error: true

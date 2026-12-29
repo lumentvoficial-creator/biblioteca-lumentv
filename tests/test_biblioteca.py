@@ -750,5 +750,39 @@ class TestTituloEArquivosLeves(unittest.TestCase):
         self.assertEqual([empacotar.pacote(k) for k in ("rockyv|1990", "dark", "acaoeaventura")], ["16f", "1fb", "074"])
 
 
+class CapasCertasTest(unittest.TestCase):
+    T = "https://image.tmdb.org/t/p/w500/"
+
+    def _roda(self, itens, guardado, tem=True):
+        import capas_certas
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            (data / "filmes").mkdir()
+            (data / "series").mkdir()
+            (data / "filmes" / "a.json").write_text(json.dumps({"items": itens}), encoding="utf-8")
+            (data / "capas_conferidas.json").write_text(json.dumps(guardado), encoding="utf-8")
+            r = capas_certas.corrigir(data, lambda u: tem)
+            de_novo = capas_certas.corrigir(data, lambda u: tem)
+            self.assertEqual((0, 0), de_novo)
+            return r, [f["image"]["poster"] for f in json.loads((data / "filmes" / "a.json").read_text(encoding="utf-8"))["items"]]
+
+    def _f(self, chave, titulo, codigo, img):
+        return {"key": chave, "title": titulo, "contentType": "movie", "imdbId": codigo, "image": {"poster": img}}
+
+    def test_troca_so_a_conferida_e_so_com_a_imagem_errada(self):
+        g = {"trocadas": {"f:a|1": {"errada": "x.jpg", "certa": "https://c/1"}, "f:b|1": {"errada": "x.jpg", "certa": "https://c/2"}, "f:c|1": {"errada": "x.jpg", "certa": ""}}, "donos": {}}
+        r, p = self._roda([self._f("a|1", "A", "tt0000001", self.T + "x.jpg"), self._f("b|1", "B", "tt0000002", self.T + "outra.jpg"), self._f("c|1", "C", "", self.T + "x.jpg")], g)
+        self.assertEqual(((2, 0), ["https://c/1", self.T + "outra.jpg", ""]), (r, p))
+
+    def test_titulo_novo_com_a_capa_de_um_dono(self):
+        g = {"trocadas": {}, "donos": {"f:semanasemfim|2023": "x.jpg"}}
+        itens = [self._f("semanasemfim|2023", "Semana Sem Fim", "tt0000001", self.T + "x.jpg"), self._f("cliff|2026", "Cliff Booth", "tt0000002", self.T + "x.jpg"),
+                 self._f("semana|2023", "Semana Sem Fim HD", "tt0000003", self.T + "x.jpg"), self._f("semcodigo|2026", "Outro", "", self.T + "x.jpg")]
+        r, p = self._roda(itens, g)
+        self.assertEqual((1, 1), r)
+        self.assertEqual([self.T + "x.jpg", "https://images.metahub.space/poster/medium/tt0000002/img", self.T + "x.jpg", self.T + "x.jpg"], p)
+        self.assertEqual((0, 0), self._roda(itens, g, False)[0])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
