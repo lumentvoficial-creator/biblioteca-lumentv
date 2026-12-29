@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798546777,
+  "updatedAt": 1798551541,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -1135,26 +1135,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798546500,
-        "e": 1798550100,
-        "t": "Esporte Total",
-        "c": "NEWS",
-        "d": "⏱ 60 mins | 🎭 Jornalismo, Esportivo, Esporte Um resumo das rodadas mais recentes do futebol brasileiro e internacional, e tudo sobre as modalidades esportivas ao redor do mundo"
+        "s": 1798550100,
+        "e": 1798552800,
+        "t": "Expedicionário do Brasil",
+        "c": "DRAMA",
+        "d": "🟢 Livre para todos os públicos 📖 T3 E2 | ⏱ 45 mins | 🎭 Turismo, Aventura, Esporte, Bilhar, Viagem Renato Castanho visita e explora caminhos históricos do Brasil"
       },
       "next": [
-        {
-          "s": 1798550100,
-          "e": 1798552800,
-          "t": "Expedicionário do Brasil",
-          "c": "DRAMA",
-          "d": "🟢 Livre para todos os públicos 📖 T3 E2 | ⏱ 45 mins | 🎭 Turismo, Aventura, Esporte, Bilhar, Viagem Renato Castanho visita e explora caminhos históricos do Brasil"
-        },
         {
           "s": 1798552800,
           "e": 1798553700,
           "t": "Africa Eco Race",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos ⏱ 15 mins | 🎭 Séries, Esporte, Bilhar Aventureiros atravessam desertos e regiões selvagens da África em um rali extenuante de Marrocos..."
+        },
+        {
+          "s": 1798553700,
+          "e": 1798554600,
+          "t": "Oléé S.A",
+          "c": "ENTERTAINMENT",
+          "d": "🟢 Livre para todos os públicos ⏱ 15 mins | 🎭 Notícias, Talk Show, Negócios, Jornalismo, Esportivo, Esporte Uma discussão sobre o que acontece fora das disputas esportivas. Tudo..."
         }
       ]
     },
@@ -1191,20 +1191,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798542600,
-        "e": 1798551000,
-        "t": "Volta Ao Mundo Bambas 12"
+        "s": 1798551000,
+        "e": 1798557000,
+        "t": "Finais"
       },
       "next": [
-        {
-          "s": 1798551000,
-          "e": 1798557000,
-          "t": "Finais"
-        },
         {
           "s": 1798557000,
           "e": 1798563600,
           "t": "Volta Ao Mundo Bambas 11"
+        },
+        {
+          "s": 1798563600,
+          "e": 1798570500,
+          "t": "Finais"
         }
       ]
     },
@@ -1213,23 +1213,23 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798545600,
-        "e": 1798549200,
-        "t": "Sportscenter",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798549200,
+        "e": 1798556400,
+        "t": "VT - Crystal Palace x Arsenal",
+        "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
       },
       "next": [
-        {
-          "s": 1798549200,
-          "e": 1798556400,
-          "t": "VT - Crystal Palace x Arsenal",
-          "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
-        },
         {
           "s": 1798556400,
           "e": 1798560000,
           "t": "Sportscenter - Ao Vivo",
           "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        },
+        {
+          "s": 1798560000,
+          "e": 1798563600,
+          "t": "F Show - Ao Vivo",
+          "d": "Um verdadeiro show sobre futebol. Aqui cabe de tudo. Jornalismo, opinião e entretenimento em um tom acalorado, de certa maneira indignado, apimentado, humor inteligente e aquele..."
         }
       ]
     },
@@ -1263,23 +1263,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798545600,
-        "e": 1798549200,
-        "t": "Sportscenter Americano - Ao Vivo",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798549200,
+        "e": 1798552800,
+        "t": "Linha de Passe: Mesa-Redonda",
+        "d": "Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada."
       },
       "next": [
-        {
-          "s": 1798549200,
-          "e": 1798552800,
-          "t": "Linha de Passe: Mesa-Redonda",
-          "d": "Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada."
-        },
         {
           "s": 1798552800,
           "e": 1798554600,
           "t": "Premier League Stories",
           "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
+        },
+        {
+          "s": 1798554600,
+          "e": 1798558200,
+          "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
+          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
         }
       ]
     },
@@ -1310,23 +1310,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798538400,
-        "e": 1798547400,
-        "t": "VT - Futebol Americano Universitário: Army x Virginia Tech",
-        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        "s": 1798547400,
+        "e": 1798556400,
+        "t": "VT - NHL: Vegas Golden Knights x Minnesota Wild",
+        "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
       },
       "next": [
-        {
-          "s": 1798547400,
-          "e": 1798556400,
-          "t": "VT - NHL: Vegas Golden Knights x Minnesota Wild",
-          "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
-        },
         {
           "s": 1798556400,
           "e": 1798560000,
           "t": "Resenha: Thiago Lacerda",
           "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
+        },
+        {
+          "s": 1798560000,
+          "e": 1798567200,
+          "t": "VT - NBB: Corinthians x União Corinthians",
+          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
         }
       ]
     },
@@ -1360,26 +1360,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798544280,
-        "e": 1798547640,
-        "t": "Sesi Bauru x Praia Clube - Superliga Feminina de Vôlei",
+        "s": 1798547640,
+        "e": 1798552800,
+        "t": "Sesi Bauru x Praia Clube",
         "c": "SPORTS",
-        "d": "⏱ 56 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
+        "d": "🟢 Livre para todos os públicos ⏱ 86 mins | 🎭 Esporte Acompanhe a programação do canal"
       },
       "next": [
-        {
-          "s": 1798547640,
-          "e": 1798552800,
-          "t": "Sesi Bauru x Praia Clube",
-          "c": "SPORTS",
-          "d": "🟢 Livre para todos os públicos ⏱ 86 mins | 🎭 Esporte Acompanhe a programação do canal"
-        },
         {
           "s": 1798552800,
           "e": 1798560000,
           "t": "Palmeiras x Toluca - Copa Intercontinental da FIFA",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Futebol, Esporte Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada 📺 HD"
+        },
+        {
+          "s": 1798560000,
+          "e": 1798570800,
+          "t": "Las Vegas Raiders x Tennessee Titans",
+          "c": "SPORTS",
+          "d": "⏱ 180 mins | 🎭 Futebol Americano, Esporte, NFL NFL · American Football 📺 HD"
         }
       ]
     },
@@ -1388,24 +1388,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798545600,
-        "e": 1798547400,
-        "t": "Palmeiras x Chapecoense - Campeonato Brasileiro",
+        "s": 1798551000,
+        "e": 1798552800,
+        "t": "Santos x Vitória - Campeonato Brasileiro",
         "c": "SPORTS",
         "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
         {
-          "s": 1798547400,
-          "e": 1798549200,
-          "t": "Flamengo x Coritiba - Campeonato Brasileiro",
+          "s": 1798552800,
+          "e": 1798554600,
+          "t": "Cruzeiro x Fluminense - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         },
         {
-          "s": 1798549200,
-          "e": 1798551000,
-          "t": "Grêmio x Corinthians - Campeonato Brasileiro",
+          "s": 1798554600,
+          "e": 1798556400,
+          "t": "Remo x São Paulo",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -1520,26 +1520,26 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798545540,
-        "e": 1798548300,
-        "t": "CSI Investigação Criminal",
+        "s": 1798551180,
+        "e": 1798559880,
+        "t": "O Espetacular Homem-Aranha",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E17 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime O corpo de uma detenta é encontrado desmembrado e amarrado em b..."
+        "d": "🟡 Não recomendado para menores de 10 anos ⏱ 145 mins | 🎭 Ação, Fantasia, Romance, Aventura, Suspense, Séries, Policial, Ficção científica Peter Parker é um adolescente que desen..."
       },
       "next": [
         {
-          "s": 1798548300,
-          "e": 1798551180,
-          "t": "CSI: Miami",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T3 E19 | ⏱ 48 mins | 🎭 DRAMA, Mistério, Crime Quando um agente do IR é morto tentando recuperar um iate, e outro também é morto a tir..."
+          "s": 1798559880,
+          "e": 1798565880,
+          "t": "O Escorpião Rei",
+          "c": "COMEDY",
+          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 100 mins | 🎭 Ação, Fantasia, Aventura, Suspense, Filme, Comédia Um governante maligno está determinado a massacrar todos que forem co..."
         },
         {
-          "s": 1798551180,
-          "e": 1798559880,
-          "t": "O Espetacular Homem-Aranha",
+          "s": 1798565880,
+          "e": 1798572660,
+          "t": "Rampage - Destruição Total",
           "c": "DRAMA",
-          "d": "🟡 Não recomendado para menores de 10 anos ⏱ 145 mins | 🎭 Ação, Fantasia, Romance, Aventura, Suspense, Séries, Policial, Ficção científica Peter Parker é um adolescente que desen..."
+          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 113 mins | 🎭 Ação, Aventura, Filme, Ficção científica Davis Okoye vive cuidando de George, um gorila muito inteligente. Quando um exp..."
         }
       ]
     },
@@ -1548,26 +1548,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798543800,
-        "e": 1798549200,
-        "t": "SporTV News",
+        "s": 1798549200,
+        "e": 1798557300,
+        "t": "Redação SporTV",
         "c": "NEWS",
-        "d": "⏱ 90 mins | 🎭 Esporte, Ao vivo, Jornalismo, Esportivo As últimas notícias esportivas do Brasil e do mundo 📺 HD"
+        "d": "⏱ 135 mins | 🎭 Ao vivo, Esporte, Jornalismo, Esportivo A \"Redação SporTV\" debate sobre notícias esportivas com alguns dos principais cronistas do esporte brasileiro 📺 HD"
       },
       "next": [
-        {
-          "s": 1798549200,
-          "e": 1798557300,
-          "t": "Redação SporTV",
-          "c": "NEWS",
-          "d": "⏱ 135 mins | 🎭 Ao vivo, Esporte, Jornalismo, Esportivo A \"Redação SporTV\" debate sobre notícias esportivas com alguns dos principais cronistas do esporte brasileiro 📺 HD"
-        },
         {
           "s": 1798557300,
           "e": 1798560000,
           "t": "Tá On",
           "c": "NEWS",
           "d": "⏱ 45 mins | 🎭 Ao vivo, Esporte, Jornalismo, Esportivo As novidades do mundo esportivo com uma pegada descontraída e de olho nas redes sociais 📺 HD"
+        },
+        {
+          "s": 1798560000,
+          "e": 1798569000,
+          "t": "Seleção Sportv",
+          "c": "NEWS",
+          "d": "⏱ 150 mins | 🎭 Esporte, Ao vivo, Jornalismo, Esportivo O programa analisa, logo depois dos jogos de futebol do dia, todos os lances e as imagens das melhores jogadas, além de tr..."
         }
       ]
     },
@@ -1645,26 +1645,26 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798544700,
-        "e": 1798550880,
-        "t": "Como se Fosse a Primeira Vez",
+        "s": 1798550880,
+        "e": 1798552440,
+        "t": "Um Maluco no Pedaço",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 12 anos ⏱ 103 mins | 🎭 Outros, Romantic comedy, Filme, Ação, Comédia, Romance Henry é um veterinário paquerador que tem como seu próximo alvo,..."
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E3 | ⏱ 26 mins | 🎭 Sitcom, Séries, Humor, Comédia, Família Will acha que a vida em Bel-Air com a família Banks o deixou preguiçoso..."
       },
       "next": [
-        {
-          "s": 1798550880,
-          "e": 1798552440,
-          "t": "Um Maluco no Pedaço",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E3 | ⏱ 26 mins | 🎭 Sitcom, Séries, Humor, Comédia, Família Will acha que a vida em Bel-Air com a família Banks o deixou preguiçoso..."
-        },
         {
           "s": 1798552440,
           "e": 1798554060,
           "t": "Um Maluco no Pedaço",
           "c": "COMEDY",
           "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E4 | ⏱ 27 mins | 🎭 Sitcom, Séries, Humor, Comédia, Família Quando Will supera Carlton num teste de inteligência, Carlton fica tão..."
+        },
+        {
+          "s": 1798554060,
+          "e": 1798555680,
+          "t": "Um Maluco no Pedaço",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T2 E5 | ⏱ 27 mins | 🎭 Sitcom, Séries, Humor, Comédia, Família A viúva mãe de Philip chega em Bel-Air para passar um tempo com a famíl..."
         }
       ]
     },
@@ -1673,26 +1673,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798545780,
-        "e": 1798548840,
-        "t": "Força de Mulher",
+        "s": 1798551420,
+        "e": 1798555020,
+        "t": "Os Dez Mandamentos",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E34 | ⏱ 51 mins | 🎭 Drama, Novela Enver decide pedir desculpas a Sirin, e Piril confessa que não queria brigar com Sarp pelas foto..."
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E176 | ⏱ 60 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Deus fala com o povo hebreu pela primei..."
       },
       "next": [
         {
-          "s": 1798548840,
-          "e": 1798551420,
-          "t": "Iludida",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E58 | ⏱ 43 mins | 🎭 Drama, Novela Ali está preocupado com seu pai e acredita que sua mãe está tramando alguma coisa; Asya precisa..."
+          "s": 1798555020,
+          "e": 1798557900,
+          "t": "Será Isso Amor?",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E76 | ⏱ 48 mins | 🎭 Entretenimento, Comédia, Drama, Romance Semiha fica preocupada com Eda e busca seu paradeiro; a polícia vai à..."
         },
         {
-          "s": 1798551420,
-          "e": 1798555020,
-          "t": "Os Dez Mandamentos",
+          "s": 1798557900,
+          "e": 1798560840,
+          "t": "Reis",
           "c": "DRAMA",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E176 | ⏱ 60 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Deus fala com o povo hebreu pela primei..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E13 | ⏱ 49 mins | 🎭 Religioso, Novela, Drama, Entretenimento Saul é novamente atormentado e Davi o acompanha ao acampamento; Nabal..."
         }
       ]
     },
@@ -1701,26 +1701,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798544640,
-        "e": 1798547640,
+        "s": 1798550700,
+        "e": 1798553820,
         "t": "Sob Suspeita",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E10 | ⏱ 50 mins | 🎭 Drama, Policial, Romantic comedy, Séries, Crime Enquanto a detetive Carter lida com as consequências de seu re..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E12 | ⏱ 52 mins | 🎭 Drama, Policial, Séries, Crime Carter finalmente conhece Reese e pede que ela o ajude com a última pessoa que..."
       },
       "next": [
         {
-          "s": 1798547640,
-          "e": 1798550700,
+          "s": 1798553820,
+          "e": 1798556820,
           "t": "Sob Suspeita",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E11 | ⏱ 51 mins | 🎭 Drama, Policial, Romantic comedy, Séries, Crime Finch está investigando o administrador de um edifício, que es..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E13 | ⏱ 50 mins | 🎭 Drama, Policial, Séries, Crime A máquina mostra para Reese e Finch o número de um homem desesperado, perto do..."
         },
         {
-          "s": 1798550700,
-          "e": 1798553820,
-          "t": "Sob Suspeita",
+          "s": 1798556820,
+          "e": 1798559640,
+          "t": "Major Crimes",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E12 | ⏱ 52 mins | 🎭 Drama, Policial, Séries, Crime Carter finalmente conhece Reese e pede que ela o ajude com a última pessoa que..."
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E18 | ⏱ 47 mins | 🎭 Drama, Policial, Séries, Crime Philip Stroh retorna e quer um novo acordo com Rios em troca de sua cooperação;..."
         }
       ]
     },
@@ -1757,26 +1757,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798546200,
-        "e": 1798547400,
+        "s": 1798550100,
+        "e": 1798551600,
         "t": "Parks and Recreation",
         "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E7 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie pede ajuda a Ben, Andy e April; Chris pede conselhos para Ann s..."
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E10 | ⏱ 25 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie forma um grupo de cidadãos na esperança de conseguir algum tra..."
       },
       "next": [
         {
-          "s": 1798547400,
-          "e": 1798548900,
+          "s": 1798551600,
+          "e": 1798552800,
           "t": "Parks and Recreation",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E8 | ⏱ 25 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie usa de sua nova atração turística para poder ficar mais tempo c..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E11 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie organiza um evento para atrair a atenção para si. Enquanto iss..."
         },
         {
-          "s": 1798548900,
-          "e": 1798550100,
+          "s": 1798552800,
+          "e": 1798554300,
           "t": "Parks and Recreation",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E9 | ⏱ 20 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento As coisas ficam complicadas e Leslie precisa defender suas ações quand..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E12 | ⏱ 25 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie e Ben batem de frente ao trabalhar na primeira propaganda da e..."
         }
       ]
     },
@@ -1785,21 +1785,21 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798542000,
-        "e": 1798547400,
-        "t": "COPA DAS NAÇÕES DE BEACH SOCCER - Brasil x Japão: A Copa das Nações de Beach Soccer 2026 é uma competição de alto nível do futebol de areia que faz parte da programação do Paraíba World Beach Games."
+        "s": 1798547400,
+        "e": 1798553700,
+        "t": "PAULISTÃO SUB-20 - Palmeiras x Corinthians: A emoção do campeonato de base com jovens talentos em busca da vitória. Grandes partidas, rivalidade e a promessa dos futuros destaques do futebol em mais uma rodada da competição."
       },
       "next": [
-        {
-          "s": 1798547400,
-          "e": 1798553700,
-          "t": "PAULISTÃO SUB-20 - Palmeiras x Corinthians: A emoção do campeonato de base com jovens talentos em busca da vitória. Grandes partidas, rivalidade e a promessa dos futuros destaques do futebol em mais uma rodada da competição."
-        },
         {
           "s": 1798553700,
           "e": 1798559100,
           "t": "RODADA XSPORTS: é o ponto de encontro de quem respira esporte. Com informação, análise e bom humor, o programa traz os principais destaques do futebol nacional em um clima descontraído e dinâmico.",
           "d": "[4+]"
+        },
+        {
+          "s": 1798559100,
+          "e": 1798565400,
+          "t": "SUPERCOPA SAUDITA - Al Ahli x Al Nassr: Supercopa Saudita, gigantes disputam o troféu em jogos eliminatórios de tirar o fôlego."
         }
       ]
     }
