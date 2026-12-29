@@ -1,13 +1,13 @@
 {
-  "updatedAt": 1798583815,
+  "updatedAt": 1798585794,
   "publicMetadataOnly": true,
   "liveNow": [
     {
       "eventId": "401885350",
       "sport": "Futebol",
-      "league": "Liga Portugal",
+      "league": "2026 27 Portuguese Primeira Liga",
       "status": "IN_PROGRESS",
-      "clock": "78'",
+      "clock": "86'",
       "startTime": "2026-12-29T20:45:00Z",
       "homeTeam": {
         "name": "Benfica",
@@ -21,30 +21,6 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Estádio da Luz"
-    },
-    {
-      "eventId": "401879192",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "67'",
-      "startTime": "2026-12-29T20:15:00Z",
-      "homeTeam": {
-        "name": "Everton",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
-      },
-      "awayTeam": {
-        "name": "Manchester City",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
         "CazéTV",
         "Canal Goat",
         "SporTV",
@@ -53,7 +29,7 @@
         "Xsports",
         "OneFootball"
       ],
-      "venue": "Hill Dickinson Stadium"
+      "venue": "Estádio da Luz"
     }
   ],
   "upcomingToday": [
@@ -1200,6 +1176,30 @@
   ],
   "recentResults": [
     {
+      "eventId": "401885350",
+      "sport": "Futebol",
+      "league": "Liga Portugal",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-29T20:45:00Z",
+      "homeTeam": {
+        "name": "Benfica",
+        "score": "3",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+      },
+      "awayTeam": {
+        "name": "Sporting CP",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Estádio da Luz"
+    },
+    {
       "eventId": "401879192",
       "sport": "Futebol",
       "league": "Premier League",
@@ -1503,26 +1503,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798581600,
-        "e": 1798584300,
-        "t": "Expedicionário do Brasil",
+        "s": 1798585200,
+        "e": 1798588800,
+        "t": "World Snooker Tour",
         "c": "DRAMA",
-        "d": "🟢 Livre para todos os públicos 📖 T3 E3 | ⏱ 45 mins | 🎭 Turismo, Aventura, Documentário, Esportivo, Viagem Renato Castanho visita e explora caminhos históricos do Brasil"
+        "d": "🟠 Não recomendado para menores de 14 anos ⏱ 60 mins | 🎭 Séries, Esporte, Diversos Destaques e principais acontecimentos de um dos maiores torneios de bilhar do mundo"
       },
       "next": [
         {
-          "s": 1798584300,
-          "e": 1798585200,
-          "t": "Africa Eco Race",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 15 mins | 🎭 Séries, Documentário, Esportivo, Esporte Aventureiros atravessam desertos e regiões selvagens da África em um rali extenu..."
+          "s": 1798588800,
+          "e": 1798592400,
+          "t": "Retrospectiva 2026",
+          "c": "ENTERTAINMENT",
+          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 60 mins | 🎭 Especial, Esporte Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026 📺 HD"
         },
         {
-          "s": 1798585200,
-          "e": 1798588800,
-          "t": "World Snooker Tour",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 60 mins | 🎭 Séries, Esporte, Diversos Destaques e principais acontecimentos de um dos maiores torneios de bilhar do mundo"
+          "s": 1798592400,
+          "e": 1798596000,
+          "t": "Papo de Paddock",
+          "c": "ENTERTAINMENT",
+          "d": "🟢 Livre para todos os públicos ⏱ 60 mins | 🎭 Esporte, Variedades, Entrevista O jornalista Ale Speitzzer traz uma visão única e privilegiada do mundo do automobilismo, combinando..."
         }
       ]
     },
@@ -1612,23 +1612,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798577400,
-        "e": 1798585200,
-        "t": "NBB: Pinheiros x Franca - Ao Vivo",
-        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
+        "s": 1798585200,
+        "e": 1798588800,
+        "t": "VT - NFL: San Francisco 49ers x Kansas City Chiefs",
+        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
       },
       "next": [
-        {
-          "s": 1798585200,
-          "e": 1798588800,
-          "t": "VT - NFL: San Francisco 49ers x Kansas City Chiefs",
-          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
-        },
         {
           "s": 1798588800,
           "e": 1798596000,
           "t": "VT - Everton x Manchester City",
           "d": "Everton e Manchester City jogam a rodada de ida da Semifinalª fase da Copa da Liga Inglesa ."
+        },
+        {
+          "s": 1798596000,
+          "e": 1798599600,
+          "t": "Sportscenter",
+          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
         }
       ]
     },
@@ -1637,22 +1637,22 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798576800,
-        "e": 1798584000,
-        "t": "Benfica x Sporting - Ao Vivo",
-        "d": "Benfica e Sporting jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
+        "s": 1798584000,
+        "e": 1798587600,
+        "t": "Oklahoma State x Clemson - Ao Vivo",
+        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
-        {
-          "s": 1798584000,
-          "e": 1798587600,
-          "t": "Oklahoma State x Clemson - Ao Vivo",
-          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
-        },
         {
           "s": 1798587600,
           "e": 1798596000,
           "t": "Oklahoma State x Clemson - Ao Vivo",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        },
+        {
+          "s": 1798596000,
+          "e": 1798599600,
+          "t": "Houston x Oregon - Ao Vivo",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
@@ -1764,24 +1764,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798581600,
-        "e": 1798585200,
-        "t": "Giro da Rodada",
-        "c": "DRAMA",
-        "d": "⏱ 60 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil 📺 HD"
+        "s": 1798585200,
+        "e": 1798587000,
+        "t": "Cruzeiro x Botafogo - NBB",
+        "c": "SPORTS",
+        "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
-        {
-          "s": 1798585200,
-          "e": 1798587000,
-          "t": "Cruzeiro x Botafogo - NBB",
-          "c": "SPORTS",
-          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
-        },
         {
           "s": 1798587000,
           "e": 1798588800,
           "t": "Bahia x Corinthians - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        },
+        {
+          "s": 1798588800,
+          "e": 1798590600,
+          "t": "Santos x Chapecoense - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -1924,26 +1924,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798578180,
-        "e": 1798585320,
-        "t": "Tá na Área",
-        "c": "NEWS",
-        "d": "⏱ 119 mins | 🎭 Esporte, Ao vivo, Jornalismo, Esportivo As principais notícias do universo esportivo combinadas a formatos de humor e entretenimento. O programa apresenta a cober..."
+        "s": 1798585320,
+        "e": 1798588800,
+        "t": "Maguila - Prefiro Ficar Louco a Morrer de Fome",
+        "c": "DRAMA",
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E3 | ⏱ 58 mins | 🎭 Drama, Esporte, Jornalismo, Esportivo O sucesso no boxe diminui, mas a presença na TV aumenta; Maguila enfrenta..."
       },
       "next": [
-        {
-          "s": 1798585320,
-          "e": 1798588800,
-          "t": "Maguila - Prefiro Ficar Louco a Morrer de Fome",
-          "c": "DRAMA",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E3 | ⏱ 58 mins | 🎭 Drama, Esporte, Jornalismo, Esportivo O sucesso no boxe diminui, mas a presença na TV aumenta; Maguila enfrenta..."
-        },
         {
           "s": 1798588800,
           "e": 1798592400,
           "t": "Maguila - Prefiro Ficar Louco a Morrer de Fome",
           "c": "DRAMA",
           "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E4 | ⏱ 60 mins | 🎭 Drama, Esporte, Jornalismo, Esportivo Após mudanças drásticas de conduta, Maguila é internado. A luta é contra..."
+        },
+        {
+          "s": 1798592400,
+          "e": 1798596000,
+          "t": "Everton x Manchester City",
+          "c": "SPORTS",
+          "d": "⏱ 60 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 18 · Hill Dickinson Stadium 📺 HD"
         }
       ]
     },
@@ -2049,26 +2049,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798582440,
-        "e": 1798585320,
-        "t": "Iludida",
+        "s": 1798585320,
+        "e": 1798588260,
+        "t": "Reis",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E59 | ⏱ 48 mins | 🎭 Drama, Novela Volkan percebe que Asya é um sonho impossível e decide partir para outra; Asya e Derya bolam um..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E14 | ⏱ 49 mins | 🎭 Religioso, Novela, Drama, Entretenimento Saul dispensa Davi e decide pernoitar com Adelina; na batalha, Saul e..."
       },
       "next": [
-        {
-          "s": 1798585320,
-          "e": 1798588260,
-          "t": "Reis",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E14 | ⏱ 49 mins | 🎭 Religioso, Novela, Drama, Entretenimento Saul dispensa Davi e decide pernoitar com Adelina; na batalha, Saul e..."
-        },
         {
           "s": 1798588260,
           "e": 1798591980,
           "t": "A Promessa",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E163 | ⏱ 62 mins | 🎭 Drama, Histórico, Novela Salvador confessa a María Fernández o motivo pelo qual estava agindo de forma tão es..."
+        },
+        {
+          "s": 1798591980,
+          "e": 1798594860,
+          "t": "Será Isso Amor?",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E76 | ⏱ 48 mins | 🎭 Entretenimento, Comédia, Drama, Romance Semiha fica preocupada com Eda e busca seu paradeiro; a polícia vai à..."
         }
       ]
     },
