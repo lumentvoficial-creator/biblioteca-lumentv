@@ -1,7 +1,32 @@
 {
-  "updatedAt": 1798570338,
+  "updatedAt": 1798573922,
   "publicMetadataOnly": true,
-  "liveNow": [],
+  "liveNow": [
+    {
+      "eventId": "401885357",
+      "sport": "Futebol",
+      "league": "Liga Portugal",
+      "status": "IN_PROGRESS",
+      "clock": "43'",
+      "startTime": "2026-12-29T18:45:00Z",
+      "homeTeam": {
+        "name": "Casa Pia",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
+      },
+      "awayTeam": {
+        "name": "FC Famalicao",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Estádio Municipal de Rio Maior"
+    }
+  ],
   "upcomingToday": [
     {
       "eventId": "401953458",
@@ -31,30 +56,6 @@
         "OneFootball"
       ],
       "venue": "Campo Municipal Santa Ana"
-    },
-    {
-      "eventId": "401885357",
-      "sport": "Futebol",
-      "league": "Liga Portugal",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-29T18:45:00Z",
-      "homeTeam": {
-        "name": "Casa Pia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
-      },
-      "awayTeam": {
-        "name": "FC Famalicao",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Estádio Municipal de Rio Maior"
     },
     {
       "eventId": "401879190",
@@ -1473,26 +1474,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798569000,
-        "e": 1798572600,
-        "t": "Retrospectiva 2026",
-        "c": "SPORTS",
-        "d": "🔴 Não recomendado para menores de 16 anos ⏱ 60 mins | 🎭 Futebol, Esporte Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026 📺 HD"
+        "s": 1798573500,
+        "e": 1798574400,
+        "t": "SBK Docs",
+        "c": "DRAMA",
+        "d": "🔴 Não recomendado para menores de 16 anos ⏱ 15 mins | 🎭 Séries, Esporte, Hipismo Entrevistas, curiosidades e informações sobre os maiores nomes do Superbike"
       },
       "next": [
         {
-          "s": 1798572600,
-          "e": 1798573500,
-          "t": "SBK Docs",
-          "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos ⏱ 15 mins | 🎭 Séries, Esporte, Hipismo Entrevistas, curiosidades e informações sobre os maiores nomes do Superbike"
+          "s": 1798574400,
+          "e": 1798578000,
+          "t": "Resenha",
+          "c": "ENTERTAINMENT",
+          "d": "🟢 Livre para todos os públicos ⏱ 60 mins | 🎭 Entretenimento, Entrevista, Ao vivo, Jornalismo, Esportivo O programa apresenta um bate-papo informal com grandes nomes do futebol b..."
         },
         {
-          "s": 1798573500,
-          "e": 1798574400,
-          "t": "SBK Docs",
+          "s": 1798578000,
+          "e": 1798581600,
+          "t": "Bola Rolando",
           "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos ⏱ 15 mins | 🎭 Séries, Esporte, Hipismo Entrevistas, curiosidades e informações sobre os maiores nomes do Superbike"
+          "d": "⏱ 60 mins | 🎭 Séries, Ao vivo, Jornalismo, Esportivo As notícias do futebol no Brasil e no mundo, com muita análise e debate"
         }
       ]
     },
@@ -1529,20 +1530,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798563600,
-        "e": 1798570500,
-        "t": "Finais"
+        "s": 1798570500,
+        "e": 1798584900,
+        "t": "Oktagon 100"
       },
       "next": [
-        {
-          "s": 1798570500,
-          "e": 1798584900,
-          "t": "Oktagon 100"
-        },
         {
           "s": 1798584900,
           "e": 1798588800,
           "t": "Oktagon 100"
+        },
+        {
+          "s": 1798588800,
+          "e": 1798599300,
+          "t": "One Fight Night 50"
         }
       ]
     },
@@ -1601,23 +1602,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798563600,
-        "e": 1798572600,
-        "t": "VT - NFL: New York Giants x Detroit Lions",
-        "d": "Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vin..."
+        "s": 1798572600,
+        "e": 1798576200,
+        "t": "ESPN FIlmes: Saban",
+        "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
       },
       "next": [
-        {
-          "s": 1798572600,
-          "e": 1798576200,
-          "t": "ESPN FIlmes: Saban",
-          "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
-        },
         {
           "s": 1798576200,
           "e": 1798576800,
           "t": "Momento CBTênis",
           "d": "Sinopse não disponível."
+        },
+        {
+          "s": 1798576800,
+          "e": 1798584000,
+          "t": "Benfica x Sporting - Ao Vivo",
+          "d": "Benfica e Sporting jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
         }
       ]
     },
@@ -1626,20 +1627,20 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798563600,
-        "e": 1798570800,
-        "t": "VT"
+        "s": 1798572000,
+        "e": 1798579800,
+        "t": "Tottenham Hotspur x Brighton & Hove Albion"
       },
       "next": [
         {
-          "s": 1798570800,
-          "e": 1798572000,
-          "t": "Momento ESPN: 20 Anos do Mundial do Inter"
+          "s": 1798579800,
+          "e": 1798581600,
+          "t": "Show da Rodada da Premier League"
         },
         {
-          "s": 1798572000,
-          "e": 1798579800,
-          "t": "Tottenham Hotspur x Brighton & Hove Albion"
+          "s": 1798581600,
+          "e": 1798588800,
+          "t": "VT"
         }
       ]
     },
@@ -1673,23 +1674,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798567200,
-        "e": 1798570800,
-        "t": "ESPN FIlmes: Saban",
-        "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
+        "s": 1798570800,
+        "e": 1798574400,
+        "t": "ESPN League",
+        "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
       },
       "next": [
-        {
-          "s": 1798570800,
-          "e": 1798574400,
-          "t": "ESPN League",
-          "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
-        },
         {
           "s": 1798574400,
           "e": 1798583400,
           "t": "VT - NFL: New York Giants x Detroit Lions",
           "d": "Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vin..."
+        },
+        {
+          "s": 1798583400,
+          "e": 1798590600,
+          "t": "VT - Porto x Nacional",
+          "d": "Porto e Nacional jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
         }
       ]
     },
@@ -1698,26 +1699,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798560000,
-        "e": 1798570800,
-        "t": "Las Vegas Raiders x Tennessee Titans",
+        "s": 1798570800,
+        "e": 1798578000,
+        "t": "Final: Palmeiras x Estudiantes - Copa Libertadores da América",
         "c": "SPORTS",
-        "d": "⏱ 180 mins | 🎭 Futebol Americano, Esporte, NFL NFL · American Football 📺 HD"
+        "d": "⏱ 120 mins | 🎭 Futebol, Esporte Todas as emoções da principal competição de futebol masculino disputada entre clubes da América do Sul, e que garante ao campeão vaga no Mundial..."
       },
       "next": [
-        {
-          "s": 1798570800,
-          "e": 1798578000,
-          "t": "Final: Palmeiras x Estudiantes - Copa Libertadores da América",
-          "c": "SPORTS",
-          "d": "⏱ 120 mins | 🎭 Futebol, Esporte Todas as emoções da principal competição de futebol masculino disputada entre clubes da América do Sul, e que garante ao campeão vaga no Mundial..."
-        },
         {
           "s": 1798578000,
           "e": 1798585200,
           "t": "Final: Grêmio x Palmeiras - Copa do Brasil",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Futebol, Esporte Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho na sonhada vaga para a Copa Libertador..."
+        },
+        {
+          "s": 1798585200,
+          "e": 1798596000,
+          "t": "Seattle Seahawks x New York Giants - NFL",
+          "c": "SPORTS",
+          "d": "⏱ 180 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
         }
       ]
     },
@@ -1726,24 +1727,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798569000,
-        "e": 1798570800,
-        "t": "Vitória x Vasco - Campeonato Brasileiro",
+        "s": 1798572600,
+        "e": 1798574400,
+        "t": "Corinthians x Remo - Campeonato Brasileiro",
         "c": "SPORTS",
         "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
         {
-          "s": 1798570800,
-          "e": 1798572600,
-          "t": "Bahia x Chapecoense - Campeonato Brasileiro",
+          "s": 1798574400,
+          "e": 1798576200,
+          "t": "Mirassol x Grêmio - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         },
         {
-          "s": 1798572600,
-          "e": 1798574400,
-          "t": "Corinthians x Remo - Campeonato Brasileiro",
+          "s": 1798576200,
+          "e": 1798578000,
+          "t": "São Paulo x Athletico-PR - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -1858,26 +1859,26 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798565880,
-        "e": 1798572660,
-        "t": "Rampage - Destruição Total",
-        "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos ⏱ 113 mins | 🎭 Ação, Aventura, Filme, Ficção científica Davis Okoye vive cuidando de George, um gorila muito inteligente. Quando um exp..."
+        "s": 1798572660,
+        "e": 1798580340,
+        "t": "Baywatch - S.O.S Malibu",
+        "c": "COMEDY",
+        "d": "🟠 Não recomendado para menores de 14 anos ⏱ 128 mins | 🎭 Ação, Comédia, Filme, Crime O ex-atleta olímpico Matt Brody quer se juntar a uma equipe de salva-vidas de elite liderada..."
       },
       "next": [
-        {
-          "s": 1798572660,
-          "e": 1798580340,
-          "t": "Baywatch - S.O.S Malibu",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 128 mins | 🎭 Ação, Comédia, Filme, Crime O ex-atleta olímpico Matt Brody quer se juntar a uma equipe de salva-vidas de elite liderada..."
-        },
         {
           "s": 1798580340,
           "e": 1798589460,
           "t": "Velozes & Furiosos - Hobbs & Shaw",
           "c": "COMEDY",
           "d": "🟠 Não recomendado para menores de 14 anos ⏱ 152 mins | 🎭 Ação, Comédia, Aventura, Filme O corpulento policial Luke Hobbs se junta ao fora da lei Deckard Shaw para combater um te..."
+        },
+        {
+          "s": 1798589460,
+          "e": 1798596000,
+          "t": "John Wick - De Volta ao Jogo",
+          "c": "DRAMA",
+          "d": "🔴 Não recomendado para menores de 16 anos ⏱ 109 mins | 🎭 Ação, Drama, Mistério, Aventura, Policial, Suspense, Filme John Wick é um lendário assassino de aluguel aposentado que l..."
         }
       ]
     },
@@ -1886,24 +1887,24 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798569000,
-        "e": 1798570800,
-        "t": "Anatomia da Queda",
-        "c": "ENTERTAINMENT",
-        "d": "🟢 Livre para todos os públicos ⏱ 30 mins | 🎭 Especial, Esporte, Jornalismo, Esportivo Uma série de três episódios que disseca o segundo rebaixamento do Internacional no Brasilei..."
+        "s": 1798572600,
+        "e": 1798574400,
+        "t": "Fluminense x Bragantino - Campeonato Brasileiro",
+        "c": "SPORTS",
+        "d": "⏱ 30 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
         {
-          "s": 1798570800,
-          "e": 1798572600,
-          "t": "Internacional x Cruzeiro - Campeonato Brasileiro",
+          "s": 1798574400,
+          "e": 1798576200,
+          "t": "Botafogo x Santos - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         },
         {
-          "s": 1798572600,
-          "e": 1798574400,
-          "t": "Fluminense x Bragantino - Campeonato Brasileiro",
+          "s": 1798576200,
+          "e": 1798578000,
+          "t": "Chapecoense x Flamengo - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -1914,26 +1915,26 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798564800,
-        "e": 1798572600,
-        "t": "Jogo Aberto - Debate",
+        "s": 1798572600,
+        "e": 1798575000,
+        "t": "Sem Bloqueio",
         "c": "DRAMA",
-        "d": "🟢 Livre para todos os públicos ⏱ 130 mins | 🎭 Séries, Esporte, Radical, Futebol Cochabamba, na Bolívia, recebe o maior torneio de vôlei entre nações da América do Sul 📺 HD"
+        "d": "🟢 Livre para todos os públicos 📖 T1 E1 | ⏱ 40 mins | 🎭 Séries, Esporte, Jornalismo, Esportivo Com apenas seis jogadoras que estiveram nas Olimpíadas de Tóquio, a seleção feminin..."
       },
       "next": [
-        {
-          "s": 1798572600,
-          "e": 1798575000,
-          "t": "Sem Bloqueio",
-          "c": "DRAMA",
-          "d": "🟢 Livre para todos os públicos 📖 T1 E1 | ⏱ 40 mins | 🎭 Séries, Esporte, Jornalismo, Esportivo Com apenas seis jogadoras que estiveram nas Olimpíadas de Tóquio, a seleção feminin..."
-        },
         {
           "s": 1798575000,
           "e": 1798581600,
           "t": "Cruzeiro x Botafogo - NBB",
           "c": "SPORTS",
           "d": "⏱ 110 mins | 🎭 Esporte, Futebol Todas as emoções da principal competição de basquete masculino profissional entre clubes do Brasil 📺 HD"
+        },
+        {
+          "s": 1798581600,
+          "e": 1798590600,
+          "t": "Minas x Botafogo - NBB",
+          "c": "SPORTS",
+          "d": "⏱ 150 mins | 🎭 Basquete, Ao vivo, Esporte Todas as emoções da principal competição de basquete masculino profissional entre clubes do Brasil"
         }
       ]
     },
@@ -1983,26 +1984,26 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798564380,
-        "e": 1798571460,
-        "t": "Família do Bagulho",
+        "s": 1798571460,
+        "e": 1798577580,
+        "t": "Gente Grande 2",
         "c": "COMEDY",
-        "d": "🔴 Não recomendado para menores de 16 anos ⏱ 118 mins | 🎭 Ação, Comédia, Drama, Policial, Filme, Crime O traficante David precisa ir ao México pegar um carregamento de maconha. P..."
+        "d": "🟠 Não recomendado para menores de 14 anos ⏱ 102 mins | 🎭 Comédia, Filme, Animação Lenny Feder e a família se mudam para a própria cidade natal com o objetivo ficarem perto dos a..."
       },
       "next": [
-        {
-          "s": 1798571460,
-          "e": 1798577580,
-          "t": "Gente Grande 2",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos ⏱ 102 mins | 🎭 Comédia, Filme, Animação Lenny Feder e a família se mudam para a própria cidade natal com o objetivo ficarem perto dos a..."
-        },
         {
           "s": 1798577580,
           "e": 1798580520,
           "t": "Vai Corinthians",
           "c": "DRAMA",
           "d": "🟡 Não recomendado para menores de 10 anos ⏱ 49 mins | 🎭 Séries, Filme, Animação A épica jornada da Fiel Torcida corintiana que \"invadiu\" o Japão para acompanhar o Mundial de Clu..."
+        },
+        {
+          "s": 1798580520,
+          "e": 1798589520,
+          "t": "A Divisão",
+          "c": "DRAMA",
+          "d": "🔴 Não recomendado para menores de 16 anos ⏱ 150 mins | 🎭 Ação, Drama, Policial, Crime drama, Filme, Animação, Crime, Suspense, Novela O Rio de Janeiro se encontra acuado por uma..."
         }
       ]
     },
@@ -2011,26 +2012,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798567920,
-        "e": 1798570800,
-        "t": "Iludida",
-        "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E57 | ⏱ 48 mins | 🎭 Drama, Novela Ceren descobre que Selçuk saiu em lua de mel com Nil; Derin decide falar sobre Asya com Onur; Vo..."
+        "s": 1798573620,
+        "e": 1798576560,
+        "t": "Será Isso Amor?",
+        "c": "COMEDY",
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E75 | ⏱ 49 mins | 🎭 Entretenimento, Comédia, Drama, Romance Depois de uma reunião, Eda fica brava com sua avó e Semiha dá uma boa..."
       },
       "next": [
         {
-          "s": 1798570800,
-          "e": 1798573620,
-          "t": "Iludida",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E58 | ⏱ 47 mins | 🎭 Drama, Novela Ali está preocupado com seu pai e acredita que sua mãe está tramando alguma coisa; Asya precisa..."
-        },
-        {
-          "s": 1798573620,
-          "e": 1798576560,
+          "s": 1798576560,
+          "e": 1798579440,
           "t": "Será Isso Amor?",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E75 | ⏱ 49 mins | 🎭 Entretenimento, Comédia, Drama, Romance Depois de uma reunião, Eda fica brava com sua avó e Semiha dá uma boa..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E76 | ⏱ 48 mins | 🎭 Entretenimento, Comédia, Drama, Romance Semiha fica preocupada com Eda e busca seu paradeiro; a polícia vai à..."
+        },
+        {
+          "s": 1798579440,
+          "e": 1798582440,
+          "t": "Força de Mulher",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E35 | ⏱ 50 mins | 🎭 Drama, Novela Bahar fica fora de si quando descobre que Sarp tem outra vida, com mulher e filhos; Doruk e Nisa..."
         }
       ]
     },
@@ -2039,26 +2040,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798568100,
-        "e": 1798571040,
+        "s": 1798571040,
+        "e": 1798573980,
         "t": "Law & Order: Special Victims Unit",
         "c": "COMEDY",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E20 | ⏱ 49 mins | 🎭 Ação, Drama, Policial, Mistério, Comédia, Séries, Crime Os detetives Stabler e Benson descobrem que o noivo de..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E21 | ⏱ 49 mins | 🎭 Ação, Drama, Policial, Mistério, Comédia, Séries, Crime Um adolescente acaba morto em uma briga de mentira com..."
       },
       "next": [
-        {
-          "s": 1798571040,
-          "e": 1798573980,
-          "t": "Law & Order: Special Victims Unit",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E21 | ⏱ 49 mins | 🎭 Ação, Drama, Policial, Mistério, Comédia, Séries, Crime Um adolescente acaba morto em uma briga de mentira com..."
-        },
         {
           "s": 1798573980,
           "e": 1798577100,
           "t": "Cold Case",
           "c": "COMEDY",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E13 | ⏱ 52 mins | 🎭 Drama, Policial, Mistério, Comédia, Séries, Crime Rush e Valens reabrem um caso de assassinato de 1939 de uma..."
+        },
+        {
+          "s": 1798577100,
+          "e": 1798579860,
+          "t": "Cold Case",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E14 | ⏱ 46 mins | 🎭 Drama, Policial, Mistério, Séries, Crime A equipe investiga um caso de assassinato de um órfão de seis anos em..."
         }
       ]
     },
@@ -2067,26 +2068,26 @@
       "key": "ufc",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
       "now": {
-        "s": 1798568911,
-        "e": 1798572517,
-        "t": "Nunes x Aldana",
+        "s": 1798572517,
+        "e": 1798575904,
+        "t": "Poirier x Gaethje",
         "c": "DRAMA",
-        "d": "⏱ 60 mins | 🎭 Séries, Esporte No UFC 289, a maior lutadora de todos os tempos, Amanda Nunes, retorna ao octógono contra Irene Aldana"
+        "d": "⏱ 56 mins | 🎭 Séries, Esporte Reviva a luta principal entre Dustin Poirier e Justin Gaetjhe, no UFC Fight Night: Poirier x Gaethje em 2018"
       },
       "next": [
-        {
-          "s": 1798572517,
-          "e": 1798575904,
-          "t": "Poirier x Gaethje",
-          "c": "DRAMA",
-          "d": "⏱ 56 mins | 🎭 Séries, Esporte Reviva a luta principal entre Dustin Poirier e Justin Gaetjhe, no UFC Fight Night: Poirier x Gaethje em 2018"
-        },
         {
           "s": 1798575904,
           "e": 1798595793,
           "t": "Melhores Nocautes de Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 331 mins | 🎭 Futebol Assista a um compilado com os melhores nocautes de brasileiros no UFC em 2026 📺 HD"
+        },
+        {
+          "s": 1798595793,
+          "e": 1798610850,
+          "t": "PFN8: Burns x Malott",
+          "c": "DRAMA",
+          "d": "⏱ 251 mins | 🎭 Séries, Esporte O UFC Fight Night: Burns x Malott aconteceu no dia 18 de Abril de 2026, no Canada Life Centre"
         }
       ]
     },
@@ -2095,26 +2096,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798569600,
-        "e": 1798572300,
-        "t": "House",
+        "s": 1798572300,
+        "e": 1798575000,
+        "t": "O Caminho Estreito para os Confins do Norte",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E16 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte Uma garota de dez anos com obesidade mórbida tem um ataque cardíaco e sua mãe..."
+        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Drama, Histórico, Guerra, Romance, Esporte, War & Politics Dorrigo Evans, cirurgião renomado e herói de guerra,..."
       },
       "next": [
-        {
-          "s": 1798572300,
-          "e": 1798575000,
-          "t": "O Caminho Estreito para os Confins do Norte",
-          "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Drama, Histórico, Guerra, Romance, Esporte, War & Politics Dorrigo Evans, cirurgião renomado e herói de guerra,..."
-        },
         {
           "s": 1798575000,
           "e": 1798578000,
           "t": "O Caminho Estreito para os Confins do Norte",
           "c": "DRAMA",
           "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E2 | ⏱ 50 mins | 🎭 Drama, Histórico, Guerra, Romance, Esporte, War & Politics O crescente caso de amor entre Dorrigo e Amy na déca..."
+        },
+        {
+          "s": 1798578000,
+          "e": 1798580400,
+          "t": "O Caminho Estreito para os Confins do Norte",
+          "c": "DRAMA",
+          "d": "🔴 Não recomendado para menores de 16 anos 📖 T2 E4 | ⏱ 40 mins | 🎭 Drama, Histórico, Guerra, Romance, Esporte, War & Politics Dorrigo Evans, um cirurgião do exército, vive um bre..."
         }
       ]
     },
@@ -2123,24 +2124,24 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798565400,
-        "e": 1798573500,
-        "t": "EUROLIGA DE BASQUETE - Fenerbahce x Panathinaikos: Euroliga de Basquete: os principais clubes da Europa se enfrentam em jogos emocionantes, mostrando talento, rivalidade e ação de alto nível! - ao vivo",
+        "s": 1798573500,
+        "e": 1798581600,
+        "t": "EUROLIGA DE BASQUETE - Real Madrid x Dubai: Euroliga de Basquete: os principais clubes da Europa se enfrentam em jogos emocionantes, mostrando talento, rivalidade e ação de alto nível! - ao vivo",
         "c": "live broadcast"
       },
       "next": [
-        {
-          "s": 1798573500,
-          "e": 1798581600,
-          "t": "EUROLIGA DE BASQUETE - Real Madrid x Dubai: Euroliga de Basquete: os principais clubes da Europa se enfrentam em jogos emocionantes, mostrando talento, rivalidade e ação de alto nível! - ao vivo",
-          "c": "live broadcast"
-        },
         {
           "s": 1798581600,
           "e": 1798582800,
           "t": "TAPETE VERDE: : um mergulho no mundo do futebol, com análises, bastidores e os melhores momentos que acontecem dentro e fora das quatro linhas! - ao vivo",
           "c": "live broadcast",
           "d": "[4+]"
+        },
+        {
+          "s": 1798582800,
+          "e": 1798590600,
+          "t": "NBB - NOVO BASQUETE BRASIL - Cruzeiro x Flamengo: O NBB é a principal liga de basquete do Brasil, reunindo os melhores times do país em emocionantes disputas rumo ao título nacional. - ao vivo",
+          "c": "live broadcast"
         }
       ]
     }
