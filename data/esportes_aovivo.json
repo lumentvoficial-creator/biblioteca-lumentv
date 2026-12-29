@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798533137,
+  "updatedAt": 1798536438,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -1135,26 +1135,26 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798532100,
-        "e": 1798534800,
-        "t": "Expedicionário do Brasil",
+        "s": 1798534800,
+        "e": 1798543800,
+        "t": "Retrospectiva 2026",
         "c": "DRAMA",
-        "d": "🟢 Livre para todos os públicos 📖 T3 E2 | ⏱ 45 mins | 🎭 Turismo, Aventura, Esporte, Hipismo, Viagem Renato Castanho visita e explora caminhos históricos do Brasil"
+        "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Séries, Jornalismo, Esportivo, Esporte, Automobilismo Os duelos e momentos mais importantes de eventos esportivos que marcaram époc..."
       },
       "next": [
-        {
-          "s": 1798534800,
-          "e": 1798543800,
-          "t": "Retrospectiva 2026",
-          "c": "DRAMA",
-          "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Séries, Jornalismo, Esportivo, Esporte, Automobilismo Os duelos e momentos mais importantes de eventos esportivos que marcaram époc..."
-        },
         {
           "s": 1798543800,
           "e": 1798545600,
           "t": "BandSports News",
           "c": "ENTERTAINMENT",
           "d": "⏱ 30 mins | 🎭 Entretenimento, Estilo de vida, Esporte Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports 📺 HD"
+        },
+        {
+          "s": 1798545600,
+          "e": 1798546500,
+          "t": "Oléé S.A",
+          "c": "ENTERTAINMENT",
+          "d": "🟢 Livre para todos os públicos ⏱ 15 mins | 🎭 Notícias, Talk Show, Negócios, Jornalismo, Esportivo, Esporte Uma discussão sobre o que acontece fora das disputas esportivas. Tudo..."
         }
       ]
     },
@@ -1163,23 +1163,23 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798526911,
-        "e": 1798534111,
+        "s": 1798534111,
+        "e": 1798541311,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798534111,
-          "e": 1798541311,
+          "s": 1798541311,
+          "e": 1798548511,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         },
         {
-          "s": 1798541311,
-          "e": 1798548511,
+          "s": 1798548511,
+          "e": 1798555711,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
@@ -1213,21 +1213,21 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798533000,
-        "e": 1798534800,
+        "s": 1798534800,
+        "e": 1798536600,
         "t": "Clássicos ESPN",
         "d": "Sinopse não disponível."
       },
       "next": [
         {
-          "s": 1798534800,
-          "e": 1798536600,
+          "s": 1798536600,
+          "e": 1798538400,
           "t": "Clássicos ESPN",
           "d": "Sinopse não disponível."
         },
         {
-          "s": 1798536600,
-          "e": 1798538400,
+          "s": 1798538400,
+          "e": 1798540200,
           "t": "Clássicos ESPN",
           "d": "Sinopse não disponível."
         }
@@ -1238,23 +1238,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798531200,
-        "e": 1798534800,
-        "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
-        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
+        "s": 1798534800,
+        "e": 1798538400,
+        "t": "Sportscenter",
+        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
-        {
-          "s": 1798534800,
-          "e": 1798538400,
-          "t": "Sportscenter",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
         {
           "s": 1798538400,
           "e": 1798542000,
           "t": "Sportscenter",
           "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        },
+        {
+          "s": 1798542000,
+          "e": 1798545600,
+          "t": "ESPN League",
+          "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
         }
       ]
     },
@@ -1310,23 +1310,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798531200,
-        "e": 1798534800,
-        "t": "ESPN League",
-        "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
+        "s": 1798534800,
+        "e": 1798538400,
+        "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
+        "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
       },
       "next": [
-        {
-          "s": 1798534800,
-          "e": 1798538400,
-          "t": "VT - NFL: Cleveland Browns x Baltimore Ravens",
-          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
-        },
         {
           "s": 1798538400,
           "e": 1798547400,
           "t": "VT - Futebol Americano Universitário: Army x Virginia Tech",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        },
+        {
+          "s": 1798547400,
+          "e": 1798556400,
+          "t": "VT - NHL: Vegas Golden Knights x Minnesota Wild",
+          "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
         }
       ]
     },
@@ -1360,24 +1360,24 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798524900,
-        "e": 1798533900,
-        "t": "Sesi Bauru x Suzano - Superliga Masculina de Vôlei",
-        "c": "SPORTS",
-        "d": "⏱ 150 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras 📺 HD"
+        "s": 1798533900,
+        "e": 1798538400,
+        "t": "Giro da Rodada",
+        "c": "DRAMA",
+        "d": "⏱ 75 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
       },
       "next": [
-        {
-          "s": 1798533900,
-          "e": 1798538400,
-          "t": "Giro da Rodada",
-          "c": "DRAMA",
-          "d": "⏱ 75 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
-        },
         {
           "s": 1798538400,
           "e": 1798545600,
           "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
+          "c": "SPORTS",
+          "d": "⏱ 120 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
+        },
+        {
+          "s": 1798545600,
+          "e": 1798552800,
+          "t": "Sesi Bauru x Praia Clube - Superliga Feminina de Vôlei",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
         }
@@ -1514,26 +1514,26 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798532400,
-        "e": 1798534800,
-        "t": "Hollywood One on One",
-        "c": "ENTERTAINMENT",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 40 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+        "s": 1798535520,
+        "e": 1798538340,
+        "t": "CSI: Miami",
+        "c": "DRAMA",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T5 E24 | ⏱ 47 mins | 🎭 DRAMA, Mistério, Crime Horatio e sua equipe são mais uma vez investigados quando Natalia Boa Vista e Maxine Va..."
       },
       "next": [
         {
-          "s": 1798534800,
-          "e": 1798535520,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 12 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+          "s": 1798538340,
+          "e": 1798540020,
+          "t": "Olhos da Lei",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E12 | ⏱ 28 mins | 🎭 Policial, Séries, Reality show, Documentário COPOM atua em uma tentativa de assalto com refém e um caso de trâ..."
         },
         {
-          "s": 1798535520,
-          "e": 1798538340,
-          "t": "CSI: Miami",
+          "s": 1798540020,
+          "e": 1798542780,
+          "t": "CSI Investigação Criminal",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T5 E24 | ⏱ 47 mins | 🎭 DRAMA, Mistério, Crime Horatio e sua equipe são mais uma vez investigados quando Natalia Boa Vista e Maxine Va..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T7 E13 | ⏱ 46 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime Catherine concorda com o plano de Keppler para encontrar o assa..."
         }
       ]
     },
@@ -1542,26 +1542,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798533000,
-        "e": 1798534800,
-        "t": "Cruzeiro x São Paulo - Campeonato Brasileiro",
+        "s": 1798534800,
+        "e": 1798536600,
+        "t": "São Paulo x Internacional - Campeonato Brasileiro",
         "c": "SPORTS",
         "d": "⏱ 30 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
-        {
-          "s": 1798534800,
-          "e": 1798536600,
-          "t": "São Paulo x Internacional - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 30 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
-        },
         {
           "s": 1798536600,
           "e": 1798540200,
           "t": "Paris Saint-Germain x Mamelodi Sundowns - Copa Intercontinental da FIFA",
           "c": "SPORTS",
           "d": "⏱ 60 mins | 🎭 Futebol, Esporte Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada 📺 HD"
+        },
+        {
+          "s": 1798540200,
+          "e": 1798543800,
+          "t": "Troca de Passes",
+          "c": "SPORTS",
+          "d": "⏱ 60 mins | 🎭 Futebol, Esporte O dia a dia do esporte e as principais notícias pelo país 📺 HD"
         }
       ]
     },
@@ -1598,26 +1598,26 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798532400,
-        "e": 1798534200,
-        "t": "De Corpo e Alma",
-        "c": "ENTERTAINMENT",
-        "d": "🟢 Livre para todos os públicos 📖 T1 E2 | ⏱ 30 mins | 🎭 Outros, Esporte, Jornalismo, Esportivo A série acompanha histórias de superação e reabilitação, destacando o impacto do tr..."
+        "s": 1798536000,
+        "e": 1798538400,
+        "t": "Ippon - Os Bastidores do Judô",
+        "c": "DRAMA",
+        "d": "🟢 Livre para todos os públicos ⏱ 40 mins | 🎭 Séries, Esporte, Jornalismo, Esportivo Acompanha os grandes nomes deste esporte ao longo do ciclo olímpico que culmina em Los Angele..."
       },
       "next": [
         {
-          "s": 1798534200,
-          "e": 1798536000,
-          "t": "De Corpo e Alma",
-          "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos 📖 T1 E3 | ⏱ 30 mins | 🎭 Outros, Esporte, Jornalismo, Esportivo O episódio aborda a luta como ferramenta para canalizar emoções, fortalecer a resil..."
+          "s": 1798538400,
+          "e": 1798553400,
+          "t": "Mundial de Ginástica Artística 2026",
+          "c": "SPORTS",
+          "d": "⏱ 250 mins | 🎭 Futebol Quinquagésima quarta edição do mundial de ginástica artística. Da Rotterdam Ahoy. nos Países Baixos 📺 HD"
         },
         {
-          "s": 1798536000,
-          "e": 1798538400,
-          "t": "Ippon - Os Bastidores do Judô",
+          "s": 1798553400,
+          "e": 1798581300,
+          "t": "Jogo Aberto - Debate",
           "c": "DRAMA",
-          "d": "🟢 Livre para todos os públicos ⏱ 40 mins | 🎭 Séries, Esporte, Jornalismo, Esportivo Acompanha os grandes nomes deste esporte ao longo do ciclo olímpico que culmina em Los Angele..."
+          "d": "🟢 Livre para todos os públicos ⏱ 465 mins | 🎭 Séries, Esporte, Radical, Futebol Edição número 42 do Mundial de Ginástica Rítmica. Do Festhalle, em Frankfurt, Alemanha 📺 HD"
         }
       ]
     },
@@ -1651,26 +1651,26 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798531320,
-        "e": 1798533420,
+        "s": 1798534800,
+        "e": 1798536840,
         "t": "Hollywood One on One",
         "c": "ENTERTAINMENT",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 35 | ⏱ 35 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+        "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 34 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
       },
       "next": [
         {
-          "s": 1798533420,
-          "e": 1798534260,
+          "s": 1798536840,
+          "e": 1798537680,
           "t": "Hollywood One on One",
           "c": "ENTERTAINMENT",
           "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 14 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
         },
         {
-          "s": 1798534260,
-          "e": 1798534440,
-          "t": "TNT Buzz",
-          "c": "ENTERTAINMENT",
-          "d": "🟢 Livre para todos os públicos 📖 T15 E117 | ⏱ 3 mins | 🎭 Entretenimento, Variedades, Entrevista Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento"
+          "s": 1798537680,
+          "e": 1798538220,
+          "t": "Hollywood One on One",
+          "c": "DRAMA",
+          "d": "🟡 Não recomendado para menores de 12 anos ⏱ 9 mins | 🎭 Entretenimento, Talk Show, Filme, Suspense Entrevistas com celebridades"
         }
       ]
     },
@@ -1679,26 +1679,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798531980,
-        "e": 1798534800,
-        "t": "Será Isso Amor?",
-        "c": "COMEDY",
-        "d": "🟡 Não recomendado para menores de 10 anos 📖 T1 E75 | ⏱ 47 mins | 🎭 Entretenimento, Comédia, Drama, Romance Depois de uma reunião, Eda fica brava com sua avó e Semiha dá uma boa..."
+        "s": 1798536300,
+        "e": 1798538940,
+        "t": "Iludida",
+        "c": "DRAMA",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E38 | ⏱ 44 mins | 🎭 Drama, Novela Volkan consegue pagar o pai de Ipek e Derin perde a cabeça; Asya decide procurar as câmeras esco..."
       },
       "next": [
         {
-          "s": 1798534800,
-          "e": 1798536300,
-          "t": "Matches",
-          "c": "COMEDY",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T3 E6 | ⏱ 25 mins | 🎭 Comédia, Entretenimento Mila tenta escapar da imposição da sogra para usar um vestido de família no casamento...."
+          "s": 1798538940,
+          "e": 1798542540,
+          "t": "A Promessa",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T4 E162 | ⏱ 60 mins | 🎭 Drama, Histórico, Novela Em seu retorno, Jana tem um feliz reencontro com seu irmão, enquanto María Fernández..."
         },
         {
-          "s": 1798536300,
-          "e": 1798538940,
-          "t": "Iludida",
+          "s": 1798542540,
+          "e": 1798545780,
+          "t": "Os Dez Mandamentos",
           "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E38 | ⏱ 44 mins | 🎭 Drama, Novela Volkan consegue pagar o pai de Ipek e Derin perde a cabeça; Asya decide procurar as câmeras esco..."
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T1 E132 | ⏱ 54 mins | 🎭 Religioso, Entretenimento, Novela, Drama, Romance, História, Mistério Uri se mostra firme na decisão de perma..."
         }
       ]
     },
@@ -1707,67 +1707,54 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798531500,
-        "e": 1798533600,
-        "t": "Hollywood One on One",
-        "c": "ENTERTAINMENT",
-        "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 35 | ⏱ 35 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+        "s": 1798536240,
+        "e": 1798539060,
+        "t": "Law & Order: Special Victims Unit",
+        "c": "DRAMA",
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T8 E20 | ⏱ 47 mins | 🎭 Ação, Drama, Policial, Mistério, Séries, Crime Os detetives Stabler e Benson descobrem que o noivo de uma mulh..."
       },
       "next": [
         {
-          "s": 1798533600,
-          "e": 1798534260,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 11 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+          "s": 1798539060,
+          "e": 1798541940,
+          "t": "Major Crimes",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E18 | ⏱ 48 mins | 🎭 Drama, Policial, Comédia, Séries, Crime Philip Stroh retorna e quer um novo acordo com Rios em troca de sua co..."
         },
         {
-          "s": 1798534260,
-          "e": 1798534800,
-          "t": "Hollywood One on One",
-          "c": "ENTERTAINMENT",
-          "d": "🟡 Não recomendado para menores de 12 anos 📖 Episódio 39 | ⏱ 9 mins | 🎭 Entretenimento, Talk Show, Variedades, Entrevista Entrevistas com celebridades 📺 HD"
+          "s": 1798541940,
+          "e": 1798544640,
+          "t": "Major Crimes",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 12 anos 📖 T3 E19 | ⏱ 45 mins | 🎭 Drama, Policial, Comédia, Séries, Crime A equipe corre contra o tempo para deter um serial killer que tem como..."
         }
       ]
-    },
-    {
-      "channel": "UFC",
-      "key": "ufc",
-      "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
-      "now": {
-        "s": 1798524302,
-        "e": 1798534830,
-        "t": "UFC Reloaded: UFC 326 - Holloway x Oliveira 2",
-        "c": "DRAMA",
-        "d": "⏱ 175 mins | 🎭 Séries, Esporte Determinado a vingar uma derrota no início da carreira, Charles Oliveira encara Max Holloway pelo cinturão BMF"
-      },
-      "next": []
     },
     {
       "channel": "Universal Premiere",
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798530000,
-        "e": 1798533300,
-        "t": "The Assassin",
-        "c": "DRAMA",
-        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E4 | ⏱ 55 mins | 🎭 Policial, Esporte, Drama, Action & Adventure As notícias sobre a tragédia que Julie e Edward testemunharam na i..."
+        "s": 1798536000,
+        "e": 1798537500,
+        "t": "The Office",
+        "c": "COMEDY",
+        "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E15 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight chega a Tallahassee com sua equipe, disposto a impressionar o..."
       },
       "next": [
         {
-          "s": 1798533300,
-          "e": 1798534800,
-          "t": "Parks and Recreation",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T4 E10 | ⏱ 25 mins | 🎭 Sitcom, Esporte, Comédia, Entretenimento Leslie forma um grupo de cidadãos na esperança de conseguir algum tra..."
-        },
-        {
-          "s": 1798534800,
-          "e": 1798536000,
+          "s": 1798537500,
+          "e": 1798538700,
           "t": "The Office",
           "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E14 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight vai coordenar um projeto na sede da empresa em Tallahassee, e..."
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E16 | ⏱ 20 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight e Parker competem pelo cargo de vice-presidente; Jim recebe um..."
+        },
+        {
+          "s": 1798538700,
+          "e": 1798540200,
+          "t": "The Office",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T8 E17 | ⏱ 25 mins | 🎭 Comédia, Sitcom, Esporte, Entretenimento Dwight tenta impressionar Nellie com uma exagerada apresentação teatr..."
         }
       ]
     },
