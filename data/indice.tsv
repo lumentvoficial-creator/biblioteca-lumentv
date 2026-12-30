@@ -86,7 +86,7 @@ f	13opavilhaodamorte|2021	2021	4.4	Ação	https://image.tmdb.org/t/p/w600_and_h9
 f	13sentimentos|2024	2024	5.6	Comédia,Romance,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/dpZgJHBTG7GRr6BpmIhrKfq8BpP.jpg
 f	1408|2007	2007	6.8	Fantasia,Terror,Mistério	https://image.tmdb.org/t/p/w600_and_h900_bestv2/nBwGQFymu3EhnBnhNSN1GX7zsZL.jpg
 f	14cartasdeamor|2022	2022	6.0	Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JnnqQJdCoysMCumqfVKDQ0G7Yj.jpg
-f	14dias	0	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/uEZvNgiOPOO1S2vsnJ1mABr2SQj.jpg
+f	14dias|2019	2019	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/uEZvNgiOPOO1S2vsnJ1mABr2SQj.jpg
 f	15anosemsilencio|2023	2023	6.1	Drama,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/cLS2Jo2hEJjV2mkyzpYpR8EEAOY.jpg
 f	15cameras|2023	2023	5.4	Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/w2aD11rXlALjQLMbj9FZlGeS7Vg.jpg
 f	15h17tremparaparis|2018	2018	5.3	Biografia,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/bLfcN4pTbG78sxS4rQGciJCoNAb.jpg
@@ -249,7 +249,7 @@ f	7thunion|2021	2021	5.4	Drama,Esporte	https://image.tmdb.org/t/p/w600_and_h900_
 f	7veroes|2020	2020	5.0	Drama,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/rpGycmdDlqhCduDXPN2af6LbWKN.jpg
 f	80forbradyquatroamigaseumapaixao|2023	2023	5.9	Comédia,Drama,Esporte	https://image.tmdb.org/t/p/w600_and_h900_bestv2/sZBOc7sXmK618zujlxaiyLTq2e0.jpg
 f	81ademocraciaresiste|2024	2024	7.7	Documentário,História	https://image.tmdb.org/t/p/w600_and_h900_bestv2/spR7fNK7vzp8uhPakXsFHbF9uKf.jpg
-f	85southghettolegends	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/9R2Au4CbuzZC6GD2WeoNFc8V6zl.jpg
+f	85southghettolegends|2023	2023	3.9	Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/9R2Au4CbuzZC6GD2WeoNFc8V6zl.jpg
 f	88|2015	2015	4.9	Ação,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/fXJgvXGj1kkiLQd3qcntZFzIx2B.jpg
 f	8harrypottereasreliquiasdamorteparte2	0	0.0		https://image.tmdb.org/t/p/w500/yD3VosOVW8WxPUzBDpEdzfv5pGx.jpg
 f	8mileruadasilusoes|2002	2002	7.2	Drama,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/86CyysIw6WvboRPN8qrjCP0M0nS.jpg
@@ -726,7 +726,7 @@ f	adarkpath|2020	2020	2.7	Drama,Terror,Mistério	https://image.tmdb.org/t/p/w600
 f	adastrarumoasestrelas|2019	2019	6.5	Aventura,Drama,Mistério,Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/wigZBAmNrIhxp2FNGOROUAeHvdh.jpg
 f	adastra|2019	2019	6.5	Aventura,Drama,Mistério	https://image.tmdb.org/t/p/w500/wigZBAmNrIhxp2FNGOROUAeHvdh.jpg
 f	addictedtochange|2026	2026	5.4	Ação,Ficção Científica,Suspense,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Eewbbdv7MRsV87jlRWvwp1EFFE.jpg
-f	adeleonenightonly	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/A7tO3IHm02FqRvE4R78bDkYX1Al.jpg
+f	adeleonenightonly|2021	2021	8.0	Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/A7tO3IHm02FqRvE4R78bDkYX1Al.jpg
 f	adescobertaperfeita|2023	2023	5.3	Comédia,Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/xlN4vXWzvoZ2LCdhsyFv4zOZBY6.jpg
 f	adescoberta|2017	2017	6.2	Drama,Romance,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/trtIbNNY72gR1S8Ds2pPppdQ92y.jpg
 f	adesconhecida|2006	2006	7.4	Drama,Mistério,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/mvYE5zYJdmMyMAOSzNLN2L9ReyW.jpg
@@ -2293,7 +2293,7 @@ f	anonavidadelouisdrax|2016	2016	6.3	Drama,Mistério,Suspense	https://image.tmdb
 f	anonima|2021	2021	5.8	Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhFS8NlOe7yQ3sxFVEHKftCUHSq.jpg
 f	anonimo2|2025	2025	6.3	Ação,Comédia,Crime	https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ObRyIQHJAY2X575hLVgKsnNlar.jpg
 f	anonimo|2021	2021	7.3	Ação,Crime,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qvW0h99en3sE8p1KQYZfO34VhZh.jpg
-f	anonsensechristmaswithsabrinacarpenter	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/w6gBjvivsWwTbvz0bBAIxszOnWL.jpg
+f	anonsensechristmaswithsabrinacarpenter|2024	2024	6.4	Documentário,Comédia,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/w6gBjvivsWwTbvz0bBAIxszOnWL.jpg
 f	anon|2018	2018	6.1	Crime,Mistério,Ficção Científica,Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/xhBTO9n3fxy3HJt7WlR9h9vvVmk.jpg
 f	anora|2024	2024	7.4	Comédia,Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/xmFdNzbUiT5XmH6rbIVGYDQHGeo.jpg
 f	anos90|2018	2018	7.4	Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/gTKHNZT3ntvwN8Sy6DzbUzuTdpt.jpg
@@ -3340,7 +3340,7 @@ f	aultimajornadadepaulwr|2020	2020	5.1	Aventura,Drama,Ficção Científica	https
 f	aultimajornada|2017	2017	6.7	Drama,Guerra	https://image.tmdb.org/t/p/w600_and_h900_bestv2/8swZAUefTHzK8cCEpgLOXzBH7QE.jpg
 f	aultimalinhadedefesa|2020	2020	6.5	Ação,Drama,Guerra	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qESC7AdyfqMwYl1ZhQpp5d5iJiG.jpg
 f	aultimalojadeconsertos|2023	2023	7.4	Documentário,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzNuDQvgCEUEDTeH2x65ixHNIRk.jpg
-f	aultimamissao|2018	2018	5.2	Ação,Suspense,Aventura,Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/d6Dxr0Euzh8cGzkJ8h7unBX3A8l.jpg
+f	aultimamissao|2018	2018	5.2	Ação,Suspense,Comédia,Aventura,Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/d6Dxr0Euzh8cGzkJ8h7unBX3A8l.jpg
 f	aultimamusica|2010	2010	6.0	Drama,Música,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/nxIfYoPSpQmwhotMYZUVYfMbiYq.jpg
 f	aultimanoitedeborisgrushenko|1975	1975	7.6	Comédia,Guerra	https://image.tmdb.org/t/p/w600_and_h900_bestv2/bW8qPPsczIVm1yKHeddVrVEW8hd.jpg
 f	aultimanoiteempacerville|2022	2022	4.6	Terror,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/3M4m02AVz4gCil1e0I5Wiz8ETiK.jpg
@@ -3434,7 +3434,7 @@ f	avidadedavidgale|2003	2003	7.5	Crime,Drama,Mistério	https://image.tmdb.org/t/
 f	avidadepoisdevoce|2022	2022	5.7	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/o61RnIKtEaaMxqNhVbmPUQhqUAa.jpg
 f	avidadepois|2021	2021	7.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/vEK7CKSixZw1UlHaNbqXqXo8fX9.jpg
 f	avidadetogo|2022	2022	5.3	Crime,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/vmUNcjfQn3NqqA0wWz43F4xOLlQ.jpg
-f	avidadetovejansson	0	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Uvh3aVhf9uzGTQZw4js0DzH6WB.jpg
+f	avidadetovejansson|2020	2020	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Uvh3aVhf9uzGTQZw4js0DzH6WB.jpg
 f	avidadeumcampeao|2019	2019	7.6	Comédia,Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/34piO1tTRlLkd3nPUCPSVZpIVrB.jpg
 f	avidadiantedeseusolhos|2023	2023	4.9	Terror,Fantasia,Romance,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/djREwz46Ssm5LlMD9yN2ckvzVWU.jpg
 f	avidadolivreiroajfikry	0	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/ffPdKMxc2sAQDKXkDaO2EPifMuf.jpg
@@ -3955,7 +3955,7 @@ f	birdbox|2018	2018	6.6	Terror,Mistério,Ficção Científica	https://image.tmdb
 f	birdmanouainesperadavirtudedaignorancia|2014	2014	7.7	Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/7gwtDnEJ39QarOyzt9bSxEj3SkD.jpg
 f	birdsofpreyandthefantabulousemancipationofoneharleyquinn|2020	2020	6.0	Ação,Comédia,Crime	https://image.tmdb.org/t/p/w600_and_h900_bestv2/A50Ngq9lh9aCTGHC6kttrppHNoF.jpg
 f	birthdaywishes|2021	2021	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/adodWgk2sQ7qcZQjRA3ViD1yJM2.jpg
-f	birthdaywonderland	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/14AoCEjWNGgZ9Ay0AheBjsRpV93.jpg
+f	birthdaywonderland|2019	2019	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/14AoCEjWNGgZ9Ay0AheBjsRpV93.jpg
 f	birthrite|2025	2025	3.7	Terror,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/2AgUdbEEqaN9C9Lo7cIPnoevP3T.jpg
 f	bisavode18anosquerestaurouafamilia	0	0.0		https://cdn38246.radiogaucha.net:80/images/6000e9e8c9890c2e45d3995264c81550.jpg
 f	bitch|2017	2017	5.2	Comédia,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/dsFUHJgMVViUsRggDThtwRPmS9i.jpg
@@ -4031,7 +4031,7 @@ f	bluebayou|2021	2021	7.1	Crime,Drama	https://image.tmdb.org/t/p/w600_and_h900_b
 f	bluebox|2026	2026	5.1	Suspense,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMFk6ZhIsoetlSbTdB3nWEqdH06.jpg
 f	bluefilm|2025	2025	6.7	Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yqMtaRMPgntGcDtYySv7XfTsDB.jpg
 f	blueheron|2025	2025	7.1	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg
-f	blueisthewarmestcolor	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/crLXQRpDDEPcvrrANGgABRqw7wB.jpg
+f	blueisthewarmestcolor|2013	2013	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/crLXQRpDDEPcvrrANGgABRqw7wB.jpg
 f	bluelockofilmeepisodionagi|2024	2024	6.6	Animação,Drama,Esporte	https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqI1kanuRF6VHRunhbEUVHh8BKV.jpg
 f	bluemoon|2025	2025	6.8	Biografia,Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/nij3i5ziQdqfiK29gb4rX1bkmVy.jpg
 f	bluemountainstateaascensaodathadlandia|2016	2016	5.7	Comédia,Esporte	https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZz8AmDvFqUY4tBcD69ou3OfiWx.jpg
@@ -4161,7 +4161,7 @@ f	brancocomooamor	0	0.0		https://cdn38246.radiogaucha.net:80/images/76e3ac74994e
 f	brancoesangueazul	0	0.0	Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/4QpHPh42Kc7wOV6cow8rkHlaPW0.jpg
 f	brascubas|1985	1985	6.8	Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/b9X3lM3zmVrujoiVx3ERDB4ASwp.jpg
 f	brasilano2000|2000	2000	6.1	Drama,Ficção Científica,Música,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvKX7QjW99zeZSw54OQshSBITcJ.jpg
-f	brasilazul	0	0.0		https://image.tmdb.org/t/p/w500/jhqCxdztL9fDhETUJdWuBG4d2VL.jpg
+f	brasilazul|2022	2022	7.8	Documentário	https://image.tmdb.org/t/p/w500/jhqCxdztL9fDhETUJdWuBG4d2VL.jpg
 f	brasilia18|2006	2006	5.3	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/owdk8D70ytw6Q0mPJBM7MRnUYJU.jpg
 f	brasilianaomusicalnegroqueapresentouobrasilaomundo|2024	2024	7.0	Documentário	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pzlAfhUqKWSa0JvkQuPXsduyTDz.jpg
 f	brasilsa|2014	2014	6.7	Aventura	https://image.tmdb.org/t/p/w600_and_h900_bestv2/JjPSDYHMQxw4kR6fQcuSWF8EA5.jpg
@@ -4372,7 +4372,7 @@ f	calculomortal|2002	2002	6.2	Crime,Mistério,Suspense,Drama	https://image.tmdb.
 f	calibre9|2011	2011	4.2	Ação,Crime,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/fUaoRndWmWuaV900ec4MK8I0Mms.jpg
 f	california|1947	1947	6.1	Faroeste	https://image.tmdb.org/t/p/w600_and_h900_bestv2/nTonUzjWK6mhXYYrf5xsmSGccrS.jpg
 f	caligulaocortefinal|1979	1979	5.4	Drama,História	https://image.tmdb.org/t/p/w600_and_h900_bestv2/yadBGd39zQSBGBY6qjlPr5q1btI.jpg
-f	callinthecheapskates	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uuQI1LeEuCzR33iLqVKAmLpr2j.jpg
+f	callinthecheapskates|2021	2021	6.1	Documentário	https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uuQI1LeEuCzR33iLqVKAmLpr2j.jpg
 f	callmebyyourname|2017	2017	7.8	Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnf5Onsk236CdE5Lff93IX69gHf.jpg
 f	callmemother|2025	2025	6.8	Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMc1VvhyRdK9w43jaurzfxmnH4x.jpg
 f	calltodutyforadealcance|2016	2016	1.6	Ação,Drama,Terror,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCMHZpo9wsZ4tLakiXz6zRIlz6i.jpg
@@ -5931,7 +5931,7 @@ f	descendentesaascensaodecopas|2024	2024	4.7	Ação,Aventura,Família,Fantasia	h
 f	descendentesocasamentoreal	0	0.0	Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qzNIgQ4hjeNFln9DdLuJmNXVV9j.jpg
 f	descendentespaisdasmaravilhasmalvado|2026	2026	5.3	Ação,Aventura,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/2IdGPF5ALnkPbDBqxuzjdTuCOFC.jpg
 f	descendent|2025	2025	4.9	Drama,Terror,Mistério	https://image.tmdb.org/t/p/w600_and_h900_bestv2/Of1UCdomAu0mJY2SNHHGjhnvx9.jpg
-f	desce|2015	2015	0.0	Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pOb3V9j4pt546e93CLMYudp9uZq.jpg
+f	desce|2015	2015	6.3	Ação,Aventura,Comédia,Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pOb3V9j4pt546e93CLMYudp9uZq.jpg
 f	descidaaoinferno|2022	2022	5.3	Terror,Mistério	https://image.tmdb.org/t/p/w600_and_h900_bestv2/o9oIqWFKcZirEDzjj6Ie92G60j0.jpg
 f	descobrindoavida	0	0.0	Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/zO7RaaBEgMtVOUAI5TpcWKn4fEi.jpg
 f	descobrindonovosventos|2022	2022	4.8	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/vjq231E2zVe4wnzIdakembLdxW4.jpg
@@ -7878,7 +7878,7 @@ f	freaks|1932	1932	7.8	Drama,Terror	https://image.tmdb.org/t/p/w500/ujTGsie0k5JE
 f	freakynocorpodeumassassino|2020	2020	6.4	Comédia,Crime,Terror,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/asCCNF72JPwxEDVoKXZc6u8fzRa.jpg
 f	freakytales|2024	2024	6.2	Ação,Aventura,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lo5mfglsGeMYmAkSRXs9DATNJxk.jpg
 f	freaky|2020	2020	6.4	Comédia,Crime,Terror,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/asCCNF72JPwxEDVoKXZc6u8fzRa.jpg
-f	freamhacha|2024	2024	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfLylbmY0uxQm6Sh63j6bpb7XB3.jpg
+f	freamhacha|2024	2024	6.1	Drama,Fantasia,Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfLylbmY0uxQm6Sh63j6bpb7XB3.jpg
 f	freddyvsjason|2003	2003	5.8	Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qGtIS0hhiMjMBHOOnQcLzvr8OAM.jpg
 f	freediver|2024	2024	6.5	Documentário	https://image.tmdb.org/t/p/w600_and_h900_bestv2/emII3Y5V6ZlHQ0kgNXU97v5Z0ra.jpg
 f	freefireotiroteio|2016	2016	6.3	Ação,Comédia,Crime	https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmT4oPkXl8Z96YGY1dbMVnIUqhe.jpg
@@ -8157,7 +8157,7 @@ f	gisakueachavedotempo|2005	2005	5.6	Ação,Aventura,Animação,Drama	https://im
 f	givemeliberty|2019	2019	6.7	Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qpwafnNixYDlHJHnpQ2pUtTuzqC.jpg
 f	givenmoviehiiragimix	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/uOvHjRDuJrRAgmJkUPcmnvaEqew.jpg
 f	givenontheotherhand|2021	2021	7.9		https://image.tmdb.org/t/p/w600_and_h900_bestv2/u2udmZWJX7EJAsexMkrizbd19Vm.jpg
-f	gladiador2|2024	2024	0.0	Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/342bly9MqveL65TnEFzx8TTUxcL.jpg
+f	gladiador2|2024	2024	6.4	Aventura,Drama,Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/342bly9MqveL65TnEFzx8TTUxcL.jpg
 f	gladiadores|2012	2012	5.2	Aventura,Animação,Comédia,Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lwyBbGEku7KzjM7DzL3AX0ZOrJl.jpg
 f	gladiador|2000	2000	8.5	Ação,Aventura,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/4DUClyGA6OqjXv6yC0Imf6THGfp.jpg
 f	gladiatorodesafio|1992	1992	6.6	Ação,Drama,Esporte	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pOIga2ZpkQtEovK3iykAmRxaE2r.jpg
@@ -8619,7 +8619,7 @@ f	hitchconselheiroamoroso|2005	2005	6.6	Comédia,Romance	https://image.tmdb.org/
 f	hitlerguerranodeserto	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/zWPWKpXdzA3SWJ2Vahb0yterNz6.jpg
 f	hitmanagente47|2007	2007	6.2	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/haw5Uz30g5nUJfHlzpJIhMQQE7q.jpg
 f	hitmanassassino47|2007	2007	6.2	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/3LsQzd1CAHuZIYbePt1k84w2mE7.jpg
-f	hitorinoshitatheoutcast	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIFhMbxLbzO2UtZcxXMCSCSPUis.jpg
+f	hitorinoshitatheoutcast|1960	1960	6.8	Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIFhMbxLbzO2UtZcxXMCSCSPUis.jpg
 f	hitoterceirocaso	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg
 f	hitparadois|2026	2026	6.7	Comédia,Drama,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDsJmp32bCBhf6RH5rcnkpDPSIQ.jpg
 f	hitpig|2024	2024	5.2	Ação,Aventura,Animação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCIzCqlA95TNFLxWbMy06SuDBHR.jpg
@@ -8653,7 +8653,7 @@ f	homemdeferro2|2010	2010	6.9	Ação,Ficção Científica	https://image.tmdb.org
 f	homemdeferro3|2013	2013	7.1	Ação,Aventura	https://image.tmdb.org/t/p/w600_and_h900_bestv2/C7MZwRTjvEy7gkWcLJeBGZFE1w.jpg
 f	homemdeferroabatalhacontraezekielstane|2013	2013	5.2	Ação,Animação,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/3vgn4p1gZ8RLk7ti4pYXVhiEfiE.jpg
 f	homemdeferro|2008	2008	7.9	Ação,Aventura,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/mqN7RxojEiPoh3FTSTwOtwg7KAu.jpg
-f	homemdefe|2010	2010	0.0	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/dqlgOum1SYccUYN9wVM5bcu6Hk7.jpg
+f	homemdefe|2010	2010	6.9	Ação,Ficção Científica,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/dqlgOum1SYccUYN9wVM5bcu6Hk7.jpg
 f	homemformigaeavespaquantumania|2023	2023	6.0	Ação,Aventura,Comédia,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZDafbofrZn46MmDwJS8fCSCe6l.jpg
 f	homemformigaeavespa|2018	2018	6.9	Ação,Aventura,Comédia	https://image.tmdb.org/t/p/w500/qZDafbofrZn46MmDwJS8fCSCe6l.jpg
 f	homemformiga|2015	2015	7.2	Ação,Comédia,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lsiy4IcnbtChkayPMxLda2fq4xM.jpg
@@ -8733,7 +8733,7 @@ f	hotwheelsacceleracersavelocidadedosilencio|2005	2005	8.1	Ação,Animação,Fic
 f	hotwheelsacceleracerspontoderuptura|2005	2005	8.1	Ação,Animação,Ficção Científica,Família	https://image.tmdb.org/t/p/w600_and_h900_bestv2/e2kBSuA2nhHm8LV3ztK0bVKsXBi.jpg
 f	hotwheelsletsraceattackofthetrex|2026	2026	5.5	Animação,Família,Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/5cxMFe6TC9OhaiUQXlAxkCuUbpe.jpg
 f	houdiniohomemmiraculoso|1953	1953	6.8	Biografia,Drama,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Qz3v7IgaGrSmYfMGyPAPbEJvnV.jpg
-f	houroflead|2020	2020	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/blmzVfnGZLwNWXTkONLvuqdqAZR.jpg
+f	houroflead|2020	2020	5.7	Ação,Crime,Terror	https://image.tmdb.org/t/p/w600_and_h900_bestv2/blmzVfnGZLwNWXTkONLvuqdqAZR.jpg
 f	housekeepingforbeginners|2023	2023	6.9	Comédia,Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/fXg7Avh7eQzkeasMqwGiDxlQRqi.jpg
 f	hoveringblade|2024	2024	6.1	Crime,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/aVUdFI5E5cg9ruotTCto7nDBqgK.jpg
 f	howardsonsdeumgenio|2018	2018	7.5	Biografia,Documentário,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lvvkP7LzOaqugf4TpQ74gCnJTHN.jpg
@@ -8760,7 +8760,7 @@ f	hypnotic|2023	2023	5.5	Ação,Drama,Mistério	https://image.tmdb.org/t/p/w600_
 f	hysteria|2011	2011	6.7	Biografia,Comédia,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/ldXXYliUX865ScI2w1plo1vWFnX.jpg
 f	iammother|2019	2019	6.7	Drama,Mistério,Ficção Científica,Fantasia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg
 f	iamvengeanceretaliation|2020	2020	3.5	Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfXuic95vNLsoBEtjYGrmQ5AAPL.jpg
-f	iamwhatiam2|2024	2024	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/ziv1feLHah9qzrMno0btZyxJJfO.jpg
+f	iamwhatiam2|2024	2024	7.6	Animação,Ação,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/ziv1feLHah9qzrMno0btZyxJJfO.jpg
 f	icarlyareuniao	0	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/wBYshPx1yFMUiPoz4T3Ij9QsBW2.jpg
 f	icecoldocasojessicawongso|2023	2023	5.9	Crime,Documentário	https://image.tmdb.org/t/p/w600_and_h900_bestv2/duv6wtHMuN74HF7UuLjvUUrn8dB.jpg
 f	icefallsaquenogelo|2025	2025	5.2	Ação,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/p4JtLVvZQlzcEKMfzyVCvRBidQb.jpg
@@ -9342,8 +9342,8 @@ f	johnnykapahaladevoltaaohavai|2007	2007	5.5	Comédia,Drama,Família	https://ima
 f	johnnytodostemumamissaoespecial|2010	2010	6.4	Drama,Família	https://image.tmdb.org/t/p/w600_and_h900_bestv2/wSIXdHiGlQPdE1X8K25c1g73qOI.jpg
 f	johnwick1	0	0.0	Ação	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBcQGk1ygGM2wYmpypFrPp0YohN.jpg
 f	johnwick2|2017	2017	7.4	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/kRAHy9CQnNT16vTvtJtu9pRgjEG.jpg
-f	johnwick3	0	0.0	Ação	https://image.tmdb.org/t/p/w500/bE6XutmB6tcvzTHBx4JGJLlzouM.jpg
 f	johnwick3parabellum|2019	2019	7.4	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/bE6XutmB6tcvzTHBx4JGJLlzouM.jpg
+f	johnwick3|2019	2019	7.4	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w500/bE6XutmB6tcvzTHBx4JGJLlzouM.jpg
 f	johnwick4babayaga|2023	2023	7.6	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/rXTqhpkpj6E0YilQ49PK1SSqLhm.jpg
 f	johnwickchapter3parabellum|2019	2019	7.4	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w500/bE6XutmB6tcvzTHBx4JGJLlzouM.jpg
 f	johnwickdevoltaaojogo|2014	2014	7.5	Ação,Crime,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBcQGk1ygGM2wYmpypFrPp0YohN.jpg
@@ -10002,7 +10002,7 @@ f	localareanetwork|2025	2025	7.6	Drama	https://image.tmdb.org/t/p/w600_and_h900_
 f	loca|2020	2020	6.4	Drama,Comédia	https://image.tmdb.org/t/p/w600_and_h900_bestv2/z4mXpiVP4YImrDIYCyQDaeCRnXG.jpg
 f	lockeddown|2021	2021	5.3	Comédia,Crime,Romance	https://image.tmdb.org/t/p/w600_and_h900_bestv2/jQFj3thRxlA8LE7QlaaJ1utjh5K.jpg
 f	locke|2013	2013	7.1	Drama	https://image.tmdb.org/t/p/w600_and_h900_bestv2/tTREq5tTyYwmSLDRMhybJ82zXcX.jpg
-f	locomia|2024	2024	0.0		https://image.tmdb.org/t/p/w600_and_h900_bestv2/veNhSeNyJN1ZXXqtDYdPhoxE9DR.jpg
+f	locomia|2024	2024	6.0	Biografia,Drama,Música	https://image.tmdb.org/t/p/w600_and_h900_bestv2/veNhSeNyJN1ZXXqtDYdPhoxE9DR.jpg
 f	lodejamosaca|2026	2026	6.2	Comédia,Drama,Suspense	https://image.tmdb.org/t/p/w600_and_h900_bestv2/qt2rU1B9lSQlrCnioYG7kk2sE1P.jpg
 f	loganluckyrouboemfamilia|2017	2017	7.0	Ação,Comédia,Crime	https://image.tmdb.org/t/p/w600_and_h900_bestv2/jFF47VdTL8DydZaytF7mHftAitk.jpg
 f	logan|2017	2017	8.1	Ação,Drama,Ficção Científica	https://image.tmdb.org/t/p/w600_and_h900_bestv2/f0CtZbae9cXj8bkWdCHzUHx5lsR.jpg
