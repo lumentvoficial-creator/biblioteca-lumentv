@@ -1,249 +1,31 @@
 {
-  "updatedAt": 1798668930,
+  "updatedAt": 1798672256,
   "publicMetadataOnly": true,
   "liveNow": [
-    {
-      "eventId": "401879194",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "77'",
-      "startTime": "2026-12-30T20:15:00Z",
-      "homeTeam": {
-        "name": "Aston Villa",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-      },
-      "awayTeam": {
-        "name": "Liverpool",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Villa Park"
-    },
-    {
-      "eventId": "401879189",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "86'",
-      "startTime": "2026-12-30T20:15:00Z",
-      "homeTeam": {
-        "name": "Ipswich Town",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-      },
-      "awayTeam": {
-        "name": "Chelsea",
-        "score": "4",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Portman Road"
-    },
-    {
-      "eventId": "401885356",
-      "sport": "Futebol",
-      "league": "Liga Portugal",
-      "status": "IN_PROGRESS",
-      "clock": "84'",
-      "startTime": "2026-12-30T20:15:00Z",
-      "homeTeam": {
-        "name": "Estoril",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
-      },
-      "awayTeam": {
-        "name": "Alverca",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Estádio António Coimbra da Mota"
-    },
     {
       "eventId": "401893030",
       "sport": "Hóquei",
       "league": "NHL",
       "status": "IN_PROGRESS",
-      "clock": "15:17",
+      "clock": "0:00",
       "startTime": "2026-12-30T21:00:00Z",
       "homeTeam": {
         "name": "New York Islanders",
-        "score": "0",
+        "score": "2",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
       },
       "awayTeam": {
         "name": "Washington Capitals",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
       },
-      "broadcastInfo": "ESPN+ / MSGSN / MNMT",
+      "broadcastInfo": "ESPN+ / MSGSN",
       "suggestedChannels": [
         "ESPN+",
         "MSGSN",
-        "MNMT",
         "Disney+"
       ],
       "venue": "UBS Arena"
-    },
-    {
-      "eventId": "401878730",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "86'",
-      "startTime": "2026-12-30T19:30:00Z",
-      "homeTeam": {
-        "name": "Conventry City",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-      },
-      "awayTeam": {
-        "name": "Brentford",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Coventry Building Society Arena"
-    },
-    {
-      "eventId": "401879193",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "82'",
-      "startTime": "2026-12-30T19:30:00Z",
-      "homeTeam": {
-        "name": "Crystal Palace",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-      },
-      "awayTeam": {
-        "name": "AFC Bournemouth",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Selhurst Park"
-    },
-    {
-      "eventId": "401879191",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "88'",
-      "startTime": "2026-12-30T19:30:00Z",
-      "homeTeam": {
-        "name": "Fulham",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-      },
-      "awayTeam": {
-        "name": "Arsenal",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Craven Cottage"
-    },
-    {
-      "eventId": "401879188",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "87'",
-      "startTime": "2026-12-30T19:30:00Z",
-      "homeTeam": {
-        "name": "Manchester United",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
-      },
-      "awayTeam": {
-        "name": "Sunderland",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Old Trafford"
-    },
-    {
-      "eventId": "401879187",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "87'",
-      "startTime": "2026-12-30T19:30:00Z",
-      "homeTeam": {
-        "name": "Newcastle United",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-      },
-      "awayTeam": {
-        "name": "Nottingham Forest",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "St. James' Park"
     }
   ],
   "upcomingToday": [
@@ -277,35 +59,6 @@
       "venue": "Centro de Treinamento Lanna Drumond"
     },
     {
-      "eventId": "401943427",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T19:00:00Z",
-      "homeTeam": {
-        "name": "Sampaio Corrêa",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4873.png"
-      },
-      "awayTeam": {
-        "name": "Maranhao",
-        "score": "0",
-        "logo": ""
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estádio Nhozinho Santos"
-    },
-    {
       "eventId": "401943401",
       "sport": "Futebol",
       "league": "2026 Club Friendly",
@@ -333,62 +86,6 @@
         "OneFootball"
       ],
       "venue": "Estádio Parque do Sabiá"
-    },
-    {
-      "eventId": "401946426",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T20:00:00Z",
-      "homeTeam": {
-        "name": "Anápolis",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png"
-      },
-      "awayTeam": {
-        "name": "Ceilândia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6219.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ]
-    },
-    {
-      "eventId": "401950493",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T20:00:00Z",
-      "homeTeam": {
-        "name": "Goiás",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3395.png"
-      },
-      "awayTeam": {
-        "name": "Aparecidense",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18188.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ]
     },
     {
       "eventId": "401943426",
@@ -535,35 +232,6 @@
       "venue": "Fumeirão"
     },
     {
-      "eventId": "401943402",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T23:00:00Z",
-      "homeTeam": {
-        "name": "Treze",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png"
-      },
-      "awayTeam": {
-        "name": "Palmeira",
-        "score": "0",
-        "logo": ""
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estádio Governador Ernani Sátyro"
-    },
-    {
       "eventId": "401910220",
       "sport": "Basquete",
       "league": "NBA",
@@ -617,6 +285,34 @@
         "Disney+"
       ],
       "venue": "Amerant Bank Arena"
+    },
+    {
+      "eventId": "401946426",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2026-12-31T00:00:00Z",
+      "homeTeam": {
+        "name": "Anápolis",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png"
+      },
+      "awayTeam": {
+        "name": "Ceilândia",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6219.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ]
     },
     {
       "eventId": "401910221",
@@ -1687,6 +1383,135 @@
   ],
   "recentResults": [
     {
+      "eventId": "401943402",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T23:00:00Z",
+      "homeTeam": {
+        "name": "Treze",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png"
+      },
+      "awayTeam": {
+        "name": "Palmeira",
+        "score": "0",
+        "logo": ""
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estádio Governador Ernani Sátyro"
+    },
+    {
+      "eventId": "401879194",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T20:15:00Z",
+      "homeTeam": {
+        "name": "Aston Villa",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "awayTeam": {
+        "name": "Liverpool",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Villa Park"
+    },
+    {
+      "eventId": "401879189",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T20:15:00Z",
+      "homeTeam": {
+        "name": "Ipswich Town",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "awayTeam": {
+        "name": "Chelsea",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Portman Road"
+    },
+    {
+      "eventId": "401885356",
+      "sport": "Futebol",
+      "league": "Liga Portugal",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T20:15:00Z",
+      "homeTeam": {
+        "name": "Estoril",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+      },
+      "awayTeam": {
+        "name": "Alverca",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Estádio António Coimbra da Mota"
+    },
+    {
+      "eventId": "401950493",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T20:00:00Z",
+      "homeTeam": {
+        "name": "Goiás",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3395.png"
+      },
+      "awayTeam": {
+        "name": "Aparecidense",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18188.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ]
+    },
+    {
       "eventId": "401943326",
       "sport": "Futebol",
       "league": "2026 Club Friendly",
@@ -1834,6 +1659,35 @@
         "Disney+"
       ],
       "venue": "St. James' Park"
+    },
+    {
+      "eventId": "401943427",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T19:00:00Z",
+      "homeTeam": {
+        "name": "Sampaio Corrêa",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4873.png"
+      },
+      "awayTeam": {
+        "name": "Maranhao",
+        "score": "0",
+        "logo": ""
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estádio Nhozinho Santos"
     },
     {
       "eventId": "401943325",
@@ -2345,22 +2199,22 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798668000,
-        "e": 1798671600,
-        "t": "Destaques do WST World Snooker Tour"
+        "s": 1798671600,
+        "e": 1798675200,
+        "t": "Supermotor",
+        "c": "Esportivo",
+        "d": "O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores."
       },
       "next": [
-        {
-          "s": 1798671600,
-          "e": 1798675200,
-          "t": "Supermotor",
-          "c": "Esportivo",
-          "d": "O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores."
-        },
         {
           "s": 1798675200,
           "e": 1798677900,
           "t": "Mundo PBR"
+        },
+        {
+          "s": 1798677900,
+          "e": 1798686000,
+          "t": "VT"
         }
       ]
     },
@@ -2419,23 +2273,23 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798666200,
-        "e": 1798671600,
-        "t": "Equipe F - Ao Vivo",
-        "d": "Futebol é com a gente. Somos autoridades no assunto. EQUIPE F traz a marca que chancela o olhar ESPN para o futebol. O fã de esporte está escalado para o time."
+        "s": 1798671600,
+        "e": 1798675200,
+        "t": "Sportscenter - Ao Vivo",
+        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
-        {
-          "s": 1798671600,
-          "e": 1798675200,
-          "t": "Sportscenter - Ao Vivo",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
         {
           "s": 1798675200,
           "e": 1798682400,
           "t": "VT - Aston Villa x Liverpool",
           "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
+        },
+        {
+          "s": 1798682400,
+          "e": 1798686000,
+          "t": "Sportscenter",
+          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
         }
       ]
     },
@@ -2494,23 +2348,19 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798668900,
-        "e": 1798670700,
-        "t": "Show da Rodada da EFL",
-        "c": "Esportivo",
-        "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
+        "s": 1798671600,
+        "e": 1798675200,
+        "t": "Yaras, as Guerreiras do Brasil"
       },
       "next": [
         {
-          "s": 1798670700,
-          "e": 1798671600,
-          "t": "Momento ESPN",
-          "c": "Esportivo",
-          "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
+          "s": 1798675200,
+          "e": 1798678800,
+          "t": "Yaras, as Guerreiras do Brasil"
         },
         {
-          "s": 1798671600,
-          "e": 1798675200,
+          "s": 1798678800,
+          "e": 1798682400,
           "t": "Yaras, as Guerreiras do Brasil"
         }
       ]
@@ -2520,23 +2370,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798660800,
-        "e": 1798669800,
-        "t": "VT - NBA: Cleveland Cavaliers x Boston Celtics",
-        "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        "s": 1798669800,
+        "e": 1798673400,
+        "t": "VT - NASCAR Brasil: Etapa de Velocitta",
+        "d": "Sinopse não disponível."
       },
       "next": [
-        {
-          "s": 1798669800,
-          "e": 1798673400,
-          "t": "VT - NASCAR Brasil: Etapa de Velocitta",
-          "d": "Sinopse não disponível."
-        },
         {
           "s": 1798673400,
           "e": 1798680600,
           "t": "VT - Maritimo x Braga",
           "d": "Maritimo e Braga jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
+        },
+        {
+          "s": 1798680600,
+          "e": 1798687800,
+          "t": "VT - Benfica x Sporting",
+          "d": "Benfica e Sporting jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
         }
       ]
     },
@@ -2654,23 +2504,23 @@
       "key": "premiere3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere3.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
+        "s": 1798671600,
+        "e": 1798678800,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798671600,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798686000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798678800,
-          "e": 1798686000,
+          "s": 1798686000,
+          "e": 1798693200,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2682,23 +2532,23 @@
       "key": "premiere4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere4.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
+        "s": 1798671600,
+        "e": 1798678800,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798671600,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798686000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798678800,
-          "e": 1798686000,
+          "s": 1798686000,
+          "e": 1798693200,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2710,23 +2560,23 @@
       "key": "premiere5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere5.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
+        "s": 1798671600,
+        "e": 1798678800,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798671600,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798686000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798678800,
-          "e": 1798686000,
+          "s": 1798686000,
+          "e": 1798693200,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2738,23 +2588,23 @@
       "key": "premiere6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere6.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
+        "s": 1798671600,
+        "e": 1798678800,
         "t": "Com o PREMIERE dá jogo!",
         "c": "Diversos",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798671600,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798686000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798678800,
-          "e": 1798686000,
+          "s": 1798686000,
+          "e": 1798693200,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2766,21 +2616,23 @@
       "key": "premiere7",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere7.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
-        "t": "Com o PREMIERE dá jogo!"
+        "s": 1798671600,
+        "e": 1798678800,
+        "t": "Com o PREMIERE dá jogo!",
+        "c": "Diversos",
+        "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798671600,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798686000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798678800,
-          "e": 1798686000,
+          "s": 1798686000,
+          "e": 1798693200,
           "t": "Com o PREMIERE dá jogo!",
           "c": "Diversos",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2818,20 +2670,20 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798668000,
-        "e": 1798669800,
-        "t": "VT"
+        "s": 1798671600,
+        "e": 1798675200,
+        "t": "Giro Da Rodada"
       },
       "next": [
         {
-          "s": 1798669800,
-          "e": 1798671600,
+          "s": 1798675200,
+          "e": 1798677000,
           "t": "VT"
         },
         {
-          "s": 1798671600,
-          "e": 1798675200,
-          "t": "Giro Da Rodada"
+          "s": 1798677000,
+          "e": 1798678800,
+          "t": "VT"
         }
       ]
     },
@@ -2840,24 +2692,24 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798662900,
-        "e": 1798669800,
-        "t": "A Múmia: Tumba Do Imperador Dragão",
-        "c": "Aventura",
-        "d": "Rick O'Connel e sua família vão à China. Lá eles têm a dura tarefa de combater o cruel imperador dragão, que lidera um exército de mortos-vivos que buscam destruição."
+        "s": 1798669800,
+        "e": 1798676400,
+        "t": "Território do Crime"
       },
       "next": [
-        {
-          "s": 1798669800,
-          "e": 1798676400,
-          "t": "Território do Crime"
-        },
         {
           "s": 1798676400,
           "e": 1798682400,
           "t": "Viagem ao Centro da Terra",
           "c": "Aventura",
           "d": "Durante uma viagem à Islândia, o cientista Trevor tenta encontrar seu irmão desaparecido e descobre um fantástico e ao mesmo tempo perigoso mundo perdido no centro da Terra."
+        },
+        {
+          "s": 1798682400,
+          "e": 1798688520,
+          "t": "Viagem 2: A Ilha Misteriosa",
+          "c": "Aventura",
+          "d": "Sean recebe um código e seu padrasto o ajuda a decifrar a mensagem. Descobrem que seu avô encontrou uma misteriosa ilha no Pacífico. Sean e seu padrasto decidem viajar até lá, s..."
         }
       ]
     },
@@ -2866,20 +2718,20 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798671600,
-        "t": "Tá na Área"
+        "s": 1798671600,
+        "e": 1798677000,
+        "t": "O Bahia é o Mundo: a Era Grupo City"
       },
       "next": [
-        {
-          "s": 1798671600,
-          "e": 1798677000,
-          "t": "O Bahia é o Mundo: a Era Grupo City"
-        },
         {
           "s": 1798677000,
           "e": 1798680600,
           "t": "Troca de Passes"
+        },
+        {
+          "s": 1798680600,
+          "e": 1798682400,
+          "t": "Anatomia da Queda"
         }
       ]
     },
@@ -2888,19 +2740,19 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798661100,
-        "e": 1798669500,
-        "t": "VT"
+        "s": 1798669500,
+        "e": 1798672800,
+        "t": "As Bicampeãs"
       },
       "next": [
         {
-          "s": 1798669500,
-          "e": 1798672800,
-          "t": "As Bicampeãs"
-        },
-        {
           "s": 1798672800,
           "e": 1798676100,
+          "t": "SLS"
+        },
+        {
+          "s": 1798676100,
+          "e": 1798680300,
           "t": "SLS"
         }
       ]
@@ -2910,19 +2762,19 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798662900,
-        "e": 1798669500,
+        "s": 1798669500,
+        "e": 1798677000,
         "t": "Fórmula 1"
       },
       "next": [
         {
-          "s": 1798669500,
-          "e": 1798677000,
+          "s": 1798677000,
+          "e": 1798684500,
           "t": "Fórmula 1"
         },
         {
-          "s": 1798677000,
-          "e": 1798684500,
+          "s": 1798684500,
+          "e": 1798693200,
           "t": "Fórmula 1"
         }
       ]
@@ -2945,22 +2797,26 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798664880,
-        "e": 1798672680,
-        "t": "Hebe"
+        "s": 1798670220,
+        "e": 1798676400,
+        "t": "Jurassic Park III",
+        "c": "DRAMA",
+        "d": "🟡 Não recomendado para menores de 12 anos ⏱ 103 mins | 🎭 Ação, Aventura, Suspense, Filme, Ficção científica Após ser convencido por um rico empresário a realizar uma excursão aé..."
       },
       "next": [
         {
-          "s": 1798672680,
-          "e": 1798678440,
-          "t": "Shrek Terceiro"
+          "s": 1798676400,
+          "e": 1798684200,
+          "t": "Jurassic World - O Mundo dos Dinossauros",
+          "c": "DRAMA",
+          "d": "🟡 Não recomendado para menores de 12 anos ⏱ 130 mins | 🎭 Ação, Aventura, Suspense, Animação, Filme, Ficção científica O Parque dos Dinossauros está aberto para visitação, e o pú..."
         },
         {
-          "s": 1798678440,
-          "e": 1798684140,
-          "t": "Shrek Para Sempre",
-          "c": "Animação",
-          "d": "Shrek faz um pacto com Rumpelstiltskin para sentir-se como um ogro de verdade novamente, mas ele é enganado e enviado para uma terra onde Rumpelstiltskin é rei, ogros são caçado..."
+          "s": 1798684200,
+          "e": 1798685640,
+          "t": "Todo Mundo Odeia o Chris",
+          "c": "COMEDY",
+          "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E18 | ⏱ 24 mins | 🎭 Comédia, DRAMA, Entretenimento Doc se recusa a dar um aumento de salário para Chris, que sai à procura de um n..."
         }
       ]
     },
@@ -2969,26 +2825,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798666080,
-        "e": 1798668960,
-        "t": "Amor Sem Fim",
+        "s": 1798671840,
+        "e": 1798674780,
+        "t": "Iludida",
         "c": "Drama",
-        "d": "Leyla recebe um aviso de Nihan sobre o que Emir é capaz de fazer, e Önder quer ajudá-la, mas ela não quer vê-lo nunca mais. Enquanto isso, um carteiro suspeito visita a empresa..."
+        "d": "Volkan visita Ali na casa de Asya. Gönül faz uma proposta a Bahar. Turgay, Ali e Asya tomam café da manhã juntos. Volkan convida Mert para almoçar com um possível cliente. Selçu..."
       },
       "next": [
         {
-          "s": 1798668960,
-          "e": 1798671840,
-          "t": "Meu Lar, Meu Destino",
-          "c": "Drama",
-          "d": "Ekrem quer que Mehdi esqueça o que viu e Emine conhece o verdadeiro Faruk. O orfanato precisa falar com Zeynep sobre Matchstick."
-        },
-        {
-          "s": 1798671840,
-          "e": 1798674780,
+          "s": 1798674780,
+          "e": 1798677720,
           "t": "Iludida",
           "c": "Drama",
-          "d": "Volkan visita Ali na casa de Asya. Gönül faz uma proposta a Bahar. Turgay, Ali e Asya tomam café da manhã juntos. Volkan convida Mert para almoçar com um possível cliente. Selçu..."
+          "d": "Asya recebe flores artificiais no seu escritório. Volkan faz uma proposta condicional a Hakan, o diretor do hospital. Asya recebe uma mensagem diferente. Derya tem que tomar uma..."
+        },
+        {
+          "s": 1798677720,
+          "e": 1798680600,
+          "t": "Um Milagre",
+          "c": "Drama",
+          "d": "Enquanto Nazli tenta deixar seu erro para trás, Tanju tentará fazer com que ela pague por isso. É por isso que Adil recebe a visita do Ministério da Saúde."
         }
       ]
     },
@@ -2997,22 +2853,22 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798668480,
-        "e": 1798670220,
-        "t": "Body By Beth"
+        "s": 1798671780,
+        "e": 1798672320,
+        "t": "Buzum",
+        "c": "Ficção",
+        "d": "Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto music..."
       },
       "next": [
         {
-          "s": 1798670220,
-          "e": 1798671780,
-          "t": "Body By Beth"
+          "s": 1798672320,
+          "e": 1798673760,
+          "t": "Matches"
         },
         {
-          "s": 1798671780,
-          "e": 1798672320,
-          "t": "Buzum",
-          "c": "Ficção",
-          "d": "Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto music..."
+          "s": 1798673760,
+          "e": 1798675260,
+          "t": "Matches"
         }
       ]
     },
@@ -3049,26 +2905,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798665900,
-        "e": 1798669800,
-        "t": "A Very Royal Scandal",
+        "s": 1798669800,
+        "e": 1798672500,
+        "t": "Hotel Costiera",
         "c": "DRAMA",
-        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 65 mins | 🎭 Drama, Esporte, Documentário O príncipe Andrew tenta declarar sua inocência ao se ver no centro de um escândalo..."
+        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O bilionário Aaron Tarsky desaparece enquanto pescava no mar com sua j..."
       },
       "next": [
-        {
-          "s": 1798669800,
-          "e": 1798672500,
-          "t": "Hotel Costiera",
-          "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O bilionário Aaron Tarsky desaparece enquanto pescava no mar com sua j..."
-        },
         {
           "s": 1798672500,
           "e": 1798675200,
           "t": "Hotel Costiera",
           "c": "DRAMA",
           "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E2 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma idosa judia morre enquanto se hospeda na Villa Costiera e seu filh..."
+        },
+        {
+          "s": 1798675200,
+          "e": 1798677900,
+          "t": "Hotel Costiera",
+          "c": "DRAMA",
+          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma mulher do passado de Daniel aparece precisando de sua ajuda. É Apr..."
         }
       ]
     },
