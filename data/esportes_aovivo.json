@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798651229,
+  "updatedAt": 1798654392,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -1506,6 +1506,30 @@
         "CazéTV"
       ],
       "venue": "Olimpico"
+    },
+    {
+      "eventId": "401882748",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "Real Sociedad",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "awayTeam": {
+        "name": "Osasuna",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Reale Arena"
     }
   ],
   "recentResults": [
@@ -2161,24 +2185,22 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798645500,
-        "e": 1798653600,
-        "t": "Programação Band Sports",
-        "c": "Diversos",
-        "d": "Sinopse não disponível."
+        "s": 1798653600,
+        "e": 1798657200,
+        "t": "Donos da Bola: Neymar"
       },
       "next": [
-        {
-          "s": 1798653600,
-          "e": 1798657200,
-          "t": "Donos da Bola: Neymar"
-        },
         {
           "s": 1798657200,
           "e": 1798658100,
           "t": "Vila Bandsports",
           "c": "Esportivo",
           "d": "Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os..."
+        },
+        {
+          "s": 1798658100,
+          "e": 1798660800,
+          "t": "Mundo PBR"
         }
       ]
     },
@@ -2215,20 +2237,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798645500,
-        "e": 1798652400,
-        "t": "Finais"
+        "s": 1798652400,
+        "e": 1798658400,
+        "t": "Power Slap 28"
       },
       "next": [
-        {
-          "s": 1798652400,
-          "e": 1798658400,
-          "t": "Power Slap 28"
-        },
         {
           "s": 1798658400,
           "e": 1798662900,
           "t": "Mundo Da Luta"
+        },
+        {
+          "s": 1798662900,
+          "e": 1798673100,
+          "t": "Glory 110"
         }
       ]
     },
@@ -2237,23 +2259,23 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798646400,
-        "e": 1798653600,
-        "t": "F Show - Ao Vivo",
-        "d": "Um verdadeiro show sobre futebol. Aqui cabe de tudo. Jornalismo, opinião e entretenimento em um tom acalorado, de certa maneira indignado, apimentado, humor inteligente e aquele..."
+        "s": 1798653600,
+        "e": 1798658400,
+        "t": "Mundo F - Ao Vivo",
+        "d": "Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem."
       },
       "next": [
-        {
-          "s": 1798653600,
-          "e": 1798658400,
-          "t": "Mundo F - Ao Vivo",
-          "d": "Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem."
-        },
         {
           "s": 1798658400,
           "e": 1798666200,
           "t": "Fulham x Arsenal - Ao Vivo",
           "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
+        },
+        {
+          "s": 1798666200,
+          "e": 1798671600,
+          "t": "Equipe F - Ao Vivo",
+          "d": "Futebol é com a gente. Somos autoridades no assunto. EQUIPE F traz a marca que chancela o olhar ESPN para o futebol. O fã de esporte está escalado para o time."
         }
       ]
     },
@@ -2262,23 +2284,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798648200,
-        "e": 1798651800,
-        "t": "Sportscenter",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798651800,
+        "e": 1798658400,
+        "t": "VT - NBB: Pinheiros x Franca",
+        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
       },
       "next": [
-        {
-          "s": 1798651800,
-          "e": 1798658400,
-          "t": "VT - NBB: Pinheiros x Franca",
-          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
-        },
         {
           "s": 1798658400,
           "e": 1798666200,
           "t": "Manchester United x Sunderland - Ao Vivo",
           "d": "Manchester United e Sunderland jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Old Trafford, em Old Trafford, Inglaterra."
+        },
+        {
+          "s": 1798666200,
+          "e": 1798667100,
+          "t": "Momento CBTênis",
+          "d": "Sinopse não disponível."
         }
       ]
     },
@@ -2287,21 +2309,21 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798648200,
-        "e": 1798651800,
+        "s": 1798651800,
+        "e": 1798660800,
         "t": "Louisville x Auburn - Ao Vivo",
         "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
         {
-          "s": 1798651800,
-          "e": 1798660800,
-          "t": "Louisville x Auburn - Ao Vivo",
+          "s": 1798660800,
+          "e": 1798664400,
+          "t": "Penn State x Kentucky - Ao Vivo",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         },
         {
-          "s": 1798660800,
-          "e": 1798664400,
+          "s": 1798664400,
+          "e": 1798673400,
           "t": "Penn State x Kentucky - Ao Vivo",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
@@ -2361,23 +2383,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798644600,
-        "e": 1798651800,
-        "t": "O.J.: Made in America",
-        "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
+        "s": 1798651800,
+        "e": 1798659000,
+        "t": "VT - Wrexham x Blackburn Rovers",
+        "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
       },
       "next": [
-        {
-          "s": 1798651800,
-          "e": 1798659000,
-          "t": "VT - Wrexham x Blackburn Rovers",
-          "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
-        },
         {
           "s": 1798659000,
           "e": 1798668000,
           "t": "VT - NBA: Minnesota Timberwolves x Denver Nuggets",
           "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        },
+        {
+          "s": 1798668000,
+          "e": 1798675200,
+          "t": "VT - NBB: Pinheiros x Franca",
+          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
         }
       ]
     },
@@ -2386,26 +2408,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798646700,
-        "e": 1798651860,
+        "s": 1798651860,
+        "e": 1798657080,
         "t": "Mirassol x Flamengo - Campeonato Brasileiro",
         "c": "SPORTS",
-        "d": "⏱ 86 mins | 🎭 Futebol, Esporte Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+        "d": "⏱ 87 mins | 🎭 Futebol, Esporte Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
       },
       "next": [
-        {
-          "s": 1798651860,
-          "e": 1798657080,
-          "t": "Mirassol x Flamengo - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 87 mins | 🎭 Futebol, Esporte Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
-        },
         {
           "s": 1798657080,
           "e": 1798664160,
           "t": "Final: Palmeiras x Estudiantes - Copa Libertadores da América",
           "c": "SPORTS",
           "d": "⏱ 118 mins | 🎭 Futebol, Esporte Todas as emoções da principal competição de futebol masculino disputada entre clubes da América do Sul, e que garante ao campeão vaga no Mundial..."
+        },
+        {
+          "s": 1798664160,
+          "e": 1798670880,
+          "t": "Las Vegas Raiders x Tennessee Titans - NFL",
+          "c": "SPORTS",
+          "d": "🟢 Livre para todos os públicos ⏱ 112 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
         }
       ]
     },
@@ -2416,16 +2438,16 @@
       "now": null,
       "next": [
         {
-          "s": 1798651920,
-          "e": 1798653600,
-          "t": "Mirassol x Flamengo - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 28 mins | 🎭 Futebol, Esporte Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
-        },
-        {
           "s": 1798664400,
           "e": 1798666200,
           "t": "Fluminense x Remo - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        },
+        {
+          "s": 1798666200,
+          "e": 1798668000,
+          "t": "Santos x Mirassol - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -2628,20 +2650,20 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798650000,
-        "e": 1798651800,
-        "t": "VT"
+        "s": 1798653600,
+        "e": 1798657200,
+        "t": "Giro Da Rodada"
       },
       "next": [
         {
-          "s": 1798651800,
-          "e": 1798653600,
+          "s": 1798657200,
+          "e": 1798659000,
           "t": "VT"
         },
         {
-          "s": 1798653600,
-          "e": 1798657200,
-          "t": "Giro Da Rodada"
+          "s": 1798659000,
+          "e": 1798660800,
+          "t": "VT"
         }
       ]
     },
@@ -2702,20 +2724,20 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798646400,
-        "e": 1798654200,
+        "s": 1798654200,
+        "e": 1798661100,
         "t": "VT"
       },
       "next": [
         {
-          "s": 1798654200,
-          "e": 1798661100,
-          "t": "VT"
-        },
-        {
           "s": 1798661100,
           "e": 1798669500,
           "t": "VT"
+        },
+        {
+          "s": 1798669500,
+          "e": 1798672800,
+          "t": "As Bicampeãs"
         }
       ]
     },
@@ -2785,26 +2807,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798648680,
-        "e": 1798651620,
+        "s": 1798651620,
+        "e": 1798654560,
         "t": "Iludida",
         "c": "Drama",
-        "d": "Selçuk se encontra com uma velha amiga. Ali tem problemas com seus colegas de classe. Gönül liga pessoalmente para Bahar para convidá-la. Asya abre seu coração para Turgay. Volk..."
+        "d": "Volkan faz um discurso na festa. Nil recebe uma mensagem importante sobre a festa. Asya tenta compreender Ali relembrando o passado."
       },
       "next": [
-        {
-          "s": 1798651620,
-          "e": 1798654560,
-          "t": "Iludida",
-          "c": "Drama",
-          "d": "Volkan faz um discurso na festa. Nil recebe uma mensagem importante sobre a festa. Asya tenta compreender Ali relembrando o passado."
-        },
         {
           "s": 1798654560,
           "e": 1798657440,
           "t": "Será Isso Amor?",
           "c": "Drama",
           "d": "Eda organiza um jantar para Serkan e Selin no aniversário dele, para ver se tem algo acontecendo entre eles. Ceren e Piril brigam por Engin. Serkan e Eda vão para Sile a negócios."
+        },
+        {
+          "s": 1798657440,
+          "e": 1798660320,
+          "t": "Será Isso Amor?",
+          "c": "Drama",
+          "d": "Serkan convida a equipe, incluindo Eda, à sua casa. Melek decide contar para Eda que ela está saindo com o rival de Serkan, Kaan. Kaan põe seu plano em prática e Serkan culpa Eda."
         }
       ]
     },
@@ -2813,24 +2835,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798650780,
-        "e": 1798653660,
-        "t": "Law & Order SVU"
+        "s": 1798653660,
+        "e": 1798656420,
+        "t": "Law & Order SVU",
+        "c": "Policial",
+        "d": "Stabler e Benson suspeitam de um carismático pastor em um caso de homicídio. A mulher do religioso acaba indicando um outro suspeito aos detetives."
       },
       "next": [
-        {
-          "s": 1798653660,
-          "e": 1798656420,
-          "t": "Law & Order SVU",
-          "c": "Policial",
-          "d": "Stabler e Benson suspeitam de um carismático pastor em um caso de homicídio. A mulher do religioso acaba indicando um outro suspeito aos detetives."
-        },
         {
           "s": 1798656420,
           "e": 1798659180,
           "t": "Law & Order SVU",
           "c": "Policial",
           "d": "Darius Parker continua a causar problemas a Tutola quando ele volta a encarar um julgamento por assassinato e contrata um ex-policial como seu advogado."
+        },
+        {
+          "s": 1798659180,
+          "e": 1798662240,
+          "t": "Cold Case",
+          "c": "Policial",
+          "d": "A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os \"Cold Cases\", os casos de crimes antigos que nunca fo..."
         }
       ]
     },
@@ -2839,26 +2863,26 @@
       "key": "ufc",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
       "now": {
-        "s": 1798638653,
-        "e": 1798651326,
-        "t": "PFN6: Adesanya x Pyfer",
+        "s": 1798653387,
+        "e": 1798655254,
+        "t": "Edgar x Oliveira",
         "c": "DRAMA",
-        "d": "⏱ 211 mins | 🎭 Esporte, Séries O PFN6: Adesanya x Pyfer que aconteceu no dia 28 de Março de 2026"
+        "d": "⏱ 31 mins | 🎭 Esporte, Séries O UFC Main Event relembra a luta entre Frankie Edgar e Charles Oliveira"
       },
       "next": [
         {
-          "s": 1798651326,
-          "e": 1798653387,
-          "t": "Long Story Short",
+          "s": 1798655254,
+          "e": 1798658850,
+          "t": "Adesanya x Pereira",
           "c": "DRAMA",
-          "d": "⏱ 34 mins | 🎭 Esporte, Séries Multicampeã e lenda do jiu-jítsu, Mackenzie Dern construiu seu próprio nome até chegar ao cinturão do UFC"
+          "d": "⏱ 60 mins | 🎭 Esporte, Séries No UFC 281, Israel Adesanya, coloca seu título em jogo contra seu antigo rival, Alex Pereira"
         },
         {
-          "s": 1798653387,
-          "e": 1798655254,
-          "t": "Edgar x Oliveira",
-          "c": "DRAMA",
-          "d": "⏱ 31 mins | 🎭 Esporte, Séries O UFC Main Event relembra a luta entre Frankie Edgar e Charles Oliveira"
+          "s": 1798658850,
+          "e": 1798661267,
+          "t": "Conexão UFC Freedom 250: Especial Casa Branca",
+          "c": "SPORTS",
+          "d": "⏱ 40 mins | 🎭 Esporte, Luta Ruffy relembra o golpe perfeito; Josh Hokit e sua personalidade; Alex Poatan reconquista o título e mais 📺 HD"
         }
       ]
     },
@@ -2867,26 +2891,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798649700,
-        "e": 1798652400,
+        "s": 1798652400,
+        "e": 1798655100,
         "t": "House",
         "c": "DRAMA",
-        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E16 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte Uma garota de dez anos com obesidade mórbida tem um ataque cardíaco e sua mãe..."
+        "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E17 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte O senador Tom Wright, candidato à presidência, adoece durante a campanha. Hou..."
       },
       "next": [
-        {
-          "s": 1798652400,
-          "e": 1798655100,
-          "t": "House",
-          "c": "DRAMA",
-          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E17 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte O senador Tom Wright, candidato à presidência, adoece durante a campanha. Hou..."
-        },
         {
           "s": 1798655100,
           "e": 1798657800,
           "t": "House",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E18 | ⏱ 45 mins | 🎭 Outros, Drama, Mistério, Esporte Enquanto enfrenta a ameaça de demissão e a pressão de Vogler, House luta para..."
+        },
+        {
+          "s": 1798657800,
+          "e": 1798660200,
+          "t": "O Caminho Estreito para os Confins do Norte",
+          "c": "DRAMA",
+          "d": "🔴 Não recomendado para menores de 16 anos 📖 T2 E4 | ⏱ 40 mins | 🎭 Drama, Histórico, Guerra, Romance, Esporte, War & Politics Dorrigo Evans, um cirurgião do exército, vive um bre..."
         }
       ]
     },
@@ -2895,21 +2919,21 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798646400,
-        "e": 1798651800,
-        "t": "LIGA MUNDIAL DE FUTEVÔLEI - COMPACTO: Liga Mundial de Futevôlei: Os melhores atletas da modalidade se enfrentam nas areias em busca do título."
+        "s": 1798651800,
+        "e": 1798655400,
+        "t": "ESPECIAL DA BUNDESLIGA - Análise do Primeiro Turno: Bundesliga DOC mergulha em partidas emblemáticas da Bundesliga, revelando bastidores, emoções e histórias que marcaram o futebol alemão. - inédito",
+        "d": "[4+]"
       },
       "next": [
-        {
-          "s": 1798651800,
-          "e": 1798655400,
-          "t": "ESPECIAL DA BUNDESLIGA - Análise do Primeiro Turno: Bundesliga DOC mergulha em partidas emblemáticas da Bundesliga, revelando bastidores, emoções e histórias que marcaram o futebol alemão. - inédito",
-          "d": "[4+]"
-        },
         {
           "s": 1798655400,
           "e": 1798660800,
           "t": "LIGA NACIONAL DE FUTSAL - SILVER - Vasco da Gama x Chopinzinho: A Liga Nacional de Futsal reúne os melhores clubes do Brasil em uma disputa intensa, com técnica, emoção e a paixão pelo esporte em quadra."
+        },
+        {
+          "s": 1798660800,
+          "e": 1798668000,
+          "t": "COPA DO MUNDO DE ESQUI ALPINO - Etapa de Sölden: Slalom Gigante: Os maiores nomes do esqui alpino mundial disputam a prestigiosa Copa do Mundo da FIS (Federação Internacional de Esqui e Snowboard)."
         }
       ]
     }
