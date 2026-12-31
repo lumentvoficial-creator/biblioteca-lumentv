@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798708970,
+  "updatedAt": 1798712605,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -661,30 +661,6 @@
       "venue": "Olimpico"
     },
     {
-      "eventId": "401882748",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T17:30:00Z",
-      "homeTeam": {
-        "name": "Real Sociedad",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-      },
-      "awayTeam": {
-        "name": "Osasuna",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Reale Arena"
-    },
-    {
       "eventId": "401878729",
       "sport": "Futebol",
       "league": "Premier League",
@@ -707,6 +683,30 @@
         "Disney+"
       ],
       "venue": "Vitality Stadium"
+    },
+    {
+      "eventId": "401882748",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "Real Sociedad",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "awayTeam": {
+        "name": "Osasuna",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Reale Arena"
     },
     {
       "eventId": "401910241",
@@ -1046,33 +1046,6 @@
       "venue": "State Farm Arena"
     },
     {
-      "eventId": "401873158",
-      "sport": "Futebol americano",
-      "league": "NFL",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-03T01:00:00Z",
-      "homeTeam": {
-        "name": "Los Angeles Chargers",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      },
-      "awayTeam": {
-        "name": "Kansas City Chiefs",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-      },
-      "broadcastInfo": "Peacock",
-      "suggestedChannels": [
-        "Peacock",
-        "ESPN",
-        "Disney+",
-        "CazéTV",
-        "Band"
-      ],
-      "venue": "SoFi Stadium"
-    },
-    {
       "eventId": "401910246",
       "sport": "Basquete",
       "league": "NBA",
@@ -1130,6 +1103,33 @@
         "Band"
       ],
       "venue": "Paycom Center"
+    },
+    {
+      "eventId": "401873158",
+      "sport": "Futebol americano",
+      "league": "NFL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Los Angeles Chargers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "name": "Kansas City Chiefs",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+      },
+      "broadcastInfo": "Peacock",
+      "suggestedChannels": [
+        "Peacock",
+        "ESPN",
+        "Disney+",
+        "CazéTV",
+        "Band"
+      ],
+      "venue": "SoFi Stadium"
     },
     {
       "eventId": "401910248",
@@ -1690,23 +1690,24 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798711200,
-        "t": "Mundial de Superbike: Etapa Espanha: WorldSPB: Corrida 2",
-        "d": "As feras do motociclismo mundial aceleram no Mundial de Superbike e você acompanha tudo aqui no BandSports."
+        "s": 1798712100,
+        "e": 1798713000,
+        "t": "Jonathan Rea: Unrepeatable",
+        "d": "9 temporadas, 6 títulos mundiais e um legado de excelência - reviva a jornada marcante de Jonathan Rea e Kawasaki neste documentário especial."
       },
       "next": [
         {
-          "s": 1798711200,
-          "e": 1798712100,
-          "t": "Jonathan Rea: Unrepeatable",
-          "d": "9 temporadas, 6 títulos mundiais e um legado de excelência - reviva a jornada marcante de Jonathan Rea e Kawasaki neste documentário especial."
+          "s": 1798713000,
+          "e": 1798716600,
+          "t": "Supermotor",
+          "d": "O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores."
         },
         {
-          "s": 1798712100,
-          "e": 1798713000,
-          "t": "Jonathan Rea: Unrepeatable",
-          "d": "9 temporadas, 6 títulos mundiais e um legado de excelência - reviva a jornada marcante de Jonathan Rea e Kawasaki neste documentário especial."
+          "s": 1798716600,
+          "e": 1798718400,
+          "t": "Bandsports News - ao vivo",
+          "c": "live broadcast",
+          "d": "Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports."
         }
       ]
     },
@@ -1715,26 +1716,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798701816,
-        "e": 1798709016,
+        "s": 1798709016,
+        "e": 1798716216,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798709016,
-          "e": 1798716216,
-          "t": "Replays e compactos",
-          "c": "SPORTS",
-          "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
-        },
-        {
           "s": 1798716216,
           "e": 1798718400,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 36 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
+        },
+        {
+          "s": 1798718400,
+          "e": 1798729200,
+          "t": "Chapecoense x Internacional - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 180 mins | 🎭 Esporte, Futebol 🇪🇸🏆 **A ESPANHA CONQUISTOU O MUNDO!** La Roja fez história e chegou ao topo do futebol mundial! Com talento, personalidade e muito futebol, a Sel..."
         }
       ]
     },
@@ -1743,26 +1744,26 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798708200,
-        "e": 1798711199,
-        "t": "Sessão Combate: Ippon",
+        "s": 1798711200,
+        "e": 1798719299,
+        "t": "VT - Jungle Fight: 159 - MMA World League",
         "c": "sports (general)",
-        "d": "Acompanha os grandes nomes deste esporte ao longo do ciclo olímpico que culmina em Los Angeles 28. Entre competições internacionais, cursos de formação intensiva e um processo d..."
+        "d": "Fique por dentro do melhor do MMA da América Latina no Jungle Fight!"
       },
       "next": [
-        {
-          "s": 1798711200,
-          "e": 1798719299,
-          "t": "VT - Jungle Fight: 159 - MMA World League",
-          "c": "sports (general)",
-          "d": "Fique por dentro do melhor do MMA da América Latina no Jungle Fight!"
-        },
         {
           "s": 1798719300,
           "e": 1798730099,
           "t": "Glory Collison 10",
           "c": "sports (general)",
           "d": "Os melhores nomes do kickboxing mundial entram em ação no GLORY, em duelos de muita intensidade e grandes nocautes."
+        },
+        {
+          "s": 1798730100,
+          "e": 1798736099,
+          "t": "VT - Grand Slam de Judô: Tóqio, Japão",
+          "c": "sports (general)",
+          "d": "Veja as grandes estrelas internacionais do Judô aqui no sportv!"
         }
       ]
     },
@@ -1796,23 +1797,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798711200,
+        "s": 1798711200,
+        "e": 1798714800,
         "t": "Sportscenter",
         "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
         {
-          "s": 1798711200,
-          "e": 1798714800,
-          "t": "Sportscenter",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
-        {
           "s": 1798714800,
           "e": 1798718400,
           "t": "Bola da Vez: Sylvinho",
           "d": "O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores."
+        },
+        {
+          "s": 1798718400,
+          "e": 1798727400,
+          "t": "NBA: Philadelphia 76ers x Phoenix Suns",
+          "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
         }
       ]
     },
@@ -1846,23 +1847,23 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798711200,
-        "t": "Especial Rally dos Sertões: Cada Qual No Seu Tempo",
-        "d": "Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN."
+        "s": 1798711200,
+        "e": 1798714800,
+        "t": "Resenha: Alan Ruschel",
+        "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
       },
       "next": [
-        {
-          "s": 1798711200,
-          "e": 1798714800,
-          "t": "Resenha: Alan Ruschel",
-          "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
-        },
         {
           "s": 1798714800,
           "e": 1798718400,
           "t": "Nascar Brasil: Etapa de Cuiabá-MT",
           "d": "A temporada 2026 da NASCAR Brasil Series chega a mais uma etapa."
+        },
+        {
+          "s": 1798718400,
+          "e": 1798725600,
+          "t": "NBB: Corinthians x União Corinthians",
+          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
         }
       ]
     },
@@ -1896,23 +1897,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798704000,
-        "e": 1798711200,
-        "t": "Ipswich x Chelsea",
-        "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
+        "s": 1798711200,
+        "e": 1798714800,
+        "t": "ESPN FIlmes: Saban",
+        "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
       },
       "next": [
-        {
-          "s": 1798711200,
-          "e": 1798714800,
-          "t": "ESPN FIlmes: Saban",
-          "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
-        },
         {
           "s": 1798714800,
           "e": 1798722000,
           "t": "NBB: Pinheiros x Franca",
           "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
+        },
+        {
+          "s": 1798722000,
+          "e": 1798729200,
+          "t": "Benfica x Sporting",
+          "d": "É a divisão de elite do futebol português e um dos maiores campeonatos da Europa. Acompanhe 18 clubes na luta pelo título e pelas vagas nas competições do continente."
         }
       ]
     },
@@ -1921,26 +1922,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798704000,
-        "e": 1798710000,
-        "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
+        "s": 1798711200,
+        "e": 1798718400,
+        "t": "Chapecoense x Internacional - Campeonato Brasileiro",
         "c": "SPORTS",
-        "d": "⏱ 100 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
+        "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
       },
       "next": [
         {
-          "s": 1798710000,
-          "e": 1798711200,
-          "t": "Giro da Rodada",
-          "c": "DRAMA",
-          "d": "⏱ 20 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
-        },
-        {
-          "s": 1798711200,
-          "e": 1798718400,
+          "s": 1798718400,
+          "e": 1798725600,
           "t": "Chapecoense x Internacional - Campeonato Brasileiro",
           "c": "SPORTS",
-          "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+          "d": "⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+        },
+        {
+          "s": 1798725600,
+          "e": 1798734600,
+          "t": "Sesi Bauru x Suzano - Superliga Masculina de Vôlei",
+          "c": "SPORTS",
+          "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras 📺 HD"
         }
       ]
     },
@@ -1949,26 +1950,26 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798709399,
-        "t": "Campeonato Brasileiro de Futebol: São Paulo x Atlético-MG",
+        "s": 1798711200,
+        "e": 1798714799,
+        "t": "Giro da Rodada: Brasileirão 2026",
         "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
       },
       "next": [
         {
-          "s": 1798709400,
-          "e": 1798711199,
-          "t": "Campeonato Brasileiro de Futebol: Fluminense x Vasco",
+          "s": 1798714800,
+          "e": 1798716599,
+          "t": "Campeonato Brasileiro de Futebol: Grêmio x Vasco",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798711200,
-          "e": 1798714799,
-          "t": "Giro da Rodada: Brasileirão 2026",
+          "s": 1798716600,
+          "e": 1798718399,
+          "t": "Campeonato Brasileiro de Futebol: Atlético-Mg x Fluminense",
           "c": "sports (general)",
-          "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2171,26 +2172,26 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798707600,
-        "e": 1798709400,
-        "t": "São Paulo x Atlético-MG",
+        "s": 1798711200,
+        "e": 1798714800,
+        "t": "Giro da Rodada: Brasileirão",
         "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
       },
       "next": [
         {
-          "s": 1798709400,
-          "e": 1798711200,
-          "t": "Fluminense x Vasco",
+          "s": 1798714800,
+          "e": 1798716600,
+          "t": "Grêmio x Vasco",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798711200,
-          "e": 1798714800,
-          "t": "Giro da Rodada: Brasileirão",
+          "s": 1798716600,
+          "e": 1798718400,
+          "t": "Atlético-MG x Fluminense",
           "c": "sports (general)",
-          "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2199,23 +2200,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798709160,
-        "t": "Olhos Da Lei",
-        "d": "O COPOM lida com supostos sequestros, além de uma ocorrência com reféns."
+        "s": 1798711980,
+        "e": 1798714680,
+        "t": "C.S.I",
+        "d": "A equipe investiga uma garota cuja família foi morta e ela está supostamente possuída pelo diabo."
       },
       "next": [
         {
-          "s": 1798709160,
-          "e": 1798711980,
-          "t": "C.S.I",
-          "d": "Grissom e sua equipe, chocados, ao saberem que Warrick foi baleado, imediatamente,iniciam a investigação do crime e terminam por descobrir um segredo chocante sobre seu colega d..."
+          "s": 1798714680,
+          "e": 1798717500,
+          "t": "C.S.I. Miami",
+          "d": "Seguido de uma experiência traumática de quase morte, Horatio e Natalia lutam para continuar em frente e caçam o homem responsável pelo seus sofrimentos."
         },
         {
-          "s": 1798711980,
-          "e": 1798714680,
-          "t": "C.S.I",
-          "d": "A equipe investiga uma garota cuja família foi morta e ela está supostamente possuída pelo diabo."
+          "s": 1798717500,
+          "e": 1798720200,
+          "t": "C.S.I. Miami",
+          "d": "Quando um inimigo dos CSIs é morto, Horatio investiga sua equipe por um suspeito."
         }
       ]
     },
@@ -2224,20 +2225,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798711200,
-        "t": "VT"
+        "s": 1798711200,
+        "e": 1798712699,
+        "t": "Sessão sportv: Anatomia da Queda",
+        "c": "sports (general)",
+        "d": "O Inter não caiu no dia 2 de dezembro ao perder para o Cruzeiro por 3 a 2 no Mineirão. A queda vem se desenhando há anos, unindo rombo financeiro, falta de união política, centr..."
       },
       "next": [
         {
-          "s": 1798711200,
-          "e": 1798714800,
-          "t": "VT"
+          "s": 1798712700,
+          "e": 1798716299,
+          "t": "Troca de Passes",
+          "c": "sports (general)",
+          "d": "Felipe Diniz, Carlos Eduardo Mansur e Alex Meschini troca passes com os narradores e comentaristas que acabaram de transmitir os principais jogos da rodada. Veja os melhores mom..."
         },
         {
-          "s": 1798714800,
-          "e": 1798718400,
-          "t": "VT"
+          "s": 1798716300,
+          "e": 1798719899,
+          "t": "VT - Amistoso: Jogo Das Celebridades",
+          "c": "football/soccer",
+          "d": "O Jogo das Celebridades reúne personalidades e convidados especiais em uma partida cheia de diversão, talento e emoção. Acompanhe no sportv!"
         }
       ]
     },
@@ -2340,23 +2347,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798708980,
-        "t": "Matches",
-        "d": "O Matches 2.0 prepara o lançamento de um recurso para apagar mensagens, mas um bug expõe o histórico dos usuários, gerando caos."
+        "s": 1798711620,
+        "e": 1798714560,
+        "t": "A Promessa",
+        "d": "Jana conta a Manuel sobre Pía, e Catalina pede a ele que diga a seus pais que ela foi procurar Pelayo."
       },
       "next": [
         {
-          "s": 1798708980,
-          "e": 1798711620,
-          "t": "Iludida",
-          "d": "Leyla dá um presente de aniversário muito importante para Aras. Nil escuta Ceren e Selçuk às escondidas e descobre sobre a gravidez. Enquanto isso, o pai de pek encontra outra m..."
+          "s": 1798714560,
+          "e": 1798717680,
+          "t": "Os Dez Mandamentos",
+          "d": "Yunet provoca Henutmire e Leila. Apuki sai de casa, arrasado com o fato de Ana ter ouvido tudo."
         },
         {
-          "s": 1798711620,
-          "e": 1798714560,
-          "t": "A Promessa",
-          "d": "Jana conta a Manuel sobre Pía, e Catalina pede a ele que diga a seus pais que ela foi procurar Pelayo."
+          "s": 1798717680,
+          "e": 1798720620,
+          "t": "Força de Mulher",
+          "d": "Hatice e Enver não entendem o motivo da felicidade de Nisan e Doruk. Enquanto isso, Enver perde a cabeça com Hatice."
         }
       ]
     },
@@ -2365,23 +2372,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798710360,
+        "s": 1798710360,
+        "e": 1798713060,
         "t": "Law & Order SVU",
-        "d": "Jonah Dekker, promotor de Los Angeles, vai a Nova York defender seu primo que é acusado de estupro. Porém, o caso parece envolver uma vingança familiar e, por isso, se mostra mu..."
+        "d": "Professora acusada de violentar aluno diz ser persuadida por ele."
       },
       "next": [
-        {
-          "s": 1798710360,
-          "e": 1798713060,
-          "t": "Law & Order SVU",
-          "d": "Professora acusada de violentar aluno diz ser persuadida por ele."
-        },
         {
           "s": 1798713060,
           "e": 1798715880,
           "t": "Major Crimes",
           "d": "Major Crimes investiga o assassinato de uma topmodel com estreita relação com um fotógrafo de celebridades. Raydor e Rusty são intimados."
+        },
+        {
+          "s": 1798715880,
+          "e": 1798718640,
+          "t": "Major Crimes",
+          "d": "Na primeira ronda sozinho como Oficial Reserva, Buzz encontra um corpo no quarto de um hotel, ameaçando, entre outras coisas, os planos de Flynn e Provenza de levar o esquadrão..."
         }
       ]
     },
@@ -2390,26 +2397,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798707600,
-        "e": 1798709100,
-        "t": "The Office: Arrecadação de Fundos",
+        "s": 1798711800,
+        "e": 1798713300,
+        "t": "The Office: Caras Novos",
         "c": "sports (general)",
-        "d": "Andy causa impacto numa arrecadação de fundos local."
+        "d": "Jim e Dwight ficam atrapalhados com a chegada de dois novos empregados que os outros apelidam de \"o novo Jim\" e \"Dwight, Jr.\". Andy volta da formação de liderança na Outward Bou..."
       },
       "next": [
         {
-          "s": 1798709100,
-          "e": 1798710600,
-          "t": "The Office: Disputa de Território",
+          "s": 1798713300,
+          "e": 1798714500,
+          "t": "The Office: Casamento de Roy",
           "c": "sports (general)",
-          "d": "Quem fica com todos os clientes que ficaram para trás?"
+          "d": "Pam e Jim vão ao casamento de Roy."
         },
         {
-          "s": 1798710600,
-          "e": 1798711800,
-          "t": "The Office: Estúdio de Retrato Grátis de Família",
+          "s": 1798714500,
+          "e": 1798715700,
+          "t": "Parks And Recreation: Dave Returns",
           "c": "sports (general)",
-          "d": "Dwight oferece retratos de família grátis a todos no escritório. Andy volta para a Dunder Mifflin como empregado de limpeza, escondendo um plano secreto."
+          "d": "Leslie e Ben encontram o ex de Leslie enquanto solicitam um endosso do Chefe de Polícia; Andy lidera a busca de uma música tema da campanha."
         }
       ]
     },
@@ -2418,23 +2425,23 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798704000,
-        "e": 1798711200,
-        "t": "Diamond League - Décima Segunda Etapa - Lausanne, Suíça : Décima Segunda Etapa - Lausanne, Suíça",
-        "d": "Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça."
+        "s": 1798711200,
+        "e": 1798717500,
+        "t": "Copa Libertadores de Futsal",
+        "d": "Todas as emoções da principal competição masculina de futsal entre clubes da América do Sul."
       },
       "next": [
-        {
-          "s": 1798711200,
-          "e": 1798717500,
-          "t": "Copa Libertadores de Futsal",
-          "d": "Todas as emoções da principal competição masculina de futsal entre clubes da América do Sul."
-        },
         {
           "s": 1798717500,
           "e": 1798721100,
           "t": "Central Xsports",
           "d": "Dose diária de informação esportiva do Brasil e do mundo."
+        },
+        {
+          "s": 1798721100,
+          "e": 1798724700,
+          "t": "Especial da Bundesliga",
+          "d": "Entrevistas com os jogadores e análise de tudo o que ocorreu nas partidas."
         }
       ]
     }
