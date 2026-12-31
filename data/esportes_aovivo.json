@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798724197,
+  "updatedAt": 1798727371,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -661,30 +661,6 @@
       "venue": "Olimpico"
     },
     {
-      "eventId": "401882748",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T17:30:00Z",
-      "homeTeam": {
-        "name": "Real Sociedad",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-      },
-      "awayTeam": {
-        "name": "Osasuna",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Reale Arena"
-    },
-    {
       "eventId": "401878729",
       "sport": "Futebol",
       "league": "Premier League",
@@ -707,6 +683,30 @@
         "Disney+"
       ],
       "venue": "Vitality Stadium"
+    },
+    {
+      "eventId": "401882748",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "Real Sociedad",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "awayTeam": {
+        "name": "Osasuna",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Reale Arena"
     },
     {
       "eventId": "401910241",
@@ -1690,23 +1690,23 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798722900,
-        "e": 1798725600,
-        "t": "Expedicionários do Brasil",
-        "d": "Uma Jornada do Ancestral ao Futuro Sustentável da Amazônia em cinco episódios"
+        "s": 1798726500,
+        "e": 1798727400,
+        "t": "Oléé",
+        "d": "Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte."
       },
       "next": [
         {
-          "s": 1798725600,
-          "e": 1798726500,
-          "t": "Africa Eco Racing",
-          "d": "Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Sene..."
+          "s": 1798727400,
+          "e": 1798729200,
+          "t": "Bandsports News",
+          "d": "Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports."
         },
         {
-          "s": 1798726500,
-          "e": 1798727400,
-          "t": "Oléé",
-          "d": "Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte."
+          "s": 1798729200,
+          "e": 1798732800,
+          "t": "G4",
+          "d": "Mesa-redonda com um quarteto para lá de afiado. Nossos apresentadores vão debater e provocar o torcedor de futebol com muita elegância e equilíbrio."
         }
       ]
     },
@@ -1847,23 +1847,23 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798718400,
-        "e": 1798725600,
-        "t": "NBB: Corinthians x União Corinthians",
-        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
+        "s": 1798725600,
+        "e": 1798727400,
+        "t": "Show da Rodada da Premier League",
+        "d": "Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor..."
       },
       "next": [
-        {
-          "s": 1798725600,
-          "e": 1798727400,
-          "t": "Show da Rodada da Premier League",
-          "d": "Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor..."
-        },
         {
           "s": 1798727400,
           "e": 1798734600,
           "t": "NBA: Philadelphia 76ers x Phoenix Suns",
           "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        },
+        {
+          "s": 1798734600,
+          "e": 1798736400,
+          "t": "Show da Rodada da EFL",
+          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
         }
       ]
     },
@@ -1872,23 +1872,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798718400,
-        "e": 1798725600,
-        "t": "Aston Villa x Liverpool",
-        "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
+        "s": 1798725600,
+        "e": 1798734600,
+        "t": "Palmeiras x Estudiantes",
+        "d": "A verdadeira obsessão dos clubes da América do Sul! Os melhores times e as estrelas do continente se enfrentam para conquistar o troféu e a glória eterna."
       },
       "next": [
-        {
-          "s": 1798725600,
-          "e": 1798734600,
-          "t": "Palmeiras x Estudiantes",
-          "d": "A verdadeira obsessão dos clubes da América do Sul! Os melhores times e as estrelas do continente se enfrentam para conquistar o troféu e a glória eterna."
-        },
         {
           "s": 1798734600,
           "e": 1798741800,
           "t": "Maritimo x Braga",
           "d": "Maritimo e Braga jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
+        },
+        {
+          "s": 1798741800,
+          "e": 1798749000,
+          "t": "Fulham x Arsenal",
+          "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
         }
       ]
     },
@@ -1922,26 +1922,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798718400,
-        "e": 1798725600,
-        "t": "Chapecoense x Internacional - Campeonato Brasileiro",
+        "s": 1798725600,
+        "e": 1798734600,
+        "t": "Sesi Bauru x Suzano - Superliga Masculina de Vôlei",
         "c": "SPORTS",
-        "d": "⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+        "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras 📺 HD"
       },
       "next": [
-        {
-          "s": 1798725600,
-          "e": 1798734600,
-          "t": "Sesi Bauru x Suzano - Superliga Masculina de Vôlei",
-          "c": "SPORTS",
-          "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras 📺 HD"
-        },
         {
           "s": 1798734600,
           "e": 1798743600,
           "t": "Sesi Bauru x Praia Clube - Superliga Feminina de Vôlei",
           "c": "SPORTS",
           "d": "🟢 Livre para todos os públicos ⏱ 150 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
+        },
+        {
+          "s": 1798743600,
+          "e": 1798754400,
+          "t": "Aluron CMC Warta Zawiercie x Campinas - Mundial de Clubes de Vôlei Masculino",
+          "c": "SPORTS",
+          "d": "🟢 Livre para todos os públicos ⏱ 180 mins | 🎭 Vôlei, team sports, Esporte Todas as emoções do torneio que reúne algumas das melhores equipes masculinas de vôlei do planeta 📺 HD"
         }
       ]
     },
@@ -1950,24 +1950,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798723800,
-        "e": 1798725599,
-        "t": "Campeonato Brasileiro de Futebol: Santos x Cruzeiro",
+        "s": 1798725600,
+        "e": 1798727399,
+        "t": "Campeonato Brasileiro de Futebol: Flamengo x Corinthians",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798725600,
-          "e": 1798727399,
-          "t": "Campeonato Brasileiro de Futebol: Flamengo x Corinthians",
+          "s": 1798727400,
+          "e": 1798729199,
+          "t": "Campeonato Brasileiro de Futebol: Mirassol x Vitória",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798727400,
-          "e": 1798729199,
-          "t": "Campeonato Brasileiro de Futebol: Mirassol x Vitória",
+          "s": 1798729200,
+          "e": 1798730999,
+          "t": "Campeonato Brasileiro de Futebol: Bahia x Remo",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2172,24 +2172,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798723800,
-        "e": 1798725600,
-        "t": "Santos x Cruzeiro",
+        "s": 1798725600,
+        "e": 1798727400,
+        "t": "Flamengo x Corinthians",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798725600,
-          "e": 1798727400,
-          "t": "Flamengo x Corinthians",
+          "s": 1798727400,
+          "e": 1798729200,
+          "t": "Mirassol x Vitória",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798727400,
-          "e": 1798729200,
-          "t": "Mirassol x Vitória",
+          "s": 1798729200,
+          "e": 1798731000,
+          "t": "Bahia x Remo",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2200,23 +2200,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798722960,
-        "e": 1798725840,
+        "s": 1798725840,
+        "e": 1798728600,
         "t": "C.S.I",
-        "d": "A equipe CSI investiga dois casos incomuns: a morte suspeita de um corredor de kart; e um assassinato ocorrido em um restaurante, onde os fregueses jantam no escuro."
+        "d": "Grissom investiga o enforcamento misterioso de um rapaz cujo corpo parece o de uma mulher."
       },
       "next": [
-        {
-          "s": 1798725840,
-          "e": 1798728600,
-          "t": "C.S.I",
-          "d": "Grissom investiga o enforcamento misterioso de um rapaz cujo corpo parece o de uma mulher."
-        },
         {
           "s": 1798728600,
           "e": 1798731480,
           "t": "C.S.I. Miami",
           "d": "Um tornado atinge uma cena de crime, prejudicando a prova e colocando Ryan e Walter em grave perigo."
+        },
+        {
+          "s": 1798731480,
+          "e": 1798740540,
+          "t": "O Exterminador do Futuro 2 - O Julgamento",
+          "d": "A inteligência artificial Skynet envia o T-1000, um novo modelo de androide, para assassinar o jovem John Connor, líder dos humanos no futuro."
         }
       ]
     },
@@ -2225,26 +2225,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798723500,
-        "e": 1798725899,
-        "t": "Sessão sportv: Brasil Vs. Dunga - Futebol Em Pé De Guerra - A Era Dunga",
+        "s": 1798725900,
+        "e": 1798728299,
+        "t": "Sessão sportv: Brasil Vs. Dunga - Futebol Em Pé De Guerra - Virada De Jogo",
         "c": "sports (general)",
         "d": "A conquista do Tetra, na Copa do Mundo de 1994, calou os céticos que reprovavam a escalação e o esquema tático proposto para a Seleção Brasileira. O que poucos percebem, ou admi..."
       },
       "next": [
-        {
-          "s": 1798725900,
-          "e": 1798728299,
-          "t": "Sessão sportv: Brasil Vs. Dunga - Futebol Em Pé De Guerra - Virada De Jogo",
-          "c": "sports (general)",
-          "d": "A conquista do Tetra, na Copa do Mundo de 1994, calou os céticos que reprovavam a escalação e o esquema tático proposto para a Seleção Brasileira. O que poucos percebem, ou admi..."
-        },
         {
           "s": 1798728300,
           "e": 1798734599,
           "t": "Sessão sportv: Zico - O Samurai De Quintino",
           "c": "sports (general)",
           "d": "Zico, o Samurai de Quintino investiga a personalidade do craque por seu arquivo inédito, revelando histórias do Flamengo, Seleção e Japão, entre disciplina e legado."
+        },
+        {
+          "s": 1798734600,
+          "e": 1798743599,
+          "t": "Campeonato Saudita: Al Ittihad x Al Taawoun - ao vivo",
+          "c": "live broadcast",
+          "d": "Um campeonato cheio de craques e muita emoção. É o Campeonato Saudita de Futebol no sportv!"
         }
       ]
     },
@@ -2322,23 +2322,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798723800,
-        "e": 1798725360,
+        "s": 1798726920,
+        "e": 1798728540,
         "t": "Um Maluco no Pedaço",
-        "d": "O Philip e a Vivian saem de férias no fim de semana e deixam os garotos sozinhos em casa. A Hilary e o Carlton se preparam para filmar um programa com a Bell Biv De Voe em casa."
+        "d": "O Will descobre que a sua mãe está com um novo homem em uma viagem de esqui em Utah. Quando os adultos saem da cabana para a festa de natal, uma visita põe os garotos em encrencas."
       },
       "next": [
         {
-          "s": 1798725360,
-          "e": 1798726920,
+          "s": 1798728540,
+          "e": 1798730160,
           "t": "Um Maluco no Pedaço",
-          "d": "O Will tem sorte em um evento de caridade e ganha dinheiro. Quando o Will desobedece a tradição do clube, começa um rumor sobre a família Banks."
+          "d": "O Philip e a Vivian forçam a Hilary a conseguir um emprego após receber a conta do cartão de crédito da família."
         },
         {
-          "s": 1798726920,
-          "e": 1798728540,
-          "t": "Um Maluco no Pedaço",
-          "d": "O Will descobre que a sua mãe está com um novo homem em uma viagem de esqui em Utah. Quando os adultos saem da cabana para a festa de natal, uma visita põe os garotos em encrencas."
+          "s": 1798730160,
+          "e": 1798731540,
+          "t": "Todo Mundo Odeia o Chris",
+          "d": "Chris tenta ajudar Malvo, um criminoso de carreira que recentemente foi libertado da prisão, dando uma virada na sua vida e levando-o de volta para a escola."
         }
       ]
     },
@@ -2347,23 +2347,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798723560,
-        "e": 1798727040,
-        "t": "Os Dez Mandamentos",
-        "d": "Uri atende ao pedido de seus familiares e decide deixar o palácio."
+        "s": 1798727040,
+        "e": 1798729980,
+        "t": "Será Isso Amor?",
+        "d": "A empresa recebe um projeto importante, mas não tem muito tempo para levá-lo adiante. Engin convida quase todo mundo para sua casa e Piril fica brava com ele."
       },
       "next": [
-        {
-          "s": 1798727040,
-          "e": 1798729980,
-          "t": "Será Isso Amor?",
-          "d": "A empresa recebe um projeto importante, mas não tem muito tempo para levá-lo adiante. Engin convida quase todo mundo para sua casa e Piril fica brava com ele."
-        },
         {
           "s": 1798729980,
           "e": 1798732920,
           "t": "Reis",
           "d": "Davi se prontifica para lutar contra Golias. Com a funda, o ungido de Deus arremessa uma pedra contra o gigante e o derrota. Saul, Abner e Jônatas parabenizam Davi pelo grande f..."
+        },
+        {
+          "s": 1798732920,
+          "e": 1798736580,
+          "t": "A Promessa",
+          "d": "Salvador confessa a María Fernández o motivo pelo qual estava agindo de forma tão estranha. Além disso, um novo sacerdote chega a Luján."
         }
       ]
     },
@@ -2372,23 +2372,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798721580,
-        "e": 1798724580,
+        "s": 1798724580,
+        "e": 1798727700,
         "t": "Person of Interest",
-        "d": "Quando a máquina nomeia os chefes de famílias criminosas de Nova York, Reese e Finch suspeitam que Elias tenha como alvo a concorrência."
+        "d": "Em 2012, o Sr. Reese se disfarça como segurança de um carro blindado. Em 2010, a CIA enviou dois de seus melhores agentes em uma missão urgente."
       },
       "next": [
-        {
-          "s": 1798724580,
-          "e": 1798727700,
-          "t": "Person of Interest",
-          "d": "Em 2012, o Sr. Reese se disfarça como segurança de um carro blindado. Em 2010, a CIA enviou dois de seus melhores agentes em uma missão urgente."
-        },
         {
           "s": 1798727700,
           "e": 1798730580,
           "t": "Person of Interest",
           "d": "No aniversário de Reese, Finch lhe dá um dia de folga na esperança de mantê-lo longe da próxima pessoa de interesse."
+        },
+        {
+          "s": 1798730580,
+          "e": 1798733280,
+          "t": "Major Crimes",
+          "d": "Major Crimes investiga o assassinato de uma topmodel com estreita relação com um fotógrafo de celebridades. Raydor e Rusty são intimados."
         }
       ]
     },
@@ -2397,26 +2397,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798722900,
-        "e": 1798724400,
-        "t": "Parks And Recreation: Bus Tour",
+        "s": 1798726800,
+        "e": 1798729200,
+        "t": "Ted: Antes Só Do Que Mal Acompanhado",
         "c": "sports (general)",
-        "d": "Leslie embarca em um ônibus em seu último dia de campanha, mas ela é distraída pela morte repentina de uma importante pessoa de pawnee. Em outros lugares, Andy investiga um acor..."
+        "d": "Os planos de Ted para o Dia das Bruxas com John são frustrados quando Blaire o obriga a ser seu motorista."
       },
       "next": [
         {
-          "s": 1798724400,
-          "e": 1798726800,
-          "t": "Ted: Disfunção \"ejétil\"",
+          "s": 1798729200,
+          "e": 1798731300,
+          "t": "Ted: Procura-se Susan Desesperadamente",
           "c": "sports (general)",
-          "d": "Ted e John fazem um esforço extraordinário para que John possa assistir a seu primeiro filme adulto."
+          "d": "Blaire pede a Matty e Susan que deixem Ted ser seu terapeuta matrimonial; Susan segue uma antiga carreira."
         },
         {
-          "s": 1798726800,
-          "e": 1798729200,
-          "t": "Ted: Antes Só Do Que Mal Acompanhado",
+          "s": 1798731300,
+          "e": 1798734000,
+          "t": "House: O Exemplo",
           "c": "sports (general)",
-          "d": "Os planos de Ted para o Dia das Bruxas com John são frustrados quando Blaire o obriga a ser seu motorista."
+          "d": "Para que House não tenha que demitir um dos membros de sua equipe, Vogler pede que ele trate um senador e faça um discurso a favor de um novo remédio de sua indústria."
         }
       ]
     },
@@ -2425,23 +2425,22 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798721100,
-        "e": 1798724700,
-        "t": "Especial da Bundesliga",
-        "d": "Entrevistas com os jogadores e análise de tudo o que ocorreu nas partidas."
+        "s": 1798724700,
+        "e": 1798731000,
+        "t": "Fenerbahçe x Panathinaikos - Euroliga de Basquete : Fenerbahçe x Panathinaikos",
+        "d": "Acompanhe as emoções do principal torneio entre clubes europeus de basquete masculino."
       },
       "next": [
-        {
-          "s": 1798724700,
-          "e": 1798731000,
-          "t": "Fenerbahçe x Panathinaikos - Euroliga de Basquete : Fenerbahçe x Panathinaikos",
-          "d": "Acompanhe as emoções do principal torneio entre clubes europeus de basquete masculino."
-        },
         {
           "s": 1798731000,
           "e": 1798738200,
           "t": "Triathlon World Tour - Etapa do Catar - Masculino : Etapa do Catar - Masculino",
           "d": "As emoções do circuito mundial de triatlo, com provas em percursos de 100 km espalhadas pelo mundo."
+        },
+        {
+          "s": 1798738200,
+          "e": 1798742700,
+          "t": "Jogo das Lendas: Brasil x Polônia - Desafio Internacional de Futsal : Jogo das Lendas: Brasil x Polônia"
         }
       ]
     }
