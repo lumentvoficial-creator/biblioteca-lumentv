@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798700795,
+  "updatedAt": 1798704929,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -1046,33 +1046,6 @@
       "venue": "State Farm Arena"
     },
     {
-      "eventId": "401873158",
-      "sport": "Futebol americano",
-      "league": "NFL",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-03T01:00:00Z",
-      "homeTeam": {
-        "name": "Los Angeles Chargers",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      },
-      "awayTeam": {
-        "name": "Kansas City Chiefs",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-      },
-      "broadcastInfo": "Peacock",
-      "suggestedChannels": [
-        "Peacock",
-        "ESPN",
-        "Disney+",
-        "CazéTV",
-        "Band"
-      ],
-      "venue": "SoFi Stadium"
-    },
-    {
       "eventId": "401910246",
       "sport": "Basquete",
       "league": "NBA",
@@ -1130,6 +1103,33 @@
         "Band"
       ],
       "venue": "Paycom Center"
+    },
+    {
+      "eventId": "401873158",
+      "sport": "Futebol americano",
+      "league": "NFL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Los Angeles Chargers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "name": "Kansas City Chiefs",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+      },
+      "broadcastInfo": "Peacock",
+      "suggestedChannels": [
+        "Peacock",
+        "ESPN",
+        "Disney+",
+        "CazéTV",
+        "Band"
+      ],
+      "venue": "SoFi Stadium"
     },
     {
       "eventId": "401910248",
@@ -1690,23 +1690,23 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798696800,
-        "e": 1798704000,
-        "t": "Stock Car: Paddock Fan",
-        "d": "Paddock Fan traz bastidores exclusivos, entrevistas com pilotos e análises técnicas."
+        "s": 1798704000,
+        "e": 1798707600,
+        "t": "TCR South America: 10ª Etapa El Pinar-URU: Corrida 2",
+        "d": "A terceira temporada do TCR South America têm casa nova para as transmissões televisivas em 2026. As corridas passam a ser todas transmitidas pelo BandSports."
       },
       "next": [
-        {
-          "s": 1798704000,
-          "e": 1798707600,
-          "t": "TCR South America: 10ª Etapa El Pinar-URU: Corrida 2",
-          "d": "A terceira temporada do TCR South America têm casa nova para as transmissões televisivas em 2026. As corridas passam a ser todas transmitidas pelo BandSports."
-        },
         {
           "s": 1798707600,
           "e": 1798711200,
           "t": "Mundial de Superbike: Etapa Espanha: WorldSPB: Corrida 2",
           "d": "As feras do motociclismo mundial aceleram no Mundial de Superbike e você acompanha tudo aqui no BandSports."
+        },
+        {
+          "s": 1798711200,
+          "e": 1798712100,
+          "t": "Jonathan Rea: Unrepeatable",
+          "d": "9 temporadas, 6 títulos mundiais e um legado de excelência - reviva a jornada marcante de Jonathan Rea e Kawasaki neste documentário especial."
         }
       ]
     },
@@ -1715,26 +1715,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798694616,
-        "e": 1798701816,
+        "s": 1798701816,
+        "e": 1798709016,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798701816,
-          "e": 1798709016,
-          "t": "Replays e compactos",
-          "c": "SPORTS",
-          "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
-        },
-        {
           "s": 1798709016,
           "e": 1798716216,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
+        },
+        {
+          "s": 1798716216,
+          "e": 1798718400,
+          "t": "Replays e compactos",
+          "c": "SPORTS",
+          "d": "⏱ 36 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         }
       ]
     },
@@ -1743,26 +1743,26 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798693531,
-        "e": 1798703397,
-        "t": "UFC BJJ: 14",
+        "s": 1798703700,
+        "e": 1798708199,
+        "t": "Podcast: Mundo Da Luta - Ep.19",
         "c": "sports (general)",
-        "d": "Competição de jiu-jítsu que reúne atletas de alto nível em combates que valorizam a técnica, a estratégia e a habilidade no grappling."
+        "d": "Notícias, análises, entrevistas e os principais destaques do universo das artes marciais, com informações e bastidores dos grandes eventos de luta."
       },
       "next": [
-        {
-          "s": 1798703700,
-          "e": 1798708199,
-          "t": "Podcast: Mundo Da Luta - Ep.19",
-          "c": "sports (general)",
-          "d": "Notícias, análises, entrevistas e os principais destaques do universo das artes marciais, com informações e bastidores dos grandes eventos de luta."
-        },
         {
           "s": 1798708200,
           "e": 1798711199,
           "t": "Sessão Combate: Ippon",
           "c": "sports (general)",
           "d": "Acompanha os grandes nomes deste esporte ao longo do ciclo olímpico que culmina em Los Angeles 28. Entre competições internacionais, cursos de formação intensiva e um processo d..."
+        },
+        {
+          "s": 1798711200,
+          "e": 1798719299,
+          "t": "VT - Jungle Fight: 159 - MMA World League",
+          "c": "sports (general)",
+          "d": "Fique por dentro do melhor do MMA da América Latina no Jungle Fight!"
         }
       ]
     },
@@ -1796,23 +1796,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798695000,
-        "e": 1798704000,
-        "t": "Futebol Americano Universitário: Miami x Utah",
-        "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
+        "s": 1798704000,
+        "e": 1798705800,
+        "t": "Show da Rodada da EFL",
+        "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
       },
       "next": [
-        {
-          "s": 1798704000,
-          "e": 1798705800,
-          "t": "Show da Rodada da EFL",
-          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
-        },
         {
           "s": 1798705800,
           "e": 1798707600,
           "t": "Clássicos ESPN",
           "d": "Sinopse não disponível."
+        },
+        {
+          "s": 1798707600,
+          "e": 1798711200,
+          "t": "Sportscenter",
+          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
         }
       ]
     },
@@ -1821,23 +1821,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798698600,
-        "e": 1798702200,
-        "t": "Sportscenter Americano",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798704000,
+        "e": 1798713000,
+        "t": "Futebol Americano Universitário: Louisville x Auburn",
+        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
         {
-          "s": 1798702200,
-          "e": 1798704000,
-          "t": "Sportscenter Americano",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+          "s": 1798713000,
+          "e": 1798714800,
+          "t": "Clássicos ESPN",
+          "d": "Sinopse não disponível."
         },
         {
-          "s": 1798704000,
-          "e": 1798713000,
-          "t": "Futebol Americano Universitário: Louisville x Auburn",
-          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+          "s": 1798714800,
+          "e": 1798716600,
+          "t": "Show da Rodada da EFL",
+          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
         }
       ]
     },
@@ -1871,23 +1871,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798700400,
-        "e": 1798704000,
+        "s": 1798704000,
+        "e": 1798707600,
         "t": "Yaras, as Guerreiras do Brasil",
         "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
       },
       "next": [
         {
-          "s": 1798704000,
-          "e": 1798707600,
-          "t": "Yaras, as Guerreiras do Brasil",
-          "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
-        },
-        {
           "s": 1798707600,
           "e": 1798716600,
           "t": "Futebol Americano Universitário: Miami x Utah",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        },
+        {
+          "s": 1798716600,
+          "e": 1798718400,
+          "t": "Show da Rodada da EFL",
+          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
         }
       ]
     },
@@ -1896,23 +1896,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798700400,
-        "e": 1798704000,
-        "t": "Resenha: Alan Ruschel",
-        "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
+        "s": 1798704000,
+        "e": 1798711200,
+        "t": "Ipswich x Chelsea",
+        "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
       },
       "next": [
-        {
-          "s": 1798704000,
-          "e": 1798711200,
-          "t": "Ipswich x Chelsea",
-          "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
-        },
         {
           "s": 1798711200,
           "e": 1798714800,
           "t": "ESPN FIlmes: Saban",
           "d": "A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus person..."
+        },
+        {
+          "s": 1798714800,
+          "e": 1798722000,
+          "t": "NBB: Pinheiros x Franca",
+          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
         }
       ]
     },
@@ -1921,26 +1921,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798699740,
-        "e": 1798704000,
-        "t": "Giro da Rodada",
-        "c": "DRAMA",
-        "d": "⏱ 71 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
+        "s": 1798704000,
+        "e": 1798710000,
+        "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
+        "c": "SPORTS",
+        "d": "⏱ 100 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
       },
       "next": [
-        {
-          "s": 1798704000,
-          "e": 1798710000,
-          "t": "Brasília x Sesi Bauru - Superliga Feminina de Vôlei",
-          "c": "SPORTS",
-          "d": "⏱ 100 mins | 🎭 Vôlei, team sports Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras 📺 HD"
-        },
         {
           "s": 1798710000,
           "e": 1798711200,
           "t": "Giro da Rodada",
           "c": "DRAMA",
           "d": "⏱ 20 mins | 🎭 Séries, Esporte Destaques das principais competições de futebol masculino e feminino pelo Brasil"
+        },
+        {
+          "s": 1798711200,
+          "e": 1798718400,
+          "t": "Chapecoense x Internacional - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "🟢 Livre para todos os públicos ⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
         }
       ]
     },
@@ -1949,24 +1949,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798699065,
-        "e": 1798700810,
-        "t": "Campeonato Brasileiro de Futebol: Botafogo x Palmeiras",
+        "s": 1798704311,
+        "e": 1798706093,
+        "t": "Campeonato Brasileiro de Futebol: Coritiba x Mirassol",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798700812,
-          "e": 1798702550,
-          "t": "Campeonato Brasileiro de Futebol: Cruzeiro x Athletico-PR",
+          "s": 1798706095,
+          "e": 1798707599,
+          "t": "Campeonato Brasileiro de Futebol: Bragantino x Bahia",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798702551,
-          "e": 1798704309,
-          "t": "Campeonato Brasileiro de Futebol: Vitória x Grêmio",
+          "s": 1798707600,
+          "e": 1798709399,
+          "t": "Campeonato Brasileiro de Futebol: São Paulo x Atlético-MG",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2171,24 +2171,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798700400,
-        "e": 1798702200,
-        "t": "Cruzeiro x Athletico-PR",
+        "s": 1798704000,
+        "e": 1798705800,
+        "t": "Coritiba x Mirassol",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798702200,
-          "e": 1798704000,
-          "t": "Vitória x Grêmio",
+          "s": 1798705800,
+          "e": 1798707600,
+          "t": "Bragantino x Bahia",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798704000,
-          "e": 1798705800,
-          "t": "Coritiba x Mirassol",
+          "s": 1798707600,
+          "e": 1798709400,
+          "t": "São Paulo x Atlético-MG",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2199,23 +2199,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798698780,
-        "e": 1798701420,
+        "s": 1798704000,
+        "e": 1798706640,
         "t": "C.S.I",
-        "d": "Os CSI's passam por um momento difícil tentando entender Michael, que se tornou membro da equipe depois que Grissom tirou férias."
+        "d": "Depois de anos de perseguição e inúmeros assassinatos, Langston se vê frente a frente com o assassino serial Nate Haskell dentro da casa onde ele cometeu seu primeiro assassinato."
       },
       "next": [
         {
-          "s": 1798701420,
-          "e": 1798704000,
-          "t": "C.S.I. Miami",
-          "d": "Os CSIs são conduzidos pelo sexy mundo dos gigolôs quando eles descobrem uma arma do crime bastante incomum."
+          "s": 1798706640,
+          "e": 1798707600,
+          "t": "Hollywood One on One",
+          "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
         },
         {
-          "s": 1798704000,
-          "e": 1798706640,
-          "t": "C.S.I",
-          "d": "Depois de anos de perseguição e inúmeros assassinatos, Langston se vê frente a frente com o assassino serial Nate Haskell dentro da casa onde ele cometeu seu primeiro assassinato."
+          "s": 1798707600,
+          "e": 1798709160,
+          "t": "Olhos Da Lei",
+          "d": "O COPOM lida com supostos sequestros, além de uma ocorrência com reféns."
         }
       ]
     },
@@ -2224,26 +2224,20 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798700666,
-        "e": 1798704153,
-        "t": "Supercopa De Futebol Sub-17: Corinthians x Athletico-Pr",
-        "c": "sports (general)",
-        "d": "A Supercopa do Futebol Sub-17 coloca frente a frente duas grandes equipes do futebol brasileiro em busca do título nacional da categoria. Acompanhe todas as emoções da decisão,..."
+        "s": 1798704000,
+        "e": 1798705800,
+        "t": "VT"
       },
       "next": [
         {
-          "s": 1798704157,
-          "e": 1798707599,
-          "t": "Supercopa De Futebol Sub-20: Vasco x Atlético-Mg",
-          "c": "sports (general)",
-          "d": "A Supercopa do Futebol Sub-20 coloca frente a frente duas grandes equipes do futebol brasileiro em busca do título nacional da categoria. Acompanhe todas as emoções da decisão,..."
+          "s": 1798705800,
+          "e": 1798707600,
+          "t": "VT"
         },
         {
           "s": 1798707600,
-          "e": 1798711199,
-          "t": "VT - Copa do Brasil: Grêmio x Palmeiras",
-          "c": "football/soccer",
-          "d": "Clubes de todo o país se enfrentam em duelos de mata-mata cheios de emoção.Tá na Copa do Brasil, ta no sportv"
+          "e": 1798711200,
+          "t": "VT"
         }
       ]
     },
@@ -2252,25 +2246,25 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798695249,
-        "e": 1798702741,
-        "t": "VT - Superliga de Vôlei Feminino: Minas x Praia Clube",
-        "c": "team sports",
-        "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
+        "s": 1798702746,
+        "e": 1798705499,
+        "t": "1/1 SKATE PARA SEMPRE: EP.01 - VERTICAL 0",
+        "c": "sports (general)"
       },
       "next": [
-        {
-          "s": 1798702746,
-          "e": 1798705499,
-          "t": "1/1 SKATE PARA SEMPRE: EP.01 - VERTICAL 0",
-          "c": "sports (general)"
-        },
         {
           "s": 1798705500,
           "e": 1798713899,
           "t": "VT - Superliga de Vôlei Masculino: São José x Suzano",
           "c": "team sports",
           "d": "Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
+        },
+        {
+          "s": 1798713900,
+          "e": 1798721399,
+          "t": "VT - Supercopa de Vôlei Feminino: Osasco x Praia Clube",
+          "c": "team sports",
+          "d": "A maior liga de vôlei feminino do país está de volta! No sportv, cada saque, cada bloqueio e cada ponto são pura emoção."
         }
       ]
     },
@@ -2279,24 +2273,24 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798693973,
-        "e": 1798701092,
-        "t": "Fórmula 1: Gp Do Brasil - São Paulo-SP",
+        "s": 1798701094,
+        "e": 1798707652,
+        "t": "Fórmula 1: Gp Do Catar",
         "c": "sports (general)",
         "d": "Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!"
       },
       "next": [
         {
-          "s": 1798701094,
-          "e": 1798707652,
-          "t": "Fórmula 1: Gp Do Catar",
-          "c": "sports (general)",
-          "d": "Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!"
-        },
-        {
           "s": 1798707654,
           "e": 1798718399,
           "t": "NFL: Washington Commanders x Minnesota Vikings",
+          "c": "sports (general)",
+          "d": "Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na..."
+        },
+        {
+          "s": 1798718400,
+          "e": 1798729199,
+          "t": "NFL: Houston Texans x Philadelphia Eagles",
           "c": "sports (general)",
           "d": "Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na..."
         }
@@ -2320,23 +2314,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798696860,
-        "e": 1798702440,
-        "t": "Rota De Fuga 3: O Resgate",
-        "d": "Ryan Breslin e seu time de especialistas em segurança - incluindo Trent DeRosa e Hush precisam executar uma missão mortal para resgatar a filha de um magnata da tecnologia de Ho..."
+        "s": 1798704540,
+        "e": 1798706640,
+        "t": "Hollywood One on One",
+        "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
       },
       "next": [
         {
-          "s": 1798702440,
-          "e": 1798704540,
+          "s": 1798706640,
+          "e": 1798707600,
           "t": "Hollywood One on One",
           "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
         },
         {
-          "s": 1798704540,
-          "e": 1798706640,
-          "t": "Hollywood One on One",
-          "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
+          "s": 1798707600,
+          "e": 1798715400,
+          "t": "Jurassic Park - O Parque Dos Dinossauros",
+          "d": "John Hammond cria um parque com dinossauros gerados de DNA pré-histórico. Antes da abertura, convidados visitam o local, mas falhas no sistema libertam as criaturas."
         }
       ]
     },
@@ -2345,23 +2339,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798699680,
-        "e": 1798702380,
-        "t": "Iludida",
-        "d": "Asya quer que Volkan se separe de Derin, mas primeiro ele precisa assegurar o seu futuro e o de sua família. Ali presencia algo estranho entre seus pais. Enquanto isso, Derya en..."
+        "s": 1798702380,
+        "e": 1798705080,
+        "t": "Força de Mulher",
+        "d": "Hatice e Enver não entendem o motivo da felicidade de Nisan e Doruk. Enquanto isso, Enver perde a cabeça com Hatice."
       },
       "next": [
-        {
-          "s": 1798702380,
-          "e": 1798705080,
-          "t": "Força de Mulher",
-          "d": "Hatice e Enver não entendem o motivo da felicidade de Nisan e Doruk. Enquanto isso, Enver perde a cabeça com Hatice."
-        },
         {
           "s": 1798705080,
           "e": 1798707600,
           "t": "Será Isso Amor?",
           "d": "Semiha quer saber de tudo o que Eda faz, enquanto isso Serkan está curioso sobre o comportamento de Eda em relação a ele."
+        },
+        {
+          "s": 1798707600,
+          "e": 1798708980,
+          "t": "Matches",
+          "d": "O Matches 2.0 prepara o lançamento de um recurso para apagar mensagens, mas um bug expõe o histórico dos usuários, gerando caos."
         }
       ]
     },
@@ -2370,21 +2364,21 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798700640,
-        "e": 1798703220,
-        "t": "The Mentalist",
-        "d": "Enquanto LaRoche continua a investigação do caso Todd Johnson, o CBI se concentra na investigação da morte de um lutador profissional."
+        "s": 1798703220,
+        "e": 1798705800,
+        "t": "Law & Order SVU",
+        "d": "Quando uma jovem garota é encontrada morta com uma boneca que se acredita ter sido deixada como um totem, os detetives Benson e Stabler se unem com o Capitão Jackson."
       },
       "next": [
         {
-          "s": 1798703220,
-          "e": 1798705800,
-          "t": "Law & Order SVU",
-          "d": "Quando uma jovem garota é encontrada morta com uma boneca que se acredita ter sido deixada como um totem, os detetives Benson e Stabler se unem com o Capitão Jackson."
-        },
-        {
           "s": 1798705800,
           "e": 1798706640,
+          "t": "Hollywood One on One",
+          "d": "Entrevistas com personalidades de Hollywood sobre seus novos projetos."
+        },
+        {
+          "s": 1798706640,
+          "e": 1798707600,
           "t": "Hollywood One on One",
           "d": "Entrevistas com personalidades de Hollywood sobre seus novos projetos."
         }
@@ -2395,47 +2389,39 @@
       "key": "ufc",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
       "now": {
-        "s": 1798687416,
-        "e": 1798703800,
-        "t": "PFN7: Moicano x Duncan",
+        "s": 1798703800,
+        "e": 1798707408,
+        "t": "Teixeira x Hill",
         "c": "DRAMA",
-        "d": "⏱ 273 mins | 🎭 Séries, Esporte O PFN: Moicano x Duncan aconteceu no dia 04 de Abril de 2026, no META Apex, em Las Vegas"
+        "d": "⏱ 60 mins | 🎭 Séries, Esporte No UFC 283, o ex-campeão Glover Teixeira e Jamahal Hill se enfrentaram pelo cinturão vago dos meio-pesados"
       },
-      "next": [
-        {
-          "s": 1798703800,
-          "e": 1798707408,
-          "t": "Teixeira x Hill",
-          "c": "DRAMA",
-          "d": "⏱ 60 mins | 🎭 Séries, Esporte No UFC 283, o ex-campeão Glover Teixeira e Jamahal Hill se enfrentaram pelo cinturão vago dos meio-pesados"
-        }
-      ]
+      "next": []
     },
     {
       "channel": "Universal Premiere",
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798699200,
-        "e": 1798701900,
-        "t": "FBI: Most Wanted: Linha-Dura",
+        "s": 1798703400,
+        "e": 1798705200,
+        "t": "Ted: Diga \"Sim\" - Parte 2",
         "c": "sports (general)",
-        "d": "Um policial de uma pequena cidade acredita ter sido alvo de uma grande conspiração para destruir sua vida e, agora, busca vingança. Jess e a equipe do FBI acreditam que ele poss..."
+        "d": "A tentativa de Ted de ser expulso do ensino médio o leva a comprar drogas de uma fonte improvável."
       },
       "next": [
         {
-          "s": 1798701900,
-          "e": 1798703400,
-          "t": "Ted: Diga \"Sim\" - Parte 1",
+          "s": 1798705200,
+          "e": 1798707600,
+          "t": "Ted: Meus Dois Pais",
           "c": "sports (general)",
-          "d": "A tentativa de Ted de ser expulso do ensino médio o leva a comprar drogas de uma fonte improvável."
+          "d": "O plano de Ted e John para se vingar do valentão da escola os coloca inadvertidamente em um papel de pais. Matty concorda em fazer uma colonoscopia... com uma condição."
         },
         {
-          "s": 1798703400,
-          "e": 1798705200,
-          "t": "Ted: Diga \"Sim\" - Parte 2",
+          "s": 1798707600,
+          "e": 1798709100,
+          "t": "The Office: Arrecadação de Fundos",
           "c": "sports (general)",
-          "d": "A tentativa de Ted de ser expulso do ensino médio o leva a comprar drogas de uma fonte improvável."
+          "d": "Andy causa impacto numa arrecadação de fundos local."
         }
       ]
     },
@@ -2444,23 +2430,23 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798698600,
-        "e": 1798704000,
-        "t": "Mundo em Foco",
-        "d": "Matérias da agência de notícias AFP sobre acontecimentos relevantes no Brasil e do mundo."
+        "s": 1798704000,
+        "e": 1798711200,
+        "t": "Diamond League - Décima Segunda Etapa - Lausanne, Suíça : Décima Segunda Etapa - Lausanne, Suíça",
+        "d": "Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça."
       },
       "next": [
-        {
-          "s": 1798704000,
-          "e": 1798711200,
-          "t": "Diamond League - Décima Segunda Etapa - Lausanne, Suíça : Décima Segunda Etapa - Lausanne, Suíça",
-          "d": "Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça."
-        },
         {
           "s": 1798711200,
           "e": 1798717500,
           "t": "Copa Libertadores de Futsal",
           "d": "Todas as emoções da principal competição masculina de futsal entre clubes da América do Sul."
+        },
+        {
+          "s": 1798717500,
+          "e": 1798721100,
+          "t": "Central Xsports",
+          "d": "Dose diária de informação esportiva do Brasil e do mundo."
         }
       ]
     }
