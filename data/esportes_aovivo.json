@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798672256,
+  "updatedAt": 1798675553,
   "publicMetadataOnly": true,
   "liveNow": [
     {
@@ -7,7 +7,7 @@
       "sport": "Hóquei",
       "league": "NHL",
       "status": "IN_PROGRESS",
-      "clock": "0:00",
+      "clock": "12:45",
       "startTime": "2026-12-30T21:00:00Z",
       "homeTeam": {
         "name": "New York Islanders",
@@ -477,9 +477,7 @@
         "Disney+"
       ],
       "venue": "Rogers Arena"
-    }
-  ],
-  "upcomingNextDays": [
+    },
     {
       "eventId": "401910225",
       "sport": "Basquete",
@@ -700,7 +698,9 @@
         "Disney+"
       ],
       "venue": "Golden 1 Center"
-    },
+    }
+  ],
+  "upcomingNextDays": [
     {
       "eventId": "401910232",
       "sport": "Basquete",
@@ -2199,22 +2199,20 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798671600,
-        "e": 1798675200,
-        "t": "Supermotor",
-        "c": "Esportivo",
-        "d": "O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores."
+        "s": 1798675200,
+        "e": 1798682400,
+        "t": "Stock Car: Paddock Fan"
       },
       "next": [
         {
-          "s": 1798675200,
-          "e": 1798677900,
-          "t": "Mundo PBR"
+          "s": 1798682400,
+          "e": 1798683300,
+          "t": "Jonathan Rea: Unrepeatable"
         },
         {
-          "s": 1798677900,
-          "e": 1798686000,
-          "t": "VT"
+          "s": 1798683300,
+          "e": 1798684200,
+          "t": "Jonathan Rea: Unrepeatable"
         }
       ]
     },
@@ -2251,20 +2249,20 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798662900,
-        "e": 1798673100,
-        "t": "Glory 110"
+        "s": 1798673100,
+        "e": 1798684800,
+        "t": "FMS Fight Night 13"
       },
       "next": [
-        {
-          "s": 1798673100,
-          "e": 1798684800,
-          "t": "FMS Fight Night 13"
-        },
         {
           "s": 1798684800,
           "e": 1798693800,
           "t": "Bare Knuckle 97"
+        },
+        {
+          "s": 1798693800,
+          "e": 1798703700,
+          "t": "UFC BJJ 14"
         }
       ]
     },
@@ -2273,23 +2271,23 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798671600,
-        "e": 1798675200,
-        "t": "Sportscenter - Ao Vivo",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798675200,
+        "e": 1798682400,
+        "t": "VT - Aston Villa x Liverpool",
+        "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
       },
       "next": [
-        {
-          "s": 1798675200,
-          "e": 1798682400,
-          "t": "VT - Aston Villa x Liverpool",
-          "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
-        },
         {
           "s": 1798682400,
           "e": 1798686000,
           "t": "Sportscenter",
           "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        },
+        {
+          "s": 1798686000,
+          "e": 1798693200,
+          "t": "VT - Manchester United x Sunderland",
+          "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
         }
       ]
     },
@@ -2298,23 +2296,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798667100,
-        "e": 1798673700,
-        "t": "VT - Benfica x Sporting",
-        "d": "Benfica e Sporting jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
+        "s": 1798673700,
+        "e": 1798680600,
+        "t": "VT - Fulham x Arsenal",
+        "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
       },
       "next": [
-        {
-          "s": 1798673700,
-          "e": 1798680600,
-          "t": "VT - Fulham x Arsenal",
-          "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
-        },
         {
           "s": 1798680600,
           "e": 1798682400,
           "t": "Sportscenter Abre o Jogo - Ao Vivo",
           "d": "Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir."
+        },
+        {
+          "s": 1798682400,
+          "e": 1798691400,
+          "t": "NBA: Philadelphia 76ers x Phoenix Suns - Ao Vivo",
+          "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
         }
       ]
     },
@@ -2323,23 +2321,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798673400,
-        "t": "Penn State x Kentucky - Ao Vivo",
-        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        "s": 1798675200,
+        "e": 1798677000,
+        "t": "Show da Rodada da Premier League",
+        "d": "Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor..."
       },
       "next": [
         {
-          "s": 1798673400,
-          "e": 1798675200,
-          "t": "Show da Rodada da EFL",
-          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
+          "s": 1798677000,
+          "e": 1798677600,
+          "t": "Futebol Americano Universitário - Ao Vivo",
+          "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
         },
         {
-          "s": 1798675200,
-          "e": 1798677000,
-          "t": "Show da Rodada da Premier League",
-          "d": "Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor..."
+          "s": 1798677600,
+          "e": 1798681200,
+          "t": "Miami x Utah - Ao Vivo",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
     },
@@ -2348,19 +2346,19 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798671600,
-        "e": 1798675200,
+        "s": 1798675200,
+        "e": 1798678800,
         "t": "Yaras, as Guerreiras do Brasil"
       },
       "next": [
         {
-          "s": 1798675200,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798682400,
           "t": "Yaras, as Guerreiras do Brasil"
         },
         {
-          "s": 1798678800,
-          "e": 1798682400,
+          "s": 1798682400,
+          "e": 1798686000,
           "t": "Yaras, as Guerreiras do Brasil"
         }
       ]
@@ -2370,23 +2368,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798669800,
-        "e": 1798673400,
-        "t": "VT - NASCAR Brasil: Etapa de Velocitta",
-        "d": "Sinopse não disponível."
+        "s": 1798673400,
+        "e": 1798680600,
+        "t": "VT - Maritimo x Braga",
+        "d": "Maritimo e Braga jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
       },
       "next": [
-        {
-          "s": 1798673400,
-          "e": 1798680600,
-          "t": "VT - Maritimo x Braga",
-          "d": "Maritimo e Braga jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
-        },
         {
           "s": 1798680600,
           "e": 1798687800,
           "t": "VT - Benfica x Sporting",
           "d": "Benfica e Sporting jogam pela 16ª rodada do Primeiro Turno do Campeonato Português."
+        },
+        {
+          "s": 1798687800,
+          "e": 1798689600,
+          "t": "Show da Rodada da EFL",
+          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
         }
       ]
     },
@@ -2395,23 +2393,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798668000,
-        "e": 1798675200,
-        "t": "VT - NBB: Pinheiros x Franca",
-        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
+        "s": 1798675200,
+        "e": 1798682400,
+        "t": "VT - Manchester United x Sunderland",
+        "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
       },
       "next": [
-        {
-          "s": 1798675200,
-          "e": 1798682400,
-          "t": "VT - Manchester United x Sunderland",
-          "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
-        },
         {
           "s": 1798682400,
           "e": 1798689600,
           "t": "VT - NHL: Vegas Golden Knights x Minnesota Wild",
           "d": "A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanl..."
+        },
+        {
+          "s": 1798689600,
+          "e": 1798700400,
+          "t": "VT - Futebol Americano Universitário: Penn State x Kentucky",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
     },
@@ -2420,24 +2418,24 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798664160,
-        "e": 1798673580,
-        "t": "Las Vegas Raiders x Tennessee Titans - NFL",
+        "s": 1798673580,
+        "e": 1798678800,
+        "t": "Corinthians x Santos - Campeonato Brasileiro",
         "c": "SPORTS",
-        "d": "⏱ 157 mins | 🎭 Futebol Americano, Esporte Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA 📺 HD"
+        "d": "⏱ 87 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
       },
       "next": [
-        {
-          "s": 1798673580,
-          "e": 1798678800,
-          "t": "Corinthians x Santos - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 87 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
-        },
         {
           "s": 1798678800,
           "e": 1798686000,
           "t": "Athletico-PR x Fluminense - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
+        },
+        {
+          "s": 1798686000,
+          "e": 1798693200,
+          "t": "São Paulo x Bragantino - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte, Futebol Todas as emoções das partidas do esporte mais popular do planeta 📺 HD"
         }
@@ -2448,24 +2446,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798664400,
-        "e": 1798675200,
-        "t": "Internacional x Atlético-MG - Campeonato Brasileiro",
+        "s": 1798675200,
+        "e": 1798677000,
+        "t": "Corinthians x Santos - Campeonato Brasileiro",
         "c": "SPORTS",
-        "d": "⏱ 180 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
-        {
-          "s": 1798675200,
-          "e": 1798677000,
-          "t": "Corinthians x Santos - Campeonato Brasileiro",
-          "c": "SPORTS",
-          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
-        },
         {
           "s": 1798677000,
           "e": 1798678800,
           "t": "Flamengo x Botafogo - Campeonato Brasileiro",
+          "c": "SPORTS",
+          "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
+        },
+        {
+          "s": 1798678800,
+          "e": 1798680600,
+          "t": "Athletico-PR x Fluminense - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -2666,23 +2664,23 @@
       "next": []
     },
     {
-      "channel": "Premiere Clubes HD",
+      "channel": "Premiere Clubes",
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798671600,
-        "e": 1798675200,
-        "t": "Giro Da Rodada"
+        "s": 1798675200,
+        "e": 1798677000,
+        "t": "VT"
       },
       "next": [
         {
-          "s": 1798675200,
-          "e": 1798677000,
+          "s": 1798677000,
+          "e": 1798678800,
           "t": "VT"
         },
         {
-          "s": 1798677000,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798680600,
           "t": "VT"
         }
       ]
@@ -2692,24 +2690,24 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798669800,
-        "e": 1798676400,
-        "t": "Território do Crime"
+        "s": 1798674540,
+        "e": 1798682400,
+        "t": "John Wick: Um Novo Dia Para Matar",
+        "c": "Ação",
+        "d": "John Wick retorna à ativa por uma cobrança do passado. Ele deve matar uma mafiosa, mas logo precisa lutar por sua própria vida quando abrem um contrato por sua cabeça."
       },
       "next": [
         {
-          "s": 1798676400,
-          "e": 1798682400,
-          "t": "Viagem ao Centro da Terra",
-          "c": "Aventura",
-          "d": "Durante uma viagem à Islândia, o cientista Trevor tenta encontrar seu irmão desaparecido e descobre um fantástico e ao mesmo tempo perigoso mundo perdido no centro da Terra."
+          "s": 1798682400,
+          "e": 1798683960,
+          "t": "Operação Fronteira Brasil"
         },
         {
-          "s": 1798682400,
-          "e": 1798688520,
-          "t": "Viagem 2: A Ilha Misteriosa",
-          "c": "Aventura",
-          "d": "Sean recebe um código e seu padrasto o ajuda a decifrar a mensagem. Descobrem que seu avô encontrou uma misteriosa ilha no Pacífico. Sean e seu padrasto decidem viajar até lá, s..."
+          "s": 1798683960,
+          "e": 1798685520,
+          "t": "Operação Fronteira Brasil",
+          "c": "Documentário",
+          "d": "Ação da PRF contra crimes nas fronteiras com Bolívia e Uruguai."
         }
       ]
     },
@@ -2740,19 +2738,19 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798669500,
-        "e": 1798672800,
-        "t": "As Bicampeãs"
+        "s": 1798672800,
+        "e": 1798676100,
+        "t": "SLS"
       },
       "next": [
         {
-          "s": 1798672800,
-          "e": 1798676100,
+          "s": 1798676100,
+          "e": 1798679700,
           "t": "SLS"
         },
         {
-          "s": 1798676100,
-          "e": 1798680300,
+          "s": 1798679700,
+          "e": 1798683900,
           "t": "SLS"
         }
       ]
@@ -2799,24 +2797,20 @@
       "now": {
         "s": 1798670220,
         "e": 1798676400,
-        "t": "Jurassic Park III",
-        "c": "DRAMA",
-        "d": "🟡 Não recomendado para menores de 12 anos ⏱ 103 mins | 🎭 Ação, Aventura, Suspense, Filme, Ficção científica Após ser convencido por um rico empresário a realizar uma excursão aé..."
+        "t": "Jurassic Park 3"
       },
       "next": [
         {
           "s": 1798676400,
           "e": 1798684200,
-          "t": "Jurassic World - O Mundo dos Dinossauros",
-          "c": "DRAMA",
-          "d": "🟡 Não recomendado para menores de 12 anos ⏱ 130 mins | 🎭 Ação, Aventura, Suspense, Animação, Filme, Ficção científica O Parque dos Dinossauros está aberto para visitação, e o pú..."
+          "t": "Jurassic World"
         },
         {
           "s": 1798684200,
           "e": 1798685640,
-          "t": "Todo Mundo Odeia o Chris",
-          "c": "COMEDY",
-          "d": "🟡 Não recomendado para menores de 10 anos 📖 T3 E18 | ⏱ 24 mins | 🎭 Comédia, DRAMA, Entretenimento Doc se recusa a dar um aumento de salário para Chris, que sai à procura de um n..."
+          "t": "Todo Mundo Odeia O Chris",
+          "c": "Humor",
+          "d": "Chris precisa fazer um projeto escolar para o Dia da Terra e decide recolher latas, acreditando que a tarefa seria fácil e que Julius poderia ajudá-lo."
         }
       ]
     },
@@ -2825,26 +2819,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798671840,
-        "e": 1798674780,
+        "s": 1798674780,
+        "e": 1798677720,
         "t": "Iludida",
         "c": "Drama",
-        "d": "Volkan visita Ali na casa de Asya. Gönül faz uma proposta a Bahar. Turgay, Ali e Asya tomam café da manhã juntos. Volkan convida Mert para almoçar com um possível cliente. Selçu..."
+        "d": "Asya recebe flores artificiais no seu escritório. Volkan faz uma proposta condicional a Hakan, o diretor do hospital. Asya recebe uma mensagem diferente. Derya tem que tomar uma..."
       },
       "next": [
-        {
-          "s": 1798674780,
-          "e": 1798677720,
-          "t": "Iludida",
-          "c": "Drama",
-          "d": "Asya recebe flores artificiais no seu escritório. Volkan faz uma proposta condicional a Hakan, o diretor do hospital. Asya recebe uma mensagem diferente. Derya tem que tomar uma..."
-        },
         {
           "s": 1798677720,
           "e": 1798680600,
           "t": "Um Milagre",
           "c": "Drama",
           "d": "Enquanto Nazli tenta deixar seu erro para trás, Tanju tentará fazer com que ela pague por isso. É por isso que Adil recebe a visita do Ministério da Saúde."
+        },
+        {
+          "s": 1798680600,
+          "e": 1798683480,
+          "t": "Será Isso Amor?",
+          "c": "Drama",
+          "d": "Melek conta para Ayfer o que está acontecendo entre Eda e Serkan. Eda e seus amigos tentam descobrir quem roubou os projetos."
         }
       ]
     },
@@ -2853,22 +2847,24 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798671780,
-        "e": 1798672320,
-        "t": "Buzum",
-        "c": "Ficção",
-        "d": "Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto music..."
+        "s": 1798675260,
+        "e": 1798676880,
+        "t": "Matches"
       },
       "next": [
         {
-          "s": 1798672320,
-          "e": 1798673760,
-          "t": "Matches"
+          "s": 1798676880,
+          "e": 1798677420,
+          "t": "Buzum",
+          "c": "Ficção",
+          "d": "Saulo e Belo são dois amigos religiosos que estão em busca de novos fundos para sua Igreja, então se juntam para pedir dinheiro aos passageiros do Buzum."
         },
         {
-          "s": 1798673760,
-          "e": 1798675260,
-          "t": "Matches"
+          "s": 1798677420,
+          "e": 1798679100,
+          "t": "Mapa do Pop",
+          "c": "Cultural",
+          "d": "A capital da Bahia sempre foi uma usina de criatividade, arte e beleza. Da música ao teatro, da literatura às artes visuais."
         }
       ]
     },
@@ -2905,26 +2901,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798669800,
-        "e": 1798672500,
+        "s": 1798675200,
+        "e": 1798677900,
         "t": "Hotel Costiera",
         "c": "DRAMA",
-        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E1 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O bilionário Aaron Tarsky desaparece enquanto pescava no mar com sua j..."
+        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma mulher do passado de Daniel aparece precisando de sua ajuda. É Apr..."
       },
       "next": [
         {
-          "s": 1798672500,
-          "e": 1798675200,
+          "s": 1798677900,
+          "e": 1798680600,
           "t": "Hotel Costiera",
           "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E2 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma idosa judia morre enquanto se hospeda na Villa Costiera e seu filh..."
+          "d": "🔴 Não recomendado para menores de 16 anos 📖 T2 E5 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O ex-fuzileiro naval Daniel De Luca retorna à Itália para trabalhar em..."
         },
         {
-          "s": 1798675200,
-          "e": 1798677900,
-          "t": "Hotel Costiera",
+          "s": 1798680600,
+          "e": 1798683300,
+          "t": "The Rainmaker",
           "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma mulher do passado de Daniel aparece precisando de sua ajuda. É Apr..."
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E2 | ⏱ 45 mins | 🎭 Drama, Policial, Esporte, Mistério Rudy leva o caso de Victor ao tribunal, enquanto Bruiser e Sarah enfrentam s..."
         }
       ]
     },
@@ -2933,22 +2929,20 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798668000,
-        "e": 1798672500,
-        "t": "CENTRAL XSPORTS: : informação, bastidores e os principais destaques do mundo dos esportes, com repórteres espalhados por todo o Brasil. - ao vivo",
-        "c": "live broadcast",
-        "d": "[4+]"
+        "s": 1798672500,
+        "e": 1798678800,
+        "t": "BRASILEIRÃO SÉRIE B - Playoffs: Fortaleza x Criciúma: O Campeonato Brasileiro Série B: segunda divisão do sistema de liga do futebol brasileiro, é disputado por 20 clubes em um sistema de promoção e despromoção com a Série A e Série C."
       },
       "next": [
-        {
-          "s": 1798672500,
-          "e": 1798678800,
-          "t": "BRASILEIRÃO SÉRIE B - Playoffs: Fortaleza x Criciúma: O Campeonato Brasileiro Série B: segunda divisão do sistema de liga do futebol brasileiro, é disputado por 20 clubes em um sistema de promoção e despromoção com a Série A e Série C."
-        },
         {
           "s": 1798678800,
           "e": 1798685100,
           "t": "EUROLIGA DE BASQUETE - Real Madrid x Dubai: Euroliga de Basquete: os principais clubes da Europa se enfrentam em jogos emocionantes, mostrando talento, rivalidade e ação de alto nível!"
+        },
+        {
+          "s": 1798685100,
+          "e": 1798691400,
+          "t": "LIGA DOS CAMPEÕES DE VÕLEI FEMININO - Milano x Fenerbahce: A Champions League de vôlei reúne os melhores clubes da Europa em disputas eletrizantes pelo título continental."
         }
       ]
     }
