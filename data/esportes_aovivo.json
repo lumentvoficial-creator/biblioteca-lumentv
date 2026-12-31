@@ -1,33 +1,7 @@
 {
-  "updatedAt": 1798675553,
+  "updatedAt": 1798678717,
   "publicMetadataOnly": true,
-  "liveNow": [
-    {
-      "eventId": "401893030",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "IN_PROGRESS",
-      "clock": "12:45",
-      "startTime": "2026-12-30T21:00:00Z",
-      "homeTeam": {
-        "name": "New York Islanders",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
-      },
-      "awayTeam": {
-        "name": "Washington Capitals",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
-      },
-      "broadcastInfo": "ESPN+ / MSGSN",
-      "suggestedChannels": [
-        "ESPN+",
-        "MSGSN",
-        "Disney+"
-      ],
-      "venue": "UBS Arena"
-    }
-  ],
+  "liveNow": [],
   "upcomingToday": [
     {
       "eventId": "401943425",
@@ -57,150 +31,6 @@
         "OneFootball"
       ],
       "venue": "Centro de Treinamento Lanna Drumond"
-    },
-    {
-      "eventId": "401943401",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T19:00:00Z",
-      "homeTeam": {
-        "name": "Uberlândia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png"
-      },
-      "awayTeam": {
-        "name": "CRAC",
-        "score": "0",
-        "logo": ""
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estádio Parque do Sabiá"
-    },
-    {
-      "eventId": "401943426",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T21:00:00Z",
-      "homeTeam": {
-        "name": "Caxias do Sul",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png"
-      },
-      "awayTeam": {
-        "name": "Passo Fundo",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/14755.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "CT Baixada Rubra / Vanderlei Bersaghi"
-    },
-    {
-      "eventId": "401946425",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T21:00:00Z",
-      "homeTeam": {
-        "name": "Goiatuba EC",
-        "score": "0",
-        "logo": ""
-      },
-      "awayTeam": {
-        "name": "SE Gama",
-        "score": "0",
-        "logo": ""
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ]
-    },
-    {
-      "eventId": "401950296",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T21:30:00Z",
-      "homeTeam": {
-        "name": "Ypiranga",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png"
-      },
-      "awayTeam": {
-        "name": "São Luiz-RS",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7391.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estádio Olímpico Colosso da Lagoa"
-    },
-    {
-      "eventId": "401943152",
-      "sport": "Futebol",
-      "league": "2026 Club Friendly",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2026-12-30T22:00:00Z",
-      "homeTeam": {
-        "name": "ABC",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png"
-      },
-      "awayTeam": {
-        "name": "Campinense PB",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7509.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Frasqueirão"
     },
     {
       "eventId": "401943424",
@@ -1412,6 +1242,146 @@
       "venue": "Estádio Governador Ernani Sátyro"
     },
     {
+      "eventId": "401943152",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T22:00:00Z",
+      "homeTeam": {
+        "name": "ABC",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png"
+      },
+      "awayTeam": {
+        "name": "Campinense PB",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7509.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Frasqueirão"
+    },
+    {
+      "eventId": "401950296",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T21:30:00Z",
+      "homeTeam": {
+        "name": "Ypiranga",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png"
+      },
+      "awayTeam": {
+        "name": "São Luiz-RS",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7391.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estádio Olímpico Colosso da Lagoa"
+    },
+    {
+      "eventId": "401893030",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "FINAL",
+      "clock": "FIM",
+      "startTime": "2026-12-30T21:00:00Z",
+      "homeTeam": {
+        "name": "New York Islanders",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+      },
+      "awayTeam": {
+        "name": "Washington Capitals",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+      },
+      "broadcastInfo": "ESPN+ / MSGSN",
+      "suggestedChannels": [
+        "ESPN+",
+        "MSGSN",
+        "Disney+"
+      ],
+      "venue": "UBS Arena"
+    },
+    {
+      "eventId": "401943426",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T21:00:00Z",
+      "homeTeam": {
+        "name": "Caxias do Sul",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png"
+      },
+      "awayTeam": {
+        "name": "Passo Fundo",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/14755.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "CT Baixada Rubra / Vanderlei Bersaghi"
+    },
+    {
+      "eventId": "401946425",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T21:00:00Z",
+      "homeTeam": {
+        "name": "Goiatuba EC",
+        "score": "1",
+        "logo": ""
+      },
+      "awayTeam": {
+        "name": "SE Gama",
+        "score": "2",
+        "logo": ""
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ]
+    },
+    {
       "eventId": "401879194",
       "sport": "Futebol",
       "league": "Premier League",
@@ -1688,6 +1658,35 @@
         "OneFootball"
       ],
       "venue": "Estádio Nhozinho Santos"
+    },
+    {
+      "eventId": "401943401",
+      "sport": "Futebol",
+      "league": "2026 Club Friendly",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2026-12-30T19:00:00Z",
+      "homeTeam": {
+        "name": "Uberlândia",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png"
+      },
+      "awayTeam": {
+        "name": "CRAC",
+        "score": "1",
+        "logo": ""
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estádio Parque do Sabiá"
     },
     {
       "eventId": "401943325",
@@ -2321,23 +2320,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798675200,
-        "e": 1798677000,
-        "t": "Show da Rodada da Premier League",
-        "d": "Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor..."
+        "s": 1798677600,
+        "e": 1798681200,
+        "t": "Miami x Utah - Ao Vivo",
+        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
         {
-          "s": 1798677000,
-          "e": 1798677600,
-          "t": "Futebol Americano Universitário - Ao Vivo",
-          "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
-        },
-        {
-          "s": 1798677600,
-          "e": 1798681200,
+          "s": 1798681200,
+          "e": 1798689600,
           "t": "Miami x Utah - Ao Vivo",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        },
+        {
+          "s": 1798689600,
+          "e": 1798690200,
+          "t": "Futebol Americano Universitário - Ao Vivo",
+          "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
         }
       ]
     },
@@ -2446,24 +2445,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798675200,
-        "e": 1798677000,
-        "t": "Corinthians x Santos - Campeonato Brasileiro",
+        "s": 1798677000,
+        "e": 1798678800,
+        "t": "Flamengo x Botafogo - Campeonato Brasileiro",
         "c": "SPORTS",
         "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
       },
       "next": [
         {
-          "s": 1798677000,
-          "e": 1798678800,
-          "t": "Flamengo x Botafogo - Campeonato Brasileiro",
+          "s": 1798678800,
+          "e": 1798680600,
+          "t": "Athletico-PR x Fluminense - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         },
         {
-          "s": 1798678800,
-          "e": 1798680600,
-          "t": "Athletico-PR x Fluminense - Campeonato Brasileiro",
+          "s": 1798680600,
+          "e": 1798682400,
+          "t": "Vasco x Cruzeiro - Campeonato Brasileiro",
           "c": "SPORTS",
           "d": "⏱ 30 mins | 🎭 Esporte, Futebol Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro 📺 HD"
         }
@@ -2668,19 +2667,19 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798675200,
-        "e": 1798677000,
+        "s": 1798677000,
+        "e": 1798678800,
         "t": "VT"
       },
       "next": [
         {
-          "s": 1798677000,
-          "e": 1798678800,
+          "s": 1798678800,
+          "e": 1798680600,
           "t": "VT"
         },
         {
-          "s": 1798678800,
-          "e": 1798680600,
+          "s": 1798680600,
+          "e": 1798682400,
           "t": "VT"
         }
       ]
@@ -2716,20 +2715,20 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798671600,
-        "e": 1798677000,
-        "t": "O Bahia é o Mundo: a Era Grupo City"
+        "s": 1798677000,
+        "e": 1798680600,
+        "t": "Troca de Passes"
       },
       "next": [
-        {
-          "s": 1798677000,
-          "e": 1798680600,
-          "t": "Troca de Passes"
-        },
         {
           "s": 1798680600,
           "e": 1798682400,
           "t": "Anatomia da Queda"
+        },
+        {
+          "s": 1798682400,
+          "e": 1798686000,
+          "t": "Lucas Braathen"
         }
       ]
     },
@@ -2738,20 +2737,20 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798672800,
-        "e": 1798676100,
+        "s": 1798676100,
+        "e": 1798679700,
         "t": "SLS"
       },
       "next": [
         {
-          "s": 1798676100,
-          "e": 1798679700,
-          "t": "SLS"
-        },
-        {
           "s": 1798679700,
           "e": 1798683900,
           "t": "SLS"
+        },
+        {
+          "s": 1798683900,
+          "e": 1798691100,
+          "t": "VT"
         }
       ]
     },
@@ -2760,19 +2759,19 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798669500,
-        "e": 1798677000,
+        "s": 1798677000,
+        "e": 1798684500,
         "t": "Fórmula 1"
       },
       "next": [
         {
-          "s": 1798677000,
-          "e": 1798684500,
+          "s": 1798684500,
+          "e": 1798693200,
           "t": "Fórmula 1"
         },
         {
-          "s": 1798684500,
-          "e": 1798693200,
+          "s": 1798693200,
+          "e": 1798700400,
           "t": "Fórmula 1"
         }
       ]
@@ -2795,22 +2794,22 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798670220,
-        "e": 1798676400,
-        "t": "Jurassic Park 3"
+        "s": 1798676400,
+        "e": 1798684200,
+        "t": "Jurassic World"
       },
       "next": [
-        {
-          "s": 1798676400,
-          "e": 1798684200,
-          "t": "Jurassic World"
-        },
         {
           "s": 1798684200,
           "e": 1798685640,
           "t": "Todo Mundo Odeia O Chris",
           "c": "Humor",
           "d": "Chris precisa fazer um projeto escolar para o Dia da Terra e decide recolher latas, acreditando que a tarefa seria fácil e que Julius poderia ajudá-lo."
+        },
+        {
+          "s": 1798685640,
+          "e": 1798687080,
+          "t": "Todo Mundo Odeia O Chris"
         }
       ]
     },
@@ -2819,26 +2818,26 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798674780,
-        "e": 1798677720,
-        "t": "Iludida",
+        "s": 1798677720,
+        "e": 1798680600,
+        "t": "Um Milagre",
         "c": "Drama",
-        "d": "Asya recebe flores artificiais no seu escritório. Volkan faz uma proposta condicional a Hakan, o diretor do hospital. Asya recebe uma mensagem diferente. Derya tem que tomar uma..."
+        "d": "Enquanto Nazli tenta deixar seu erro para trás, Tanju tentará fazer com que ela pague por isso. É por isso que Adil recebe a visita do Ministério da Saúde."
       },
       "next": [
-        {
-          "s": 1798677720,
-          "e": 1798680600,
-          "t": "Um Milagre",
-          "c": "Drama",
-          "d": "Enquanto Nazli tenta deixar seu erro para trás, Tanju tentará fazer com que ela pague por isso. É por isso que Adil recebe a visita do Ministério da Saúde."
-        },
         {
           "s": 1798680600,
           "e": 1798683480,
           "t": "Será Isso Amor?",
           "c": "Drama",
           "d": "Melek conta para Ayfer o que está acontecendo entre Eda e Serkan. Eda e seus amigos tentam descobrir quem roubou os projetos."
+        },
+        {
+          "s": 1798683480,
+          "e": 1798686420,
+          "t": "Iludida",
+          "c": "Drama",
+          "d": "Selçuk se encontra com uma velha amiga. Ali tem problemas com seus colegas de classe. Gönül liga pessoalmente para Bahar para convidá-la. Asya abre seu coração para Turgay. Volk..."
         }
       ]
     },
@@ -2847,24 +2846,26 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798675260,
-        "e": 1798676880,
-        "t": "Matches"
+        "s": 1798677420,
+        "e": 1798679100,
+        "t": "Mapa do Pop",
+        "c": "Cultural",
+        "d": "A capital da Bahia sempre foi uma usina de criatividade, arte e beleza. Da música ao teatro, da literatura às artes visuais."
       },
       "next": [
         {
-          "s": 1798676880,
-          "e": 1798677420,
-          "t": "Buzum",
-          "c": "Ficção",
-          "d": "Saulo e Belo são dois amigos religiosos que estão em busca de novos fundos para sua Igreja, então se juntam para pedir dinheiro aos passageiros do Buzum."
+          "s": 1798679100,
+          "e": 1798682100,
+          "t": "The Mentalist",
+          "c": "Suspense",
+          "d": "Jane concorda em trabalhar ao lado de um astrólogo em um caso de homicídio triplo envolvendo dois policiais e um paramédico."
         },
         {
-          "s": 1798677420,
-          "e": 1798679100,
-          "t": "Mapa do Pop",
-          "c": "Cultural",
-          "d": "A capital da Bahia sempre foi uma usina de criatividade, arte e beleza. Da música ao teatro, da literatura às artes visuais."
+          "s": 1798682100,
+          "e": 1798684800,
+          "t": "The Mentalist",
+          "c": "Suspense",
+          "d": "Quando uma pessoa morre durante sua custódia, o diretor da CBI aposentado, Minello, retorna para interrogar a equipe. Após a morte de um Papai Noel, a CBI segue uma pista que os..."
         }
       ]
     },
@@ -2901,26 +2902,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798675200,
-        "e": 1798677900,
+        "s": 1798677900,
+        "e": 1798680600,
         "t": "Hotel Costiera",
         "c": "DRAMA",
-        "d": "🔴 Não recomendado para menores de 16 anos 📖 T1 E3 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure Uma mulher do passado de Daniel aparece precisando de sua ajuda. É Apr..."
+        "d": "🔴 Não recomendado para menores de 16 anos 📖 T2 E5 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O ex-fuzileiro naval Daniel De Luca retorna à Itália para trabalhar em..."
       },
       "next": [
-        {
-          "s": 1798677900,
-          "e": 1798680600,
-          "t": "Hotel Costiera",
-          "c": "DRAMA",
-          "d": "🔴 Não recomendado para menores de 16 anos 📖 T2 E5 | ⏱ 45 mins | 🎭 Ação, Drama, Esporte, Action & Adventure O ex-fuzileiro naval Daniel De Luca retorna à Itália para trabalhar em..."
-        },
         {
           "s": 1798680600,
           "e": 1798683300,
           "t": "The Rainmaker",
           "c": "DRAMA",
           "d": "🟠 Não recomendado para menores de 14 anos 📖 T2 E2 | ⏱ 45 mins | 🎭 Drama, Policial, Esporte, Mistério Rudy leva o caso de Victor ao tribunal, enquanto Bruiser e Sarah enfrentam s..."
+        },
+        {
+          "s": 1798683300,
+          "e": 1798686000,
+          "t": "FBI: Most Wanted",
+          "c": "DRAMA",
+          "d": "🟠 Não recomendado para menores de 14 anos 📖 T1 E10 | ⏱ 45 mins | 🎭 Ação, Drama, Policial, Esporte, Crime Um esquema de venda de informações governamentais é desmascarado, e a eq..."
         }
       ]
     },
