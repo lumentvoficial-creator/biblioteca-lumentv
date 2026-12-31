@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798730599,
+  "updatedAt": 1798734151,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -761,6 +761,30 @@
       "venue": "U-Power Stadium"
     },
     {
+      "eventId": "401882754",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T20:00:00Z",
+      "homeTeam": {
+        "name": "Espanyol",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+      },
+      "awayTeam": {
+        "name": "Barcelona",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "RCDE Stadium"
+    },
+    {
       "eventId": "401876363",
       "sport": "Futebol",
       "league": "Ligue 1",
@@ -855,30 +879,6 @@
         "ESPN"
       ],
       "venue": "Stade de l'Aube"
-    },
-    {
-      "eventId": "401882754",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T20:00:00Z",
-      "homeTeam": {
-        "name": "Espanyol",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-      },
-      "awayTeam": {
-        "name": "Barcelona",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "RCDE Stadium"
     },
     {
       "eventId": "401885340",
@@ -1690,23 +1690,23 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798729200,
-        "e": 1798732800,
-        "t": "G4",
-        "d": "Mesa-redonda com um quarteto para lá de afiado. Nossos apresentadores vão debater e provocar o torcedor de futebol com muita elegância e equilíbrio."
+        "s": 1798732800,
+        "e": 1798739100,
+        "t": "Taboão x Stein Cascavel",
+        "d": "As meninas do Taboão enfrentam o Stein Cascavel pela partida de ida da grande final da Liga Feminina de Futsal."
       },
       "next": [
-        {
-          "s": 1798732800,
-          "e": 1798739100,
-          "t": "Taboão x Stein Cascavel",
-          "d": "As meninas do Taboão enfrentam o Stein Cascavel pela partida de ida da grande final da Liga Feminina de Futsal."
-        },
         {
           "s": 1798739100,
           "e": 1798741800,
           "t": "Expedicionários do Brasil",
           "d": "Uma Jornada do Ancestral ao Futuro Sustentável da Amazônia em cinco episódios"
+        },
+        {
+          "s": 1798741800,
+          "e": 1798745400,
+          "t": "Mundial de Superbike: Etapa Itália: WorldSBK: Corrida 2",
+          "d": "As feras do motociclismo mundial aceleram no Mundial de Superbike e você acompanha tudo aqui no BandSports."
         }
       ]
     },
@@ -1823,23 +1823,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798722000,
-        "e": 1798731000,
-        "t": "Futebol Americano Universitário: Miami x Utah",
-        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
+        "s": 1798731000,
+        "e": 1798738200,
+        "t": "Fulham x Arsenal",
+        "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
       },
       "next": [
-        {
-          "s": 1798731000,
-          "e": 1798738200,
-          "t": "Fulham x Arsenal",
-          "d": "Fulham e Arsenal jogam pela 18ª rodada do Primeiro Turno da Campeonato Premier League, no Craven Cottage, em Londres, Inglaterra."
-        },
         {
           "s": 1798738200,
           "e": 1798747200,
           "t": "NBA: Philadelphia 76ers x Phoenix Suns",
           "d": "As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida."
+        },
+        {
+          "s": 1798747200,
+          "e": 1798749000,
+          "t": "Especial Professores do Brasil: Judô",
+          "d": "Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN."
         }
       ]
     },
@@ -1898,23 +1898,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798729200,
-        "e": 1798732800,
-        "t": "Bola da Vez: Sylvinho",
-        "d": "O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores."
+        "s": 1798732800,
+        "e": 1798736400,
+        "t": "Resenha: Alan Ruschel",
+        "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
       },
       "next": [
-        {
-          "s": 1798732800,
-          "e": 1798736400,
-          "t": "Resenha: Alan Ruschel",
-          "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
-        },
         {
           "s": 1798736400,
           "e": 1798743600,
           "t": "Wrexham x Blackburn Rovers",
           "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
+        },
+        {
+          "s": 1798743600,
+          "e": 1798747200,
+          "t": "NFL: San Francisco 49ers x Kansas City Chiefs",
+          "d": "Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano."
         }
       ]
     },
@@ -1923,26 +1923,26 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798722417,
-        "e": 1798731685,
-        "t": "VT - Superliga de Vôlei Masculino: Sesi Bauru x Suzano",
+        "s": 1798731688,
+        "e": 1798737399,
+        "t": "VT - Superliga de Vôlei Feminino: Sesi Bauru x Praia Clube",
         "c": "team sports",
-        "d": "Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
+        "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
       },
       "next": [
-        {
-          "s": 1798731688,
-          "e": 1798737399,
-          "t": "VT - Superliga de Vôlei Feminino: Sesi Bauru x Praia Clube",
-          "c": "team sports",
-          "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
-        },
         {
           "s": 1798737401,
           "e": 1798747540,
           "t": "VT - Mundial de Clubes de Vôlei Masculino: Aluron Cmc Warta Zawiercie (POL) x Campinas (BRA)",
           "c": "team sports",
           "d": "Os melhores clubes do mundo disputam o título no Mundial de Clubes Masculino de Vôlei, com jogos de alto nível e emoção garantida!"
+        },
+        {
+          "s": 1798747543,
+          "e": 1798753793,
+          "t": "Giro da Rodada: Brasileirão 2026",
+          "c": "sports (general)",
+          "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
         }
       ]
     },
@@ -1951,26 +1951,26 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798730490,
-        "e": 1798732257,
-        "t": "Campeonato Brasileiro de Futebol: Mirassol x Vitória",
+        "s": 1798734086,
+        "e": 1798737300,
+        "t": "Giro da Rodada: Brasileirão 2026",
         "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
       },
       "next": [
         {
-          "s": 1798732260,
-          "e": 1798734085,
-          "t": "Campeonato Brasileiro de Futebol: Bahia x Remo",
+          "s": 1798737307,
+          "e": 1798739076,
+          "t": "Campeonato Brasileiro de Futebol: Corinthians x Fluminense",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798734086,
-          "e": 1798737300,
-          "t": "Giro da Rodada: Brasileirão 2026",
+          "s": 1798739077,
+          "e": 1798740897,
+          "t": "Campeonato Brasileiro de Futebol: Vitória x Cruzeiro",
           "c": "sports (general)",
-          "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2147,8 +2147,8 @@
       "key": "premiere8",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere8.br.webp",
       "now": {
-        "s": 1798694616,
-        "e": 1798781016,
+        "s": 1798732919,
+        "e": 1798819319,
         "t": "Programação não disponível",
         "c": "NEWS",
         "d": "⏱ 1440 mins | 🎭 Informativo, Jornalismo Sem grade publicada nas fontes consultadas."
@@ -2160,8 +2160,8 @@
       "key": "premiere9",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere9.br.webp",
       "now": {
-        "s": 1798694616,
-        "e": 1798781016,
+        "s": 1798732919,
+        "e": 1798819319,
         "t": "Programação não disponível",
         "c": "NEWS",
         "d": "⏱ 1440 mins | 🎭 Informativo, Jornalismo Sem grade publicada nas fontes consultadas."
@@ -2173,24 +2173,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798729200,
-        "e": 1798731000,
-        "t": "Bahia x Remo",
+        "s": 1798731000,
+        "e": 1798734600,
+        "t": "Giro da Rodada: Brasileirão",
         "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
       },
       "next": [
-        {
-          "s": 1798731000,
-          "e": 1798734600,
-          "t": "Giro da Rodada: Brasileirão",
-          "c": "sports (general)",
-          "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
-        },
         {
           "s": 1798734600,
           "e": 1798736400,
           "t": "Corinthians x Fluminense",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798736400,
+          "e": 1798738200,
+          "t": "Vitória x Cruzeiro",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2201,23 +2201,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798728600,
-        "e": 1798731480,
-        "t": "C.S.I. Miami",
-        "d": "Um tornado atinge uma cena de crime, prejudicando a prova e colocando Ryan e Walter em grave perigo."
+        "s": 1798731480,
+        "e": 1798740540,
+        "t": "O Exterminador do Futuro 2 - O Julgamento",
+        "d": "A inteligência artificial Skynet envia o T-1000, um novo modelo de androide, para assassinar o jovem John Connor, líder dos humanos no futuro."
       },
       "next": [
-        {
-          "s": 1798731480,
-          "e": 1798740540,
-          "t": "O Exterminador do Futuro 2 - O Julgamento",
-          "d": "A inteligência artificial Skynet envia o T-1000, um novo modelo de androide, para assassinar o jovem John Connor, líder dos humanos no futuro."
-        },
         {
           "s": 1798740540,
           "e": 1798747740,
           "t": "Um Tira no Jardim de Infância",
           "d": "Um policial está na cola do traficante Cullen. Para pegá-lo, ele finge ser professor de um colégio. Além de lidar com as crianças, ele se apaixona pela professora."
+        },
+        {
+          "s": 1798747740,
+          "e": 1798754280,
+          "t": "Risco Máximo",
+          "d": "O policial Alain Moreau descobre que tinha um irmão gêmeo quando este é brutalmente assassinado. Ao assumir a identidade do irmão e buscar detalhes sobre seu passado, Alain acab..."
         }
       ]
     },
@@ -2254,26 +2254,26 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798721763,
-        "e": 1798733765,
-        "t": "VT - Supercopa de Vôlei Masculino: Campinas x Cruzeiro",
+        "s": 1798733768,
+        "e": 1798741215,
+        "t": "VT - Superliga de Vôlei Feminino: Minas x Praia Clube",
         "c": "team sports",
-        "d": "Não perca a Supercopa Masculina de Vôlei no sportv! As melhores equipes em uma disputa emocionante. Tá no coração, tá no sportv!"
+        "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
       },
       "next": [
-        {
-          "s": 1798733768,
-          "e": 1798741215,
-          "t": "VT - Superliga de Vôlei Feminino: Minas x Praia Clube",
-          "c": "team sports",
-          "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
-        },
         {
           "s": 1798741219,
           "e": 1798743596,
           "t": "Sessão sportv: Sem Bloqueio",
           "c": "sports (general)",
           "d": "O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial."
+        },
+        {
+          "s": 1798743599,
+          "e": 1798748977,
+          "t": "São Silvestre: Corrida Internacional São Silvestre",
+          "c": "sports (general)",
+          "d": "CORRIDA INTERNACIONAL DE SÃO SILVESTRE: Os maiores fundistas do mundo fecham o ano nas ruas de São Paulo."
         }
       ]
     },
@@ -2282,26 +2282,26 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798730069,
-        "e": 1798733323,
-        "t": "Faixa Olímpica: Clássicas – Tênis Masculino Rio 2016",
-        "c": "sports (general)",
-        "d": "Não perca Olympic Channel, um programa que aborda o mundo olímpico."
+        "s": 1798733325,
+        "e": 1798742517,
+        "t": "VT - Rio Open",
+        "c": "tennis/squash",
+        "d": "Alguns dos maiores nomes do tênis brasileiro estão na disputa do Aberto de Tênis do Rio de Janeiro e você confere todas as emoções da competição aqui na tela do seu Canal Campeã..."
       },
       "next": [
-        {
-          "s": 1798733325,
-          "e": 1798742517,
-          "t": "VT - Rio Open",
-          "c": "tennis/squash",
-          "d": "Alguns dos maiores nomes do tênis brasileiro estão na disputa do Aberto de Tênis do Rio de Janeiro e você confere todas as emoções da competição aqui na tela do seu Canal Campeã..."
-        },
         {
           "s": 1798742522,
           "e": 1798749580,
           "t": "VT - Rio Open: Duplas",
           "c": "tennis/squash",
           "d": "Alguns dos maiores nomes do tênis brasileiro estão na disputa do Aberto de Tênis do Rio de Janeiro e você confere todas as emoções da competição aqui na tela do seu Canal Campeã..."
+        },
+        {
+          "s": 1798749582,
+          "e": 1798756200,
+          "t": "Fórmula 1: Gp Do Catar",
+          "c": "sports (general)",
+          "d": "Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!"
         }
       ]
     },
@@ -2310,11 +2310,11 @@
       "key": "sportv4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Sportv4.br.webp",
       "now": {
-        "s": 1798687416,
-        "e": 1798781016,
-        "t": "Remo x Coritiba - Campeonato Brasileiro",
+        "s": 1798725719,
+        "e": 1798819319,
+        "t": "Fulham x Arsenal",
         "c": "SPORTS",
-        "d": "⏱ 1560 mins | 🎭 Esporte, Futebol Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante! 📺 HD"
+        "d": "🟢 Livre para todos os públicos ⏱ 1560 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 18 · Craven Cottage · Placar: 1 x 2 📺 HD"
       },
       "next": []
     },
@@ -2323,23 +2323,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798730160,
-        "e": 1798731540,
+        "s": 1798732920,
+        "e": 1798734360,
         "t": "Todo Mundo Odeia o Chris",
-        "d": "Chris tenta ajudar Malvo, um criminoso de carreira que recentemente foi libertado da prisão, dando uma virada na sua vida e levando-o de volta para a escola."
+        "d": "Depois de descobrir que Tasha (atriz convidada Paige Hurd) frequenta festas em que se brinca de \"girar a garrafa\", Chris quer ser convidado para a próxima e, finalmente, dar seu..."
       },
       "next": [
         {
-          "s": 1798731540,
-          "e": 1798732920,
+          "s": 1798734360,
+          "e": 1798735800,
           "t": "Todo Mundo Odeia o Chris",
-          "d": "Chris decide comprar para sua mãe um perfume caro como presente do Dia das Mães para agradecer por tudo o que ela já havia feito por ele."
+          "d": "Quando Tasha termina o namoro, Chris fica muito feliz ao se meter na história e servir como seu acompanhante na Cerimônia de Páscoa, mas primeiro ele vai ter que dar um jeito de..."
         },
         {
-          "s": 1798732920,
-          "e": 1798734360,
+          "s": 1798735800,
+          "e": 1798737240,
           "t": "Todo Mundo Odeia o Chris",
-          "d": "Depois de descobrir que Tasha (atriz convidada Paige Hurd) frequenta festas em que se brinca de \"girar a garrafa\", Chris quer ser convidado para a próxima e, finalmente, dar seu..."
+          "d": "Chris e Greg estavam sem pares para o baile do nono ano, até que Greg recebe um convite, deixando Chris no papel de estranho no ninho. A sra. Morello sugere que Chris convide a..."
         }
       ]
     },
@@ -2348,23 +2348,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798729980,
-        "e": 1798732920,
-        "t": "Reis",
-        "d": "Davi se prontifica para lutar contra Golias. Com a funda, o ungido de Deus arremessa uma pedra contra o gigante e o derrota. Saul, Abner e Jônatas parabenizam Davi pelo grande f..."
+        "s": 1798732920,
+        "e": 1798736580,
+        "t": "A Promessa",
+        "d": "Salvador confessa a María Fernández o motivo pelo qual estava agindo de forma tão estranha. Além disso, um novo sacerdote chega a Luján."
       },
       "next": [
-        {
-          "s": 1798732920,
-          "e": 1798736580,
-          "t": "A Promessa",
-          "d": "Salvador confessa a María Fernández o motivo pelo qual estava agindo de forma tão estranha. Além disso, um novo sacerdote chega a Luján."
-        },
         {
           "s": 1798736580,
           "e": 1798740240,
           "t": "A Promessa",
           "d": "Jana conta a Manuel sobre Pía, e Catalina pede a ele que diga a seus pais que ela foi procurar Pelayo."
+        },
+        {
+          "s": 1798740240,
+          "e": 1798743180,
+          "t": "Iludida",
+          "d": "Volkan percebe que Asya é um sonho impossível e decide partir para outra. Asya e Derya bolam um plano para que Volkan pense que os sentimentos de Asya por ele são verdadeiros."
         }
       ]
     },
@@ -2373,23 +2373,51 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798730580,
-        "e": 1798733280,
+        "s": 1798733280,
+        "e": 1798736040,
         "t": "Major Crimes",
-        "d": "Major Crimes investiga o assassinato de uma topmodel com estreita relação com um fotógrafo de celebridades. Raydor e Rusty são intimados."
+        "d": "Na primeira ronda sozinho como Oficial Reserva, Buzz encontra um corpo no quarto de um hotel, ameaçando, entre outras coisas, os planos de Flynn e Provenza de levar o esquadrão..."
       },
       "next": [
-        {
-          "s": 1798733280,
-          "e": 1798736040,
-          "t": "Major Crimes",
-          "d": "Na primeira ronda sozinho como Oficial Reserva, Buzz encontra um corpo no quarto de um hotel, ameaçando, entre outras coisas, os planos de Flynn e Provenza de levar o esquadrão..."
-        },
         {
           "s": 1798736040,
           "e": 1798738800,
           "t": "Law & Order SVU",
           "d": "A investigação do abandono de um bebê leva os detetives a um homem com mais de 20 crianças e um passado negro."
+        },
+        {
+          "s": 1798738800,
+          "e": 1798741620,
+          "t": "Law & Order SVU",
+          "d": "Jonah Dekker, promotor de Los Angeles, vai a Nova York defender seu primo que é acusado de estupro. Porém, o caso parece envolver uma vingança familiar e, por isso, se mostra mu..."
+        }
+      ]
+    },
+    {
+      "channel": "UFC",
+      "key": "ufc",
+      "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
+      "now": {
+        "s": 1798730894,
+        "e": 1798747607,
+        "t": "UFC 327",
+        "c": "SPORTS",
+        "d": "⏱ 279 mins | 🎭 Esporte, Luta O UFC 327: Prochazka x Ulberg aconteceu no dia 11 de Abril de 2026, no Kaseya Center, em Miami 📺 HD"
+      },
+      "next": [
+        {
+          "s": 1798747607,
+          "e": 1798751213,
+          "t": "Moreno x Pantoja 2",
+          "c": "DRAMA",
+          "d": "⏱ 60 mins | 🎭 Séries, Esporte No UFC 290, Brandon Moreno enfrentou um teste difícil como campeão em uma revanche contra Alexandre Pantoja"
+        },
+        {
+          "s": 1798751213,
+          "e": 1798754811,
+          "t": "Khabib x McGregor",
+          "c": "DRAMA",
+          "d": "⏱ 60 mins | 🎭 Séries, Esporte O UFC 229 trouxe aos fãs a luta que eles tanto esperavam: Khabib x Conor. Com a rivalidade em seu auge"
         }
       ]
     },
@@ -2398,26 +2426,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798729200,
-        "e": 1798731300,
-        "t": "Ted: Procura-se Susan Desesperadamente",
+        "s": 1798734000,
+        "e": 1798736700,
+        "t": "House: Bebês E Águas Para Banho",
         "c": "sports (general)",
-        "d": "Blaire pede a Matty e Susan que deixem Ted ser seu terapeuta matrimonial; Susan segue uma antiga carreira."
+        "d": "Vogler tenta demitir House enquanto ele trata um bebê que não consegue ganhar peso e uma mulher grávida que está com câncer."
       },
       "next": [
         {
-          "s": 1798731300,
-          "e": 1798734000,
-          "t": "House: O Exemplo",
+          "s": 1798736700,
+          "e": 1798739400,
+          "t": "House: Crianças",
           "c": "sports (general)",
-          "d": "Para que House não tenha que demitir um dos membros de sua equipe, Vogler pede que ele trate um senador e faça um discurso a favor de um novo remédio de sua indústria."
+          "d": "Durante uma epidemia de meningite que se espalha por toda a clínica, House se concentra em um único paciente: uma menina de 12 anos, cujos sintomas não se parecem com os de nenh..."
         },
         {
-          "s": 1798734000,
-          "e": 1798736700,
-          "t": "House: Bebês E Águas Para Banho",
+          "s": 1798739400,
+          "e": 1798742100,
+          "t": "House: O Amor Dói",
           "c": "sports (general)",
-          "d": "Vogler tenta demitir House enquanto ele trata um bebê que não consegue ganhar peso e uma mulher grávida que está com câncer."
+          "d": "House aparentemente causa um derrame em um paciente, mas o principal assunto na clínica é o iminente romance de House e Cameron."
         }
       ]
     },
@@ -2426,22 +2454,22 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798724700,
-        "e": 1798731000,
-        "t": "Fenerbahçe x Panathinaikos - Euroliga de Basquete : Fenerbahçe x Panathinaikos",
-        "d": "Acompanhe as emoções do principal torneio entre clubes europeus de basquete masculino."
+        "s": 1798731000,
+        "e": 1798738200,
+        "t": "Triathlon World Tour - Etapa do Catar - Masculino : Etapa do Catar - Masculino",
+        "d": "As emoções do circuito mundial de triatlo, com provas em percursos de 100 km espalhadas pelo mundo."
       },
       "next": [
-        {
-          "s": 1798731000,
-          "e": 1798738200,
-          "t": "Triathlon World Tour - Etapa do Catar - Masculino : Etapa do Catar - Masculino",
-          "d": "As emoções do circuito mundial de triatlo, com provas em percursos de 100 km espalhadas pelo mundo."
-        },
         {
           "s": 1798738200,
           "e": 1798742700,
           "t": "Jogo das Lendas: Brasil x Polônia - Desafio Internacional de Futsal : Jogo das Lendas: Brasil x Polônia"
+        },
+        {
+          "s": 1798742700,
+          "e": 1798750800,
+          "t": "Atletismo - Ultimate Championship - Etapa de Budapeste - Ultimate Championship - Etapa de Budapeste",
+          "d": "Cobertura completa do melhor do atletismo mundial."
         }
       ]
     }
