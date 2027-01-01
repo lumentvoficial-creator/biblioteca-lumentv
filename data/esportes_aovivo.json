@@ -1,17 +1,44 @@
 {
-  "updatedAt": 1798839429,
+  "updatedAt": 1798841687,
   "publicMetadataOnly": true,
   "liveNow": [
+    {
+      "eventId": "401893042",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "IN_PROGRESS",
+      "clock": "2:36",
+      "startTime": "2027-01-01T19:00:00Z",
+      "homeTeam": {
+        "name": "Nashville Predators",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+      },
+      "awayTeam": {
+        "name": "Florida Panthers",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+      },
+      "broadcastInfo": "ESPN+ / Scripps Sports",
+      "suggestedChannels": [
+        "ESPN+",
+        "Scripps Sports",
+        "Disney+"
+      ],
+      "venue": "Bridgestone Arena"
+    }
+  ],
+  "upcomingToday": [
     {
       "eventId": "401879182",
       "sport": "Futebol",
       "league": "Premier League",
-      "status": "IN_PROGRESS",
-      "clock": "67'",
+      "status": "SCHEDULED",
+      "clock": "",
       "startTime": "2027-01-01T20:00:00Z",
       "homeTeam": {
         "name": "Leeds United",
-        "score": "3",
+        "score": "0",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       },
       "awayTeam": {
@@ -27,36 +54,11 @@
       "venue": "Elland Road"
     },
     {
-      "eventId": "401893042",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "IN_PROGRESS",
-      "clock": "4:23",
-      "startTime": "2027-01-01T19:00:00Z",
-      "homeTeam": {
-        "name": "Nashville Predators",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
-      },
-      "awayTeam": {
-        "name": "Florida Panthers",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
-      },
-      "broadcastInfo": "ESPN+ / Scripps Sports",
-      "suggestedChannels": [
-        "ESPN+",
-        "Scripps Sports",
-        "Disney+"
-      ],
-      "venue": "Bridgestone Arena"
-    },
-    {
       "eventId": "401893043",
       "sport": "Hóquei",
       "league": "NHL",
-      "status": "IN_PROGRESS",
-      "clock": "4:16",
+      "status": "SCHEDULED",
+      "clock": "",
       "startTime": "2027-01-01T20:00:00Z",
       "homeTeam": {
         "name": "Chicago Blackhawks",
@@ -76,9 +78,7 @@
         "Disney+"
       ],
       "venue": "United Center"
-    }
-  ],
-  "upcomingToday": [
+    },
     {
       "eventId": "401893044",
       "sport": "Hóquei",
@@ -1035,33 +1035,6 @@
       "venue": "State Farm Arena"
     },
     {
-      "eventId": "401873158",
-      "sport": "Futebol americano",
-      "league": "NFL",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-03T01:00:00Z",
-      "homeTeam": {
-        "name": "Los Angeles Chargers",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      },
-      "awayTeam": {
-        "name": "Kansas City Chiefs",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-      },
-      "broadcastInfo": "Peacock",
-      "suggestedChannels": [
-        "Peacock",
-        "ESPN",
-        "Disney+",
-        "CazéTV",
-        "Band"
-      ],
-      "venue": "SoFi Stadium"
-    },
-    {
       "eventId": "401910246",
       "sport": "Basquete",
       "league": "NBA",
@@ -1119,6 +1092,33 @@
         "Band"
       ],
       "venue": "Paycom Center"
+    },
+    {
+      "eventId": "401873158",
+      "sport": "Futebol americano",
+      "league": "NFL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Los Angeles Chargers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "name": "Kansas City Chiefs",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+      },
+      "broadcastInfo": "Peacock",
+      "suggestedChannels": [
+        "Peacock",
+        "ESPN",
+        "Disney+",
+        "CazéTV",
+        "Band"
+      ],
+      "venue": "SoFi Stadium"
     },
     {
       "eventId": "401910248",
@@ -1256,30 +1256,6 @@
       "venue": "Estadio de la Cerámica"
     },
     {
-      "eventId": "401879183",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-03T14:00:00Z",
-      "homeTeam": {
-        "name": "Chelsea",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-      },
-      "awayTeam": {
-        "name": "Newcastle United",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Stamford Bridge"
-    },
-    {
       "eventId": "401874830",
       "sport": "Futebol",
       "league": "Serie A Itália",
@@ -1328,6 +1304,30 @@
         "CazéTV"
       ],
       "venue": "Stadio Friuli"
+    },
+    {
+      "eventId": "401879183",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T14:00:00Z",
+      "homeTeam": {
+        "name": "Chelsea",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "awayTeam": {
+        "name": "Newcastle United",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Stamford Bridge"
     },
     {
       "eventId": "401876366",
@@ -2465,23 +2465,23 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798834563,
-        "e": 1798841763,
+        "s": 1798840770,
+        "e": 1798847970,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798841763,
-          "e": 1798848963,
+          "s": 1798847970,
+          "e": 1798855170,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         },
         {
-          "s": 1798848963,
-          "e": 1798856163,
+          "s": 1798855170,
+          "e": 1798862370,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
@@ -2521,25 +2521,24 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798833000,
-        "e": 1798840800,
-        "t": "Leeds x Everton - ao vivo",
+        "s": 1798840800,
+        "e": 1798844400,
+        "t": "Sportscenter - ao vivo",
         "c": "live broadcast",
-        "d": "Leeds e Everton jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Elland Road, em Leeds, Inglaterra."
+        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
-        {
-          "s": 1798840800,
-          "e": 1798844400,
-          "t": "Sportscenter - ao vivo",
-          "c": "live broadcast",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
         {
           "s": 1798844400,
           "e": 1798848000,
           "t": "Ecos da Libertadores",
           "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
+        },
+        {
+          "s": 1798848000,
+          "e": 1798849800,
+          "t": "Premier League Stories",
+          "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
         }
       ]
     },
@@ -2574,23 +2573,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798837800,
-        "e": 1798841400,
+        "s": 1798841400,
+        "e": 1798850400,
         "t": "BYU x Geórgia - ao vivo",
         "c": "live broadcast",
         "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
         {
-          "s": 1798841400,
-          "e": 1798850400,
-          "t": "BYU x Geórgia - ao vivo",
-          "c": "live broadcast",
-          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
-        },
-        {
           "s": 1798850400,
           "e": 1798851000,
+          "t": "Futebol Americano Universitário - ao vivo",
+          "c": "live broadcast",
+          "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
+        },
+        {
+          "s": 1798851000,
+          "e": 1798851600,
           "t": "Futebol Americano Universitário - ao vivo",
           "c": "live broadcast",
           "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
@@ -2602,23 +2601,23 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798831800,
-        "e": 1798840800,
-        "t": "Nascar Cup Series: Play-offs: GP de Bristol",
-        "d": "A categoria mais importante e famosa do automobilismo americano é pura adrenalina. Circuitos ovais, stock cars e pilotos que não têm medo de pisar fundo."
+        "s": 1798840800,
+        "e": 1798842600,
+        "t": "Premier League Stories",
+        "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
       },
       "next": [
-        {
-          "s": 1798840800,
-          "e": 1798842600,
-          "t": "Premier League Stories",
-          "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
-        },
         {
           "s": 1798842600,
           "e": 1798844400,
           "t": "Inside Serie A",
           "d": "Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!"
+        },
+        {
+          "s": 1798844400,
+          "e": 1798851600,
+          "t": "Burnley x Sheffield United",
+          "d": "Burnley e Sheffield United jogam pela 25ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Turf Moor, em Burnley, Reino Unido."
         }
       ]
     },
@@ -2705,24 +2704,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798837800,
-        "e": 1798839615,
-        "t": "Campeonato Brasileiro de Futebol: Corinthians x Mirassol",
-        "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "s": 1798839617,
+        "e": 1798843119,
+        "t": "Retrô - Brasileirão: Fluminense x Santos",
+        "c": "football/soccer",
+        "d": "Reveja partidas históricas do seu esporte favorito!"
       },
       "next": [
-        {
-          "s": 1798839617,
-          "e": 1798843119,
-          "t": "Retrô - Brasileirão: Fluminense x Santos",
-          "c": "football/soccer",
-          "d": "Reveja partidas históricas do seu esporte favorito!"
-        },
         {
           "s": 1798843122,
           "e": 1798844762,
           "t": "Campeonato Brasileiro de Futebol: Bragantino x Santos",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798846200,
+          "e": 1798847999,
+          "t": "Campeonato Brasileiro de Futebol: Chapecoense x Mirassol",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2733,23 +2732,23 @@
       "key": "premiere2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere2.br.webp",
       "now": {
-        "s": 1798837200,
-        "e": 1798840800,
+        "s": 1798840800,
+        "e": 1798851600,
         "t": "Com o PREMIERE dá jogo!",
         "c": "sports (general)",
         "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": [
         {
-          "s": 1798840800,
-          "e": 1798851600,
+          "s": 1798851600,
+          "e": 1798858800,
           "t": "Com o PREMIERE dá jogo!",
           "c": "sports (general)",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
         },
         {
-          "s": 1798851600,
-          "e": 1798858800,
+          "s": 1798858800,
+          "e": 1798866000,
           "t": "Com o PREMIERE dá jogo!",
           "c": "sports (general)",
           "d": "Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
@@ -2901,8 +2900,8 @@
       "key": "premiere8",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere8.br.webp",
       "now": {
-        "s": 1798805763,
-        "e": 1798892163,
+        "s": 1798840770,
+        "e": 1798927170,
         "t": "Programação não disponível",
         "c": "NEWS",
         "d": "⏱ 1440 mins | 🎭 Informativo, Jornalismo Sem grade publicada nas fontes consultadas."
@@ -2914,8 +2913,8 @@
       "key": "premiere9",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere9.br.webp",
       "now": {
-        "s": 1798805763,
-        "e": 1798892163,
+        "s": 1798840770,
+        "e": 1798927170,
         "t": "Programação não disponível",
         "c": "NEWS",
         "d": "⏱ 1440 mins | 🎭 Informativo, Jornalismo Sem grade publicada nas fontes consultadas."
@@ -2980,26 +2979,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798839000,
-        "e": 1798840799,
+        "s": 1798840800,
+        "e": 1798842599,
         "t": "Sessão sportv: Léo Batista, a voz marcante - Episódio",
         "c": "sports (general)",
         "d": "Relembre a emocionante história de Léo Batista, o homem da voz marcante, o primeiro jornalista a apresentar o Globo Esporte."
       },
       "next": [
         {
-          "s": 1798840800,
-          "e": 1798842599,
-          "t": "Sessão sportv: Léo Batista, a voz marcante - Episódio",
-          "c": "sports (general)",
-          "d": "Relembre a emocionante história de Léo Batista, o homem da voz marcante, o primeiro jornalista a apresentar o Globo Esporte."
-        },
-        {
           "s": 1798842600,
           "e": 1798848899,
           "t": "Sessão sportv: Zico - O Samurai De Quintino",
           "c": "sports (general)",
           "d": "Zico, o Samurai de Quintino investiga a personalidade do craque por seu arquivo inédito, revelando histórias do Flamengo, Seleção e Japão, entre disciplina e legado."
+        },
+        {
+          "s": 1798848900,
+          "e": 1798851599,
+          "t": "Sessão sportv: Artilheiros - Zico",
+          "c": "sports (general)",
+          "d": "Zico e o Clube de Regatas do Flamengo se confundem. O Galinho de Quintino virou lenda com técnica e liderança, conquistou o mundo e se tornou símbolo eterno do futebol brasileiro."
         }
       ]
     },
@@ -3064,11 +3063,11 @@
       "key": "sportv4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Sportv4.br.webp",
       "now": {
-        "s": 1798798563,
-        "e": 1798892163,
-        "t": "Grêmio x Flamengo - Campeonato Brasileiro",
-        "c": "SPORTS",
-        "d": "⏱ 1560 mins | 🎭 Futebol, Esporte Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante! 📺 HD"
+        "s": 1798833570,
+        "e": 1798927170,
+        "t": "Com o PREMIERE dá jogo!",
+        "c": "ENTERTAINMENT",
+        "d": "⏱ 1560 mins | 🎭 Futebol, Entretenimento Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!"
       },
       "next": []
     },
@@ -3127,23 +3126,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798836780,
-        "e": 1798839600,
+        "s": 1798839600,
+        "e": 1798842360,
         "t": "Cold Case",
         "d": "A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os \"Cold Cases\", os casos de crimes antigos que nunca fo..."
       },
       "next": [
         {
-          "s": 1798839600,
-          "e": 1798842360,
-          "t": "Cold Case",
-          "d": "A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os \"Cold Cases\", os casos de crimes antigos que nunca fo..."
-        },
-        {
           "s": 1798842360,
           "e": 1798845120,
           "t": "Cold Case",
           "d": "A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os \"Cold Cases\", os casos de crimes antigos que nunca fo..."
+        },
+        {
+          "s": 1798845120,
+          "e": 1798847880,
+          "t": "The Mentalist",
+          "d": "Pela primeira vez, o agente Hightower e Patrick Jane trabalham juntos desde que Lisbon foi feriada durante a investigação da morte de um mineiro."
         }
       ]
     },
@@ -3151,27 +3150,21 @@
       "channel": "UFC",
       "key": "ufc",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
-      "now": {
-        "s": 1798828549,
-        "e": 1798839858,
-        "t": "Aston Villa x Liverpool",
-        "c": "SPORTS",
-        "d": "⏱ 188 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 18 · Villa Park · Placar: 2 x 5"
-      },
+      "now": null,
       "next": [
         {
           "s": 1798848438,
           "e": 1798865291,
           "t": "PFN7: Moicano x Duncan",
           "c": "DRAMA",
-          "d": "⏱ 281 mins | 🎭 Esporte, Séries O PFN: Moicano x Duncan aconteceu no dia 04 de Abril de 2026, no META Apex, em Las Vegas"
+          "d": "⏱ 281 mins | 🎭 Séries, Esporte O PFN: Moicano x Duncan aconteceu no dia 04 de Abril de 2026, no META Apex, em Las Vegas"
         },
         {
           "s": 1798865291,
           "e": 1798875819,
           "t": "UFC Reloaded: UFC 326 - Holloway x Oliveira 2",
           "c": "DRAMA",
-          "d": "⏱ 175 mins | 🎭 DRAMA, Esporte Determinado a vingar uma derrota no início da carreira, Charles Oliveira encara Max Holloway pelo cinturão BMF"
+          "d": "⏱ 175 mins | 🎭 Séries, Esporte Determinado a vingar uma derrota no início da carreira, Charles Oliveira encara Max Holloway pelo cinturão BMF"
         }
       ]
     },
@@ -3180,26 +3173,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798838100,
-        "e": 1798840800,
+        "s": 1798840800,
+        "e": 1798843500,
         "t": "Captivated",
         "c": "sports (general)",
-        "d": "Rachel é uma mãe solo com um filho pequeno, Liam. Eles estão na linha da pobreza, mas ela trabalha todas as horas do dia como faxineira para sustentá-lo."
+        "d": "À medida que Elliot e Rachel passam mais tempo juntos, fica claro que eles estão se sentindo atraídos um pelo outro."
       },
       "next": [
-        {
-          "s": 1798840800,
-          "e": 1798843500,
-          "t": "Captivated",
-          "c": "sports (general)",
-          "d": "À medida que Elliot e Rachel passam mais tempo juntos, fica claro que eles estão se sentindo atraídos um pelo outro."
-        },
         {
           "s": 1798843500,
           "e": 1798845900,
           "t": "Hotel Costiera: Bruno",
           "c": "sports (general)",
           "d": "Alice agora está em sérios apuros, mantida refém por uma gangue de ladrões que querem usá-la para roubar um colar inestimável em um leilão realizado na Villa Costiera."
+        },
+        {
+          "s": 1798845900,
+          "e": 1798848600,
+          "t": "Hotel Costiera: Alice",
+          "c": "sports (general)",
+          "d": "DD, sua equipe e a família de Alice precisam colaborar para elaborar um plano para entregar o colar à gangue que a mantém como refém. Mas, apesar das intrigas, o leilão fica int..."
         }
       ]
     },
