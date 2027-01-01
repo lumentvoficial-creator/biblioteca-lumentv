@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798818526,
+  "updatedAt": 1798821980,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -2341,26 +2341,24 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798811100,
-        "e": 1798819200,
-        "t": "Neom x Al-Ahli - ao vivo",
+        "s": 1798820100,
+        "e": 1798828200,
+        "t": "Al-Nassr x Al-Hilal - ao vivo",
         "c": "live broadcast",
-        "d": "O BandSports vai transmitir a temporada 2026/2027 da Liga Saudita de Futebol. O principal torneio da Arábia Saudita contará com estrelas como Cristiano Ronaldo, Karim Benzema, S..."
+        "d": "Torneio da principal liga de futebol profissional da Arábia Saudita."
       },
       "next": [
         {
-          "s": 1798819200,
-          "e": 1798820100,
-          "t": "Pré-jogo - ao vivo",
-          "c": "live broadcast",
-          "d": "O Pré-Jogo aciona repórteres e comentaristas para uma rodada de informações e análises das partidas prestes a começar e atualiza as chances de cada time."
+          "s": 1798828200,
+          "e": 1798831800,
+          "t": "Especial Bandsports: Gabriel Jesus",
+          "d": "O Especial Bandsports faz um especial ao jogador Gabriel Jesus."
         },
         {
-          "s": 1798820100,
-          "e": 1798828200,
-          "t": "Al-Nassr x Al-Hilal - ao vivo",
-          "c": "live broadcast",
-          "d": "Torneio da principal liga de futebol profissional da Arábia Saudita."
+          "s": 1798831800,
+          "e": 1798833600,
+          "t": "The Golf Brasil",
+          "d": "No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe."
         }
       ]
     },
@@ -2369,23 +2367,23 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798812963,
-        "e": 1798820163,
+        "s": 1798820163,
+        "e": 1798827363,
         "t": "Replays e compactos",
         "c": "SPORTS",
         "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
       },
       "next": [
         {
-          "s": 1798820163,
-          "e": 1798827363,
+          "s": 1798827363,
+          "e": 1798834563,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
         },
         {
-          "s": 1798827363,
-          "e": 1798834563,
+          "s": 1798834563,
+          "e": 1798841763,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
@@ -2453,24 +2451,25 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798813800,
-        "e": 1798821000,
-        "t": "Tottenham Hotspur x Brighton & Hove Albion",
-        "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
+        "s": 1798821000,
+        "e": 1798822800,
+        "t": "Show da Rodada da EFL",
+        "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
       },
       "next": [
-        {
-          "s": 1798821000,
-          "e": 1798822800,
-          "t": "Show da Rodada da EFL",
-          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
-        },
         {
           "s": 1798822800,
           "e": 1798823400,
           "t": "Futebol Americano Universitário - ao vivo",
           "c": "live broadcast",
           "d": "Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL."
+        },
+        {
+          "s": 1798823400,
+          "e": 1798827000,
+          "t": "Iowa x Notre Dame - ao vivo",
+          "c": "live broadcast",
+          "d": "Sinopse não disponível."
         }
       ]
     },
@@ -2504,23 +2503,23 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798812000,
-        "e": 1798819200,
-        "t": "Aston Villa x Liverpool",
+        "s": 1798819200,
+        "e": 1798826400,
+        "t": "Newcastle x Nottingham Forest",
         "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
       },
       "next": [
-        {
-          "s": 1798819200,
-          "e": 1798826400,
-          "t": "Newcastle x Nottingham Forest",
-          "d": "Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo."
-        },
         {
           "s": 1798826400,
           "e": 1798828200,
           "t": "Especial: Parla Cannavaro - 20 Anos do Tetra Azzurro",
           "d": "Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN."
+        },
+        {
+          "s": 1798828200,
+          "e": 1798830000,
+          "t": "Show da Rodada da EFL",
+          "d": "Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra."
         }
       ]
     },
@@ -2607,26 +2606,26 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798816849,
-        "e": 1798818551,
-        "t": "Campeonato Brasileiro de Futebol: Coritiba x Grêmio",
+        "s": 1798820325,
+        "e": 1798823800,
+        "t": "Giro da Rodada: Brasileirão 2026",
         "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
       },
       "next": [
         {
-          "s": 1798818554,
-          "e": 1798820323,
-          "t": "Campeonato Brasileiro de Futebol: Flamengo x Atlético-MG",
+          "s": 1798823806,
+          "e": 1798825564,
+          "t": "Campeonato Brasileiro de Futebol: Bragantino x Chapecoense",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798820325,
-          "e": 1798823800,
-          "t": "Giro da Rodada: Brasileirão 2026",
+          "s": 1798825565,
+          "e": 1798827313,
+          "t": "Campeonato Brasileiro de Futebol: Fluminense x Internacional",
           "c": "sports (general)",
-          "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2829,26 +2828,26 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798817400,
-        "e": 1798821000,
-        "t": "Athletico-PR x Corinthians",
+        "s": 1798821000,
+        "e": 1798824600,
+        "t": "Cruzeiro x Coritiba",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798821000,
-          "e": 1798824600,
-          "t": "Cruzeiro x Coritiba",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798824600,
           "e": 1798828200,
           "t": "Remo x Mirassol",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798828200,
+          "e": 1798831800,
+          "t": "Santos x Flamengo",
+          "c": "sports (general)",
+          "d": "Reveja partidas históricas do seu esporte favorito!"
         }
       ]
     },
@@ -2857,23 +2856,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798813080,
-        "e": 1798819800,
-        "t": "Protegendo O Inimigo",
-        "d": "O ex-agente da CIA Tobin Frost, tido como traidor, se entrega e é levado para um abrigo secreto. Quando o local é invadido por mercenários, um agente novato fica com a tarefa de..."
+        "s": 1798819800,
+        "e": 1798825380,
+        "t": "A Colônia",
+        "d": "O agente Quinn fracassa ao tentar capturar um criminoso procurado pela CIA. Mandado para uma colônia de reabilitação, ele conta com a ajuda de um excêntrico traficante para fugi..."
       },
       "next": [
-        {
-          "s": 1798819800,
-          "e": 1798825380,
-          "t": "A Colônia",
-          "d": "O agente Quinn fracassa ao tentar capturar um criminoso procurado pela CIA. Mandado para uma colônia de reabilitação, ele conta com a ajuda de um excêntrico traficante para fugi..."
-        },
         {
           "s": 1798825380,
           "e": 1798832100,
           "t": "Um Tira no Jardim de Infância",
           "d": "Um policial está na cola do traficante Cullen. Para pegá-lo, ele finge ser professor de um colégio. Além de lidar com as crianças, ele se apaixona pela professora."
+        },
+        {
+          "s": 1798832100,
+          "e": 1798838580,
+          "t": "Risco Total",
+          "d": "Gabe é um alpinista atormentado pelo passado. Ao retornar à montanha onde tudo aconteceu se vê intimado a resgatar um grupo perdido."
         }
       ]
     },
@@ -2882,23 +2881,23 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798817938,
-        "e": 1798821000,
-        "t": "Sessão sportv: Galvão: Olha O Que Ele Fez",
-        "c": "sports (general)",
-        "d": "Tanto sucesso mexe com a cabeça. Galvão comete erros, mas sempre em busca do que ele acha que é o melhor. Enfrenta uma onda de rejeição. Mas aprende a rir de si mesmo."
+        "s": 1798821001,
+        "e": 1798824594,
+        "t": "sportv News - ao vivo",
+        "c": "live broadcast",
+        "d": "Inicie o dia atualizado com as noticias do mundo do esporte. Cada detalhe sobre o seu esporte preferido, Os gols da rodada, as últimas do seu time, o que é notícia no Brasil e n..."
       },
       "next": [
         {
-          "s": 1798821001,
-          "e": 1798824594,
-          "t": "sportv News - ao vivo",
-          "c": "live broadcast",
-          "d": "Inicie o dia atualizado com as noticias do mundo do esporte. Cada detalhe sobre o seu esporte preferido, Os gols da rodada, as últimas do seu time, o que é notícia no Brasil e n..."
-        },
-        {
           "s": 1798824596,
           "e": 1798828100,
+          "t": "Sessão sportv: Galvão: Olha O Que Ele Fez",
+          "c": "sports (general)",
+          "d": "Tanto sucesso mexe com a cabeça. Galvão comete erros, mas sempre em busca do que ele acha que é o melhor. Enfrenta uma onda de rejeição. Mas aprende a rir de si mesmo."
+        },
+        {
+          "s": 1798828102,
+          "e": 1798831688,
           "t": "Sessão sportv: Galvão: Olha O Que Ele Fez",
           "c": "sports (general)",
           "d": "Tanto sucesso mexe com a cabeça. Galvão comete erros, mas sempre em busca do que ele acha que é o melhor. Enfrenta uma onda de rejeição. Mas aprende a rir de si mesmo."
@@ -2979,23 +2978,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798817640,
-        "e": 1798819140,
-        "t": "Um Maluco no Pedaço",
-        "d": "O Jazz fica na casa dos Banks porque não tem para onde ir. A Hilary precisa fazer serviço comunitário na clínica após ir à corte e receber uma multa de trânsito, lá ela conhece..."
+        "s": 1798821900,
+        "e": 1798823100,
+        "t": "Todo Mundo Odeia o Chris",
+        "d": "Como calouro do ensino médio, Chris esperava frequentar uma escola com alguma diversidade. Infelizmente, ao chegar lá, ele descobre que a nova diretora, a sra. Morello, colocou-..."
       },
       "next": [
         {
-          "s": 1798819140,
-          "e": 1798820520,
-          "t": "Um Maluco no Pedaço",
-          "d": "O Will tem que ir ao médico para fazer uma tonsilectomia. Lá nós descobrimos que o Will tem medo de hospitais. Os Banks descobrem que o Geoffrey está escrevendo sobre a família..."
+          "s": 1798823100,
+          "e": 1798824420,
+          "t": "Todo Mundo Odeia o Chris",
+          "d": "Chris concorda em ajudar sua colega Angel a melhorar as notas, caso Angel o ajude a chamar a atenção da mais nova paixão de Chris: Maria."
         },
         {
-          "s": 1798820520,
-          "e": 1798821900,
+          "s": 1798824420,
+          "e": 1798825800,
           "t": "Todo Mundo Odeia o Chris",
-          "d": "A animação de Chris para a formatura na escola acaba quando Greg revela que ele vai para outra escola no ano seguinte. Sem querer se separar do seu melhor amigo, Tyler se prepar..."
+          "d": "Chris fica muito feliz ao ser convidado para o baile Tattaglia Homecoming Dance por uma garota bonita, Jenise Huckstable. Mas fica nervoso quando Jenise conta que o pai dela, o..."
         }
       ]
     },
@@ -3004,23 +3003,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798817280,
-        "e": 1798820700,
-        "t": "Reis",
-        "d": "Saul escolhe Rispa como sua nova concubina. O tempo passa, e Davi se torna um homem forte e robusto para sua idade. Saul enxerga Davi como o escolhido por Deus para substituí-lo."
+        "s": 1798820700,
+        "e": 1798824360,
+        "t": "A Promessa",
+        "d": "Jana conta a Manuel sobre Pía, e Catalina pede a ele que diga a seus pais que ela foi procurar Pelayo."
       },
       "next": [
-        {
-          "s": 1798820700,
-          "e": 1798824360,
-          "t": "A Promessa",
-          "d": "Jana conta a Manuel sobre Pía, e Catalina pede a ele que diga a seus pais que ela foi procurar Pelayo."
-        },
         {
           "s": 1798824360,
           "e": 1798827720,
           "t": "A Promessa",
           "d": "A visita de Catalina não tem efeito sobre Pelayo. Por outro lado, María Fernández e Salvador chegam a uma conclusão sobre seu casamento."
+        },
+        {
+          "s": 1798827720,
+          "e": 1798830480,
+          "t": "Iludida",
+          "d": "Asya quer que Volkan se separe de Derin, mas primeiro ele precisa assegurar o seu futuro e o de sua família. Ali presencia algo estranho entre seus pais. Enquanto isso, Derya en..."
         }
       ]
     },
@@ -3029,23 +3028,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798817580,
-        "e": 1798820280,
+        "s": 1798820280,
+        "e": 1798822980,
         "t": "Major Crimes",
-        "d": "Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon..."
+        "d": "Divisão de Crimes Complexos investiga o misterioso desaparecimento de uma adolescente que sumiu enquanto trabalhava como voluntária em um abrigo para mendigos."
       },
       "next": [
-        {
-          "s": 1798820280,
-          "e": 1798822980,
-          "t": "Major Crimes",
-          "d": "Divisão de Crimes Complexos investiga o misterioso desaparecimento de uma adolescente que sumiu enquanto trabalhava como voluntária em um abrigo para mendigos."
-        },
         {
           "s": 1798822980,
           "e": 1798825740,
           "t": "Major Crimes",
           "d": "Quando a Unidade Major Crimes investiga um complicado tiroteio em território de gangues, a Detetive Amy Sykes percebe que precisa proteger e identidade de uma testemunha capaz d..."
+        },
+        {
+          "s": 1798825740,
+          "e": 1798828380,
+          "t": "Major Crimes",
+          "d": "O esquadrão tenta identificar uma possível vítima de assassinato por seus restos esqueléticos, só para verificar que também tem um passado criminoso. Um novo amigo ajuda a Rusty..."
         }
       ]
     },
@@ -3082,26 +3081,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798816800,
-        "e": 1798819500,
-        "t": "Ted: Ele Quer Tudo",
+        "s": 1798819500,
+        "e": 1798822200,
+        "t": "House: Crianças",
         "c": "sports (general)",
-        "d": "À medida que o fim do ano letivo se aproxima, Ted planeja ajudar John a perder a virgindade."
+        "d": "Durante uma epidemia de meningite que se espalha por toda a clínica, House se concentra em um único paciente: uma menina de 12 anos, cujos sintomas não se parecem com os de nenh..."
       },
       "next": [
-        {
-          "s": 1798819500,
-          "e": 1798822200,
-          "t": "House: Crianças",
-          "c": "sports (general)",
-          "d": "Durante uma epidemia de meningite que se espalha por toda a clínica, House se concentra em um único paciente: uma menina de 12 anos, cujos sintomas não se parecem com os de nenh..."
-        },
         {
           "s": 1798822200,
           "e": 1798824900,
           "t": "House: O Amor Dói",
           "c": "sports (general)",
           "d": "House aparentemente causa um derrame em um paciente, mas o principal assunto na clínica é o iminente romance de House e Cameron."
+        },
+        {
+          "s": 1798824900,
+          "e": 1798827600,
+          "t": "House: Três Histórias",
+          "c": "sports (general)",
+          "d": "Stacy Warner, ex-namorada de House, reaparece para buscar ajuda para seu atual marido. Enquanto o médico decide se vai assumir o caso, Cuddy o força a dar aula para os alunos."
         }
       ]
     },
@@ -3110,23 +3109,23 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798811100,
-        "e": 1798819200,
-        "t": "Neom x Al Ahli - Campeonato Saudita de Futebol : Neom x Al Ahli",
+        "s": 1798820400,
+        "e": 1798828200,
+        "t": "Al Nassr x Al Hilal - Campeonato Saudita de Futebol : Al Nassr x Al Hilal",
         "d": "Todas as emoções da principal competição de futebol masculino profissional da Arábia Saudita."
       },
       "next": [
         {
-          "s": 1798819200,
-          "e": 1798820400,
-          "t": "Tapete Verde",
-          "d": "A cobertura pré-jogo e os preparativos finais para grandes partidas de futebol pelo mundo."
+          "s": 1798828200,
+          "e": 1798835400,
+          "t": "Cruzeiro x Corinthians - Copa Libertadores Feminina - Cruzeiro x Corinthians",
+          "d": "Todas as emoções da principal competição entre clubes do futebol feminino da América do Sul."
         },
         {
-          "s": 1798820400,
-          "e": 1798828200,
-          "t": "Al Nassr x Al Hilal - Campeonato Saudita de Futebol : Al Nassr x Al Hilal",
-          "d": "Todas as emoções da principal competição de futebol masculino profissional da Arábia Saudita."
+          "s": 1798835400,
+          "e": 1798839000,
+          "t": "Central Xsports",
+          "d": "Dose diária de informação esportiva do Brasil e do mundo."
         }
       ]
     }
