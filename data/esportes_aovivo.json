@@ -1,286 +1,17 @@
 {
-  "updatedAt": 1798911187,
+  "updatedAt": 1798912963,
   "publicMetadataOnly": true,
   "liveNow": [
-    {
-      "eventId": "401882750",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "IN_PROGRESS",
-      "clock": "76'",
-      "startTime": "2027-01-02T13:00:00Z",
-      "homeTeam": {
-        "name": "Rayo Vallecano",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-      },
-      "awayTeam": {
-        "name": "Atlético de Madrid",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Estadio de Vallecas"
-    },
-    {
-      "eventId": "401875014",
-      "sport": "Futebol",
-      "league": "Serie A Itália",
-      "status": "IN_PROGRESS",
-      "clock": "35'",
-      "startTime": "2027-01-02T14:00:00Z",
-      "homeTeam": {
-        "name": "Fiorentina",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
-      },
-      "awayTeam": {
-        "name": "Lázio",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+",
-        "CazéTV"
-      ],
-      "venue": "Stadio Artemio Franchi"
-    },
-    {
-      "eventId": "401875042",
-      "sport": "Futebol",
-      "league": "Serie A Itália",
-      "status": "IN_PROGRESS",
-      "clock": "34'",
-      "startTime": "2027-01-02T14:00:00Z",
-      "homeTeam": {
-        "name": "Torino",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-      },
-      "awayTeam": {
-        "name": "Venezia",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+",
-        "CazéTV"
-      ],
-      "venue": "Stadio Olimpico Grande Torino"
-    }
-  ],
-  "upcomingToday": [
-    {
-      "eventId": "401879185",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:00:00Z",
-      "homeTeam": {
-        "name": "Arsenal",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-      },
-      "awayTeam": {
-        "name": "Ipswich Town",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Emirates Stadium"
-    },
-    {
-      "eventId": "401879184",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:00:00Z",
-      "homeTeam": {
-        "name": "Brentford",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-      },
-      "awayTeam": {
-        "name": "Crystal Palace",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Gtech Community Stadium"
-    },
-    {
-      "eventId": "401879181",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:00:00Z",
-      "homeTeam": {
-        "name": "Liverpool",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-      },
-      "awayTeam": {
-        "name": "Conventry City",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Anfield"
-    },
-    {
-      "eventId": "401879179",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:00:00Z",
-      "homeTeam": {
-        "name": "Nottingham Forest",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-      },
-      "awayTeam": {
-        "name": "Fulham",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "The City Ground"
-    },
-    {
-      "eventId": "401879178",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:00:00Z",
-      "homeTeam": {
-        "name": "Sunderland",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-      },
-      "awayTeam": {
-        "name": "Hull City",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Stadium of Light"
-    },
-    {
-      "eventId": "401882753",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:15:00Z",
-      "homeTeam": {
-        "name": "Levante",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-      },
-      "awayTeam": {
-        "name": "Valencia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Estadi Ciutat de València"
-    },
-    {
-      "eventId": "401876367",
-      "sport": "Futebol",
-      "league": "Ligue 1",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T16:00:00Z",
-      "homeTeam": {
-        "name": "Brest",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
-      },
-      "awayTeam": {
-        "name": "Marseille",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "ESPN"
-      ],
-      "venue": "Stade Francis-Le Blé"
-    },
-    {
-      "eventId": "401875076",
-      "sport": "Futebol",
-      "league": "Serie A Itália",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T17:00:00Z",
-      "homeTeam": {
-        "name": "AS Roma",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
-      },
-      "awayTeam": {
-        "name": "Frosinone",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+",
-        "CazéTV"
-      ],
-      "venue": "Olimpico"
-    },
     {
       "eventId": "401878729",
       "sport": "Futebol",
       "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
+      "status": "IN_PROGRESS",
+      "clock": "29'",
       "startTime": "2027-01-02T17:30:00Z",
       "homeTeam": {
         "name": "AFC Bournemouth",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "awayTeam": {
@@ -299,6 +30,318 @@
       "eventId": "401882748",
       "sport": "Futebol",
       "league": "La Liga",
+      "status": "IN_PROGRESS",
+      "clock": "28'",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "Real Sociedad",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "awayTeam": {
+        "name": "Osasuna",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Reale Arena"
+    },
+    {
+      "eventId": "401875076",
+      "sport": "Futebol",
+      "league": "Serie A Itália",
+      "status": "IN_PROGRESS",
+      "clock": "45'+2'",
+      "startTime": "2027-01-02T17:00:00Z",
+      "homeTeam": {
+        "name": "AS Roma",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+      },
+      "awayTeam": {
+        "name": "Frosinone",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+",
+        "CazéTV"
+      ],
+      "venue": "Olimpico"
+    },
+    {
+      "eventId": "401879185",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "IN_PROGRESS",
+      "clock": "83'",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Arsenal",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+      },
+      "awayTeam": {
+        "name": "Ipswich Town",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Emirates Stadium"
+    },
+    {
+      "eventId": "401879184",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "IN_PROGRESS",
+      "clock": "82'",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Brentford",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+      },
+      "awayTeam": {
+        "name": "Crystal Palace",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Gtech Community Stadium"
+    },
+    {
+      "eventId": "401879181",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "IN_PROGRESS",
+      "clock": "84'",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Liverpool",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "awayTeam": {
+        "name": "Conventry City",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Anfield"
+    },
+    {
+      "eventId": "401879179",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "IN_PROGRESS",
+      "clock": "82'",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Nottingham Forest",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+      },
+      "awayTeam": {
+        "name": "Fulham",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "The City Ground"
+    },
+    {
+      "eventId": "401879178",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "IN_PROGRESS",
+      "clock": "81'",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Sunderland",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "awayTeam": {
+        "name": "Hull City",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Stadium of Light"
+    },
+    {
+      "eventId": "401882753",
+      "sport": "Futebol",
+      "league": "2026 27 Laliga",
+      "status": "IN_PROGRESS",
+      "clock": "66'",
+      "startTime": "2027-01-02T15:15:00Z",
+      "homeTeam": {
+        "name": "Levante",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      },
+      "awayTeam": {
+        "name": "Valencia",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Estadi Ciutat de València"
+    },
+    {
+      "eventId": "401876367",
+      "sport": "Futebol",
+      "league": "2026 27 Ligue 1",
+      "status": "IN_PROGRESS",
+      "clock": "40'",
+      "startTime": "2027-01-02T16:00:00Z",
+      "homeTeam": {
+        "name": "Brest",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
+      },
+      "awayTeam": {
+        "name": "Marseille",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Stade Francis-Le Blé"
+    }
+  ],
+  "upcomingToday": [
+    {
+      "eventId": "401875076",
+      "sport": "Futebol",
+      "league": "2026 27 Italian Serie A",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:00:00Z",
+      "homeTeam": {
+        "name": "AS Roma",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+      },
+      "awayTeam": {
+        "name": "Frosinone",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Olimpico"
+    },
+    {
+      "eventId": "401878729",
+      "sport": "Futebol",
+      "league": "2026 27 English Premier League",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "AFC Bournemouth",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "awayTeam": {
+        "name": "Aston Villa",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
+        "ESPN",
+        "BandSports",
+        "Xsports",
+        "OneFootball"
+      ],
+      "venue": "Vitality Stadium"
+    },
+    {
+      "eventId": "401882748",
+      "sport": "Futebol",
+      "league": "2026 27 Laliga",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T17:30:00Z",
@@ -314,10 +357,67 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
+        "CazéTV",
+        "Canal Goat",
+        "SporTV",
         "ESPN",
-        "Disney+"
+        "BandSports",
+        "Xsports",
+        "OneFootball"
       ],
       "venue": "Reale Arena"
+    },
+    {
+      "eventId": "401910241",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T18:00:00Z",
+      "homeTeam": {
+        "name": "Charlotte Hornets",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "awayTeam": {
+        "name": "Cleveland Cavaliers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      },
+      "broadcastInfo": "NBA League Pass",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Spectrum Center"
+    },
+    {
+      "eventId": "401893048",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T18:00:00Z",
+      "homeTeam": {
+        "name": "Florida Panthers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+      },
+      "awayTeam": {
+        "name": "Montreal Canadiens",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+      },
+      "broadcastInfo": "ESPN+ / Scripps Sports",
+      "suggestedChannels": [
+        "ESPN+",
+        "Scripps Sports",
+        "Disney+"
+      ],
+      "venue": "Amerant Bank Arena"
     },
     {
       "eventId": "401874986",
@@ -489,6 +589,32 @@
       "venue": "Estádio José Alvalade"
     },
     {
+      "eventId": "401893047",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T20:30:00Z",
+      "homeTeam": {
+        "name": "Detroit Red Wings",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+      },
+      "awayTeam": {
+        "name": "Edmonton Oilers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+      },
+      "broadcastInfo": "ESPN+ / DSN / ABC32",
+      "suggestedChannels": [
+        "ESPN+",
+        "DSN",
+        "ABC32",
+        "Disney+"
+      ],
+      "venue": "Little Caesars Arena"
+    },
+    {
       "eventId": "401873160",
       "sport": "Futebol americano",
       "league": "NFL",
@@ -516,6 +642,359 @@
       "venue": "EverBank Stadium"
     },
     {
+      "eventId": "401910242",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T22:00:00Z",
+      "homeTeam": {
+        "name": "Denver Nuggets",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "awayTeam": {
+        "name": "New York Knicks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      },
+      "broadcastInfo": "NBA TV",
+      "suggestedChannels": [
+        "NBA TV",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Ball Arena"
+    },
+    {
+      "eventId": "401910243",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Indiana Pacers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      },
+      "awayTeam": {
+        "name": "Minnesota Timberwolves",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+      },
+      "broadcastInfo": "NBA League Pass / DAZN MIN / DAZN IND",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "DAZN MIN",
+        "DAZN IND",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Gainbridge Fieldhouse"
+    },
+    {
+      "eventId": "401910244",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "New Orleans Pelicans",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+      },
+      "awayTeam": {
+        "name": "Miami Heat",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      },
+      "broadcastInfo": "NBA League Pass / GCSEN / Pelicans.com",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "GCSEN",
+        "Pelicans.com",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Smoothie King Center"
+    },
+    {
+      "eventId": "401893049",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Tampa Bay Lightning",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+      },
+      "awayTeam": {
+        "name": "Buffalo Sabres",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+      },
+      "broadcastInfo": "ESPN+ / MSGB / The Spot - MTN",
+      "suggestedChannels": [
+        "ESPN+",
+        "MSGB",
+        "The Spot - MTN",
+        "Disney+"
+      ],
+      "venue": "Benchmark International Arena"
+    },
+    {
+      "eventId": "401893050",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Washington Capitals",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+      },
+      "awayTeam": {
+        "name": "Ottawa Senators",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+      },
+      "broadcastInfo": "ESPN+ / MNMT",
+      "suggestedChannels": [
+        "ESPN+",
+        "MNMT",
+        "Disney+"
+      ],
+      "venue": "Capital One Arena"
+    },
+    {
+      "eventId": "401893051",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Carolina Hurricanes",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+      },
+      "awayTeam": {
+        "name": "Nashville Predators",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+      },
+      "broadcastInfo": "ESPN+ / Scripps Sports / CARNHL / WRAL-TV",
+      "suggestedChannels": [
+        "ESPN+",
+        "Scripps Sports",
+        "CARNHL",
+        "WRAL-TV",
+        "Disney+"
+      ],
+      "venue": "Lenovo Center"
+    },
+    {
+      "eventId": "401893052",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Columbus Blue Jackets",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+      },
+      "awayTeam": {
+        "name": "Boston Bruins",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+      },
+      "broadcastInfo": "ESPN+ / CBJNHL / NESN",
+      "suggestedChannels": [
+        "ESPN+",
+        "CBJNHL",
+        "NESN",
+        "Disney+"
+      ],
+      "venue": "Nationwide Arena"
+    },
+    {
+      "eventId": "401893053",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Minnesota Wild",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+      },
+      "awayTeam": {
+        "name": "St. Louis Blues",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+      },
+      "broadcastInfo": "ESPN+ / Blues App / BN+ / MINNHL",
+      "suggestedChannels": [
+        "ESPN+",
+        "Blues App",
+        "BN+",
+        "MINNHL",
+        "Disney+"
+      ],
+      "venue": "Grand Casino Arena"
+    },
+    {
+      "eventId": "401893054",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "Winnipeg Jets",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+      },
+      "awayTeam": {
+        "name": "Calgary Flames",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+      },
+      "broadcastInfo": "ESPN+",
+      "suggestedChannels": [
+        "ESPN+",
+        "Disney+"
+      ],
+      "venue": "Canada Life Centre"
+    },
+    {
+      "eventId": "401893055",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:00:00Z",
+      "homeTeam": {
+        "name": "San Jose Sharks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+      },
+      "awayTeam": {
+        "name": "Toronto Maple Leafs",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+      },
+      "broadcastInfo": "ESPN+ / NBC Sports BA",
+      "suggestedChannels": [
+        "ESPN+",
+        "NBC Sports BA",
+        "Disney+"
+      ],
+      "venue": "SAP Center at San Jose"
+    },
+    {
+      "eventId": "401910245",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T00:30:00Z",
+      "homeTeam": {
+        "name": "Atlanta Hawks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "name": "Dallas Mavericks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      },
+      "broadcastInfo": "NBA TV / KFAA-TV / MavsTV",
+      "suggestedChannels": [
+        "NBA TV",
+        "KFAA-TV",
+        "MavsTV",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "State Farm Arena"
+    },
+    {
+      "eventId": "401910246",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Chicago Bulls",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+      },
+      "awayTeam": {
+        "name": "Los Angeles Lakers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "broadcastInfo": "NBA League Pass / Spectrum Sports Net / Spectrum Sports Net +",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "United Center"
+    },
+    {
+      "eventId": "401910247",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Oklahoma City Thunder",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "awayTeam": {
+        "name": "Utah Jazz",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+      },
+      "broadcastInfo": "NBA League Pass / KJZZ-TV / Jazz+ / KSBI / Thunder App",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "KJZZ-TV",
+        "Jazz+",
+        "KSBI",
+        "Thunder App",
+        "ESPN",
+        "Amazon Prime",
+        "Band"
+      ],
+      "venue": "Paycom Center"
+    },
+    {
       "eventId": "401873158",
       "sport": "Futebol americano",
       "league": "NFL",
@@ -541,9 +1020,226 @@
         "Band"
       ],
       "venue": "SoFi Stadium"
+    },
+    {
+      "eventId": "401893056",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:00:00Z",
+      "homeTeam": {
+        "name": "Dallas Stars",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+      },
+      "awayTeam": {
+        "name": "Chicago Blackhawks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+      },
+      "broadcastInfo": "ESPN+ / CHSN / Prime Video (Local)",
+      "suggestedChannels": [
+        "ESPN+",
+        "CHSN",
+        "Prime Video (Local)",
+        "Disney+"
+      ],
+      "venue": "American Airlines Center"
+    },
+    {
+      "eventId": "401910248",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T01:30:00Z",
+      "homeTeam": {
+        "name": "Golden State Warriors",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "awayTeam": {
+        "name": "Brooklyn Nets",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      },
+      "broadcastInfo": "NBA League Pass / DAZN (YES)",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "DAZN (YES)",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Chase Center"
+    },
+    {
+      "eventId": "401910249",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T02:00:00Z",
+      "homeTeam": {
+        "name": "Phoenix Suns",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+      },
+      "awayTeam": {
+        "name": "Sacramento Kings",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+      },
+      "broadcastInfo": "NBA League Pass / Suns Live / Arizona's Family 3TV",
+      "suggestedChannels": [
+        "NBA League Pass",
+        "Suns Live",
+        "Arizona's Family 3TV",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Mortgage Matchup Center"
+    },
+    {
+      "eventId": "401893057",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T02:00:00Z",
+      "homeTeam": {
+        "name": "Los Angeles Kings",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+      },
+      "awayTeam": {
+        "name": "New Jersey Devils",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+      },
+      "broadcastInfo": "ESPN+ / MSG / ABTV",
+      "suggestedChannels": [
+        "ESPN+",
+        "MSG",
+        "ABTV",
+        "Disney+"
+      ],
+      "venue": "crypto.com Arena"
     }
   ],
   "upcomingNextDays": [
+    {
+      "eventId": "401910250",
+      "sport": "Basquete",
+      "league": "NBA",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T03:00:00Z",
+      "homeTeam": {
+        "name": "Portland Trail Blazers",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "awayTeam": {
+        "name": "Boston Celtics",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "broadcastInfo": "NBA TV / KUNP 16 / BlazerVision",
+      "suggestedChannels": [
+        "NBA TV",
+        "KUNP 16",
+        "BlazerVision",
+        "ESPN",
+        "Amazon Prime",
+        "Band",
+        "Disney+"
+      ],
+      "venue": "Moda Center"
+    },
+    {
+      "eventId": "401893058",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T03:00:00Z",
+      "homeTeam": {
+        "name": "Utah Mammoth",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+      },
+      "awayTeam": {
+        "name": "Vancouver Canucks",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+      },
+      "broadcastInfo": "ESPN+ / Utah 16 / Mammoth+",
+      "suggestedChannels": [
+        "ESPN+",
+        "Utah 16",
+        "Mammoth+",
+        "Disney+"
+      ],
+      "venue": "Delta Center"
+    },
+    {
+      "eventId": "401893059",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T03:00:00Z",
+      "homeTeam": {
+        "name": "Vegas Golden Knights",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+      },
+      "awayTeam": {
+        "name": "Colorado Avalanche",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+      },
+      "broadcastInfo": "ESPN+ / Scripps Sports / Altitude Sports",
+      "suggestedChannels": [
+        "ESPN+",
+        "Scripps Sports",
+        "Altitude Sports",
+        "Disney+"
+      ],
+      "venue": "T-Mobile Arena"
+    },
+    {
+      "eventId": "401893060",
+      "sport": "Hóquei",
+      "league": "NHL",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T03:00:00Z",
+      "homeTeam": {
+        "name": "Seattle Kraken",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+      },
+      "awayTeam": {
+        "name": "New York Islanders",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+      },
+      "broadcastInfo": "ESPN+ / MSGSN / KONG / Prime Video (Local)",
+      "suggestedChannels": [
+        "ESPN+",
+        "MSGSN",
+        "KONG",
+        "Prime Video (Local)",
+        "Disney+"
+      ],
+      "venue": "Climate Pledge Arena"
+    },
     {
       "eventId": "401874793",
       "sport": "Futebol",
@@ -1712,6 +2408,248 @@
   ],
   "recentResults": [
     {
+      "eventId": "401876367",
+      "sport": "Futebol",
+      "league": "Ligue 1",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T16:00:00Z",
+      "homeTeam": {
+        "name": "Brest",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
+      },
+      "awayTeam": {
+        "name": "Marseille",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "CazéTV",
+        "ESPN"
+      ],
+      "venue": "Stade Francis-Le Blé"
+    },
+    {
+      "eventId": "401882753",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:15:00Z",
+      "homeTeam": {
+        "name": "Levante",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      },
+      "awayTeam": {
+        "name": "Valencia",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Estadi Ciutat de València"
+    },
+    {
+      "eventId": "401879185",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Arsenal",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+      },
+      "awayTeam": {
+        "name": "Ipswich Town",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Emirates Stadium"
+    },
+    {
+      "eventId": "401879184",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Brentford",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+      },
+      "awayTeam": {
+        "name": "Crystal Palace",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Gtech Community Stadium"
+    },
+    {
+      "eventId": "401879181",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Liverpool",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "awayTeam": {
+        "name": "Conventry City",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Anfield"
+    },
+    {
+      "eventId": "401879179",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Nottingham Forest",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+      },
+      "awayTeam": {
+        "name": "Fulham",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "The City Ground"
+    },
+    {
+      "eventId": "401879178",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T15:00:00Z",
+      "homeTeam": {
+        "name": "Sunderland",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "awayTeam": {
+        "name": "Hull City",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Stadium of Light"
+    },
+    {
+      "eventId": "401875014",
+      "sport": "Futebol",
+      "league": "Serie A Itália",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T14:00:00Z",
+      "homeTeam": {
+        "name": "Fiorentina",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
+      "awayTeam": {
+        "name": "Lázio",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+",
+        "CazéTV"
+      ],
+      "venue": "Stadio Artemio Franchi"
+    },
+    {
+      "eventId": "401875042",
+      "sport": "Futebol",
+      "league": "Serie A Itália",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T14:00:00Z",
+      "homeTeam": {
+        "name": "Torino",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+      },
+      "awayTeam": {
+        "name": "Venezia",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+",
+        "CazéTV"
+      ],
+      "venue": "Stadio Olimpico Grande Torino"
+    },
+    {
+      "eventId": "401882750",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "FINAL",
+      "clock": "F",
+      "startTime": "2027-01-02T13:00:00Z",
+      "homeTeam": {
+        "name": "Rayo Vallecano",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+      },
+      "awayTeam": {
+        "name": "Atlético de Madrid",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Estadio de Vallecas"
+    },
+    {
       "eventId": "401878728",
       "sport": "Futebol",
       "league": "Premier League",
@@ -1904,32 +2842,6 @@
       "venue": "Scotiabank Arena"
     },
     {
-      "eventId": "401893046",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "FINAL",
-      "clock": "FIM",
-      "startTime": "2027-01-01T23:00:00Z",
-      "homeTeam": {
-        "name": "Pittsburgh Penguins",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
-      },
-      "awayTeam": {
-        "name": "Minnesota Wild",
-        "score": "5",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
-      },
-      "broadcastInfo": "MINNHL / NHL Net",
-      "suggestedChannels": [
-        "MINNHL",
-        "NHL Net",
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "PPG Paints Arena"
-    },
-    {
       "eventId": "401910235",
       "sport": "Basquete",
       "league": "NBA",
@@ -1959,60 +2871,6 @@
       "venue": "Capital One Arena"
     },
     {
-      "eventId": "401893044",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "FINAL",
-      "clock": "FIM",
-      "startTime": "2027-01-01T21:00:00Z",
-      "homeTeam": {
-        "name": "Anaheim Ducks",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
-      },
-      "awayTeam": {
-        "name": "New Jersey Devils",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
-      },
-      "broadcastInfo": "ESPN+ / MSGSN / KCOP / Prime Video (Local) / Fox 11 Plus",
-      "suggestedChannels": [
-        "ESPN+",
-        "MSGSN",
-        "KCOP",
-        "Prime Video (Local)",
-        "Fox 11 Plus",
-        "Disney+"
-      ],
-      "venue": "Honda Center"
-    },
-    {
-      "eventId": "401893045",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "FINAL",
-      "clock": "FIM",
-      "startTime": "2027-01-01T21:00:00Z",
-      "homeTeam": {
-        "name": "San Jose Sharks",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
-      },
-      "awayTeam": {
-        "name": "Philadelphia Flyers",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
-      },
-      "broadcastInfo": "ESPN+ / NBC Sports Phil / NBC Sports BA",
-      "suggestedChannels": [
-        "ESPN+",
-        "NBC Sports Phil",
-        "NBC Sports BA",
-        "Disney+"
-      ],
-      "venue": "SAP Center at San Jose"
-    },
-    {
       "eventId": "401879182",
       "sport": "Futebol",
       "league": "Premier League",
@@ -2035,57 +2893,6 @@
         "Disney+"
       ],
       "venue": "Elland Road"
-    },
-    {
-      "eventId": "401893043",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "FINAL",
-      "clock": "FIM",
-      "startTime": "2027-01-01T20:00:00Z",
-      "homeTeam": {
-        "name": "Chicago Blackhawks",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
-      },
-      "awayTeam": {
-        "name": "Boston Bruins",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
-      },
-      "broadcastInfo": "ESPN+ / CHSN / NESN",
-      "suggestedChannels": [
-        "ESPN+",
-        "CHSN",
-        "NESN",
-        "Disney+"
-      ],
-      "venue": "United Center"
-    },
-    {
-      "eventId": "401893042",
-      "sport": "Hóquei",
-      "league": "NHL",
-      "status": "FINAL",
-      "clock": "Final/SO",
-      "startTime": "2027-01-01T19:00:00Z",
-      "homeTeam": {
-        "name": "Nashville Predators",
-        "score": "4",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
-      },
-      "awayTeam": {
-        "name": "Florida Panthers",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
-      },
-      "broadcastInfo": "ESPN+ / Scripps Sports",
-      "suggestedChannels": [
-        "ESPN+",
-        "Scripps Sports",
-        "Disney+"
-      ],
-      "venue": "Bridgestone Arena"
     }
   ],
   "liveSportsOnTv": [
@@ -2148,26 +2955,26 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798904136,
-        "e": 1798912512,
-        "t": "UFC BJJ: 12",
+        "s": 1798912514,
+        "e": 1798922180,
+        "t": "Fms Fight Music Show: FMS 9",
         "c": "sports (general)",
-        "d": "UFC BJJ 12 terá como destaque combates eletrizantes e atletas de elite da modalidade em busca da supremacia no tatame."
+        "d": "FMS 9"
       },
       "next": [
-        {
-          "s": 1798912514,
-          "e": 1798922180,
-          "t": "Fms Fight Music Show: FMS 9",
-          "c": "sports (general)",
-          "d": "FMS 9"
-        },
         {
           "s": 1798924200,
           "e": 1798931399,
           "t": "VT - Boxe: Baumgardner x Turhan",
           "c": "sports (general)",
           "d": "Boxe - Baumgardner X Turhan"
+        },
+        {
+          "s": 1798931400,
+          "e": 1798938599,
+          "t": "Bare Knuckle: 96",
+          "c": "sports (general)",
+          "d": "Bare Knuckle 96"
         }
       ]
     },
@@ -2203,23 +3010,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798905600,
-        "e": 1798912800,
-        "t": "Tênis: United Cup: Itália x Dinamarca",
+        "s": 1798912800,
+        "e": 1798920000,
+        "t": "Tênis: United Cup: EUA x Cazaquistão",
         "d": "Sinopse não disponível."
       },
       "next": [
-        {
-          "s": 1798912800,
-          "e": 1798920000,
-          "t": "Tênis: United Cup: EUA x Cazaquistão",
-          "d": "Sinopse não disponível."
-        },
         {
           "s": 1798920000,
           "e": 1798921800,
           "t": "Premier League Stories",
           "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
+        },
+        {
+          "s": 1798921800,
+          "e": 1798923600,
+          "t": "F1: The Inside Line",
+          "d": "Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o b..."
         }
       ]
     },
@@ -2228,23 +3035,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798909200,
-        "e": 1798912800,
+        "s": 1798912800,
+        "e": 1798921800,
         "t": "Oklahoma x Wisconsin - ao vivo",
         "c": "live broadcast",
         "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
         {
-          "s": 1798912800,
-          "e": 1798921800,
-          "t": "Oklahoma x Wisconsin - ao vivo",
+          "s": 1798921800,
+          "e": 1798925400,
+          "t": "Memphis x Louisiana Tech - ao vivo",
           "c": "live broadcast",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         },
         {
-          "s": 1798921800,
-          "e": 1798925400,
+          "s": 1798925400,
+          "e": 1798934400,
           "t": "Memphis x Louisiana Tech - ao vivo",
           "c": "live broadcast",
           "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
@@ -2306,23 +3113,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798903800,
-        "e": 1798912800,
-        "t": "Futebol Americano Universitário: Iowa x Notre Dame",
-        "d": "Sinopse não disponível."
+        "s": 1798912800,
+        "e": 1798921800,
+        "t": "Futebol Americano Universitário: Texas x Wake Forest",
+        "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
       },
       "next": [
-        {
-          "s": 1798912800,
-          "e": 1798921800,
-          "t": "Futebol Americano Universitário: Texas x Wake Forest",
-          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
-        },
         {
           "s": 1798921800,
           "e": 1798925400,
           "t": "Nascar Brasil: Etapa de Londrina",
           "d": "A temporada 2026 da NASCAR Brasil Series chega a mais uma etapa."
+        },
+        {
+          "s": 1798925400,
+          "e": 1798934400,
+          "t": "Futebol Americano Universitário: BYU x Geórgia",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
     },
@@ -2359,24 +3166,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798910382,
-        "e": 1798912120,
-        "t": "Campeonato Brasileiro de Futebol: Atlético-MG x Vasco",
+        "s": 1798912122,
+        "e": 1798913891,
+        "t": "Campeonato Brasileiro de Futebol: Vitória x Santos",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798912122,
-          "e": 1798913891,
-          "t": "Campeonato Brasileiro de Futebol: Vitória x Santos",
+          "s": 1798913893,
+          "e": 1798915629,
+          "t": "Campeonato Brasileiro de Futebol: Internacional x Bragantino",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798913893,
-          "e": 1798915629,
-          "t": "Campeonato Brasileiro de Futebol: Internacional x Bragantino",
+          "s": 1798915631,
+          "e": 1798917410,
+          "t": "Campeonato Brasileiro de Futebol: Mirassol x Athletico-PR",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2581,24 +3388,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798909200,
-        "e": 1798912800,
-        "t": "Giro da Rodada: Brasileirão",
+        "s": 1798912800,
+        "e": 1798914600,
+        "t": "Vitória x Atlético-MG",
         "c": "sports (general)",
-        "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
+        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798912800,
-          "e": 1798914600,
-          "t": "Vitória x Atlético-MG",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798914600,
           "e": 1798916400,
           "t": "Fluminense x Athletico-PR",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798916400,
+          "e": 1798918200,
+          "t": "Santos x Corinthians",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2609,23 +3416,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798905120,
-        "e": 1798911300,
-        "t": "Os Mercenários 2",
-        "d": "Barney Ross e os mercenários têm a missão de recuperar um cofre importante. Mas eles são surpreendidos e Toll é brutalmente assassinado. Além de buscar vingança, o grupo precisa..."
+        "s": 1798911300,
+        "e": 1798918140,
+        "t": "Risco Total",
+        "d": "Gabe é um alpinista atormentado pelo passado. Ao retornar à montanha onde tudo aconteceu se vê intimado a resgatar um grupo perdido."
       },
       "next": [
-        {
-          "s": 1798911300,
-          "e": 1798918140,
-          "t": "Risco Total",
-          "d": "Gabe é um alpinista atormentado pelo passado. Ao retornar à montanha onde tudo aconteceu se vê intimado a resgatar um grupo perdido."
-        },
         {
           "s": 1798918140,
           "e": 1798925160,
           "t": "Condenação Brutal",
           "d": "No meio da noite, faltando 6 meses para ser libertado, Leone, um prisioneiro modelo, é arrancado de sua cama, numa prisão de mínima segurança e é transferido para \"Gateway\", uma..."
+        },
+        {
+          "s": 1798925160,
+          "e": 1798933380,
+          "t": "Velozes & Furiosos 7",
+          "d": "A família de Toretto é perseguida por um assassino que busca vingar a morte do irmão. Foragidos, eles precisam resgatar um gênio da computação que é alvo da gangue."
         }
       ]
     },
@@ -2690,25 +3497,25 @@
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
       "now": {
-        "s": 1798905337,
-        "e": 1798912739,
-        "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.3",
-        "c": "water sports",
-        "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
+        "s": 1798912741,
+        "e": 1798914770,
+        "t": "1/1 MEU NOME É JOÃO CHIANCA 0",
+        "c": "sports (general)"
       },
       "next": [
-        {
-          "s": 1798912741,
-          "e": 1798914770,
-          "t": "1/1 MEU NOME É JOÃO CHIANCA 0",
-          "c": "sports (general)"
-        },
         {
           "s": 1798914772,
           "e": 1798917345,
           "t": "Sessão sportv: AMAZING RIDERS",
           "c": "sports (general)",
           "d": "O superatleta Caio Afeto realiza pela 1a vez o salto de base jump do topo da Cachoeira do Eldorado na Amazônia, a maior queda d’água do Brasil, com mais de 350 metros."
+        },
+        {
+          "s": 1798917346,
+          "e": 1798926507,
+          "t": "NFL: Washington Commanders x Minnesota Vikings",
+          "c": "sports (general)",
+          "d": "Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na..."
         }
       ]
     },
@@ -2780,23 +3587,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798908420,
-        "e": 1798911300,
-        "t": "Major Crimes",
-        "d": "Quatro pessoas ricas são deixadas à beira da morte na porta da emergência de um hospital."
+        "s": 1798911300,
+        "e": 1798914240,
+        "t": "Pagan Peak",
+        "d": "Um cadáver congelado aparece nos Alpes, na fronteira entra a Alemanha e a Áustria e os complexos elementos do crime levam dois investigadores a suspeitar que o assassinato é ape..."
       },
       "next": [
-        {
-          "s": 1798911300,
-          "e": 1798914240,
-          "t": "Pagan Peak",
-          "d": "Um cadáver congelado aparece nos Alpes, na fronteira entra a Alemanha e a Áustria e os complexos elementos do crime levam dois investigadores a suspeitar que o assassinato é ape..."
-        },
         {
           "s": 1798914240,
           "e": 1798917540,
           "t": "Pagan Peak",
           "d": "Novas vítimas são encontradas no alto da montanha e os investigadores percebem que estão lidando com um assassino inteligente e sanguinário."
+        },
+        {
+          "s": 1798917540,
+          "e": 1798921020,
+          "t": "Pagan Peak",
+          "d": "Com o retrato falado do suspeito a investigação encontra seu rumo, mas todo o progresso não impede que haja outra vítima."
         }
       ]
     },
@@ -2861,22 +3668,22 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798904700,
-        "e": 1798912800,
-        "t": "Brest x Olympique de Marselha - Campeonato Francês : Brest x Olympique de Marselha",
-        "d": "Todas as emoções da principal competição masculina de futebol entre clubes da França: a Ligue 1."
+        "s": 1798912800,
+        "e": 1798919100,
+        "t": "Al Nassr x Al Hilal - Campeonato Saudita de Futebol : Al Nassr x Al Hilal",
+        "d": "Todas as emoções da principal competição de futebol masculino profissional da Arábia Saudita."
       },
       "next": [
-        {
-          "s": 1798912800,
-          "e": 1798919100,
-          "t": "Al Nassr x Al Hilal - Campeonato Saudita de Futebol : Al Nassr x Al Hilal",
-          "d": "Todas as emoções da principal competição de futebol masculino profissional da Arábia Saudita."
-        },
         {
           "s": 1798919100,
           "e": 1798927200,
           "t": "Monaco x Nice - Campeonato Francês : Monaco x Nice",
+          "d": "Todas as emoções da principal competição masculina de futebol entre clubes da França: a Ligue 1."
+        },
+        {
+          "s": 1798927200,
+          "e": 1798933500,
+          "t": "Brest x Olympique de Marselha - Campeonato Francês : Brest x Olympique de Marselha",
           "d": "Todas as emoções da principal competição masculina de futebol entre clubes da França: a Ligue 1."
         }
       ]
