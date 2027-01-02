@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798905918,
+  "updatedAt": 1798908013,
   "publicMetadataOnly": true,
   "liveNow": [
     {
@@ -7,11 +7,11 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+2'",
+      "clock": "70'",
       "startTime": "2027-01-02T15:00:00Z",
       "homeTeam": {
         "name": "Arsenal",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
       },
       "awayTeam": {
@@ -31,11 +31,11 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+3'",
+      "clock": "70'",
       "startTime": "2027-01-02T15:00:00Z",
       "homeTeam": {
         "name": "Brentford",
-        "score": "1",
+        "score": "3",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
       },
       "awayTeam": {
@@ -55,11 +55,11 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+2'",
+      "clock": "72'",
       "startTime": "2027-01-02T15:00:00Z",
       "homeTeam": {
         "name": "Liverpool",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
       },
       "awayTeam": {
@@ -79,7 +79,7 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+2'",
+      "clock": "70'",
       "startTime": "2027-01-02T15:00:00Z",
       "homeTeam": {
         "name": "Nottingham Forest",
@@ -103,7 +103,7 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+1'",
+      "clock": "68'",
       "startTime": "2027-01-02T15:00:00Z",
       "homeTeam": {
         "name": "Sunderland",
@@ -112,7 +112,7 @@
       },
       "awayTeam": {
         "name": "Hull City",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "broadcastInfo": "",
@@ -127,7 +127,7 @@
       "sport": "Futebol",
       "league": "La Liga",
       "status": "IN_PROGRESS",
-      "clock": "42'",
+      "clock": "54'",
       "startTime": "2027-01-02T15:15:00Z",
       "homeTeam": {
         "name": "Levante",
@@ -147,100 +147,11 @@
       "venue": "Estadi Ciutat de València"
     },
     {
-      "eventId": "401875014",
-      "sport": "Futebol",
-      "league": "2026 27 Italian Serie A",
-      "status": "IN_PROGRESS",
-      "clock": "49'",
-      "startTime": "2027-01-02T14:00:00Z",
-      "homeTeam": {
-        "name": "Fiorentina",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
-      },
-      "awayTeam": {
-        "name": "Lázio",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Stadio Artemio Franchi"
-    },
-    {
-      "eventId": "401875042",
-      "sport": "Futebol",
-      "league": "2026 27 Italian Serie A",
-      "status": "IN_PROGRESS",
-      "clock": "50'",
-      "startTime": "2027-01-02T14:00:00Z",
-      "homeTeam": {
-        "name": "Torino",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-      },
-      "awayTeam": {
-        "name": "Venezia",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Stadio Olimpico Grande Torino"
-    }
-  ],
-  "upcomingToday": [
-    {
-      "eventId": "401882753",
-      "sport": "Futebol",
-      "league": "2026 27 Laliga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T15:15:00Z",
-      "homeTeam": {
-        "name": "Levante",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-      },
-      "awayTeam": {
-        "name": "Valencia",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Estadi Ciutat de València"
-    },
-    {
       "eventId": "401876367",
       "sport": "Futebol",
       "league": "Ligue 1",
-      "status": "SCHEDULED",
-      "clock": "",
+      "status": "IN_PROGRESS",
+      "clock": "28'",
       "startTime": "2027-01-02T16:00:00Z",
       "homeTeam": {
         "name": "Brest",
@@ -258,7 +169,9 @@
         "ESPN"
       ],
       "venue": "Stade Francis-Le Blé"
-    },
+    }
+  ],
+  "upcomingToday": [
     {
       "eventId": "401875076",
       "sport": "Futebol",
@@ -2181,24 +2094,24 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798905600,
-        "e": 1798906500,
-        "t": "Oléé",
-        "d": "Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte."
+        "s": 1798906500,
+        "e": 1798914600,
+        "t": "Al-Qadsiah x Al-Khaleej - ao vivo",
+        "c": "live broadcast",
+        "d": "Torneio da principal liga de futebol profissional da Arábia Saudita."
       },
       "next": [
-        {
-          "s": 1798906500,
-          "e": 1798914600,
-          "t": "Al-Qadsiah x Al-Khaleej - ao vivo",
-          "c": "live broadcast",
-          "d": "Torneio da principal liga de futebol profissional da Arábia Saudita."
-        },
         {
           "s": 1798914600,
           "e": 1798918200,
           "t": "Supermotor",
           "d": "O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores."
+        },
+        {
+          "s": 1798918200,
+          "e": 1798919100,
+          "t": "Vila Bandsports",
+          "d": "Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os..."
         }
       ]
     },
@@ -2207,26 +2120,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798903200,
-        "e": 1798906800,
-        "t": "Stade Brestoi x Marseille",
+        "s": 1798906800,
+        "e": 1798909200,
+        "t": "Roma x Frosinone",
         "c": "SPORTS",
-        "d": "⏱ 60 mins | 🎭 Futebol, Ligue 1 Ligue 1 · Rodada 15 · Stade Francis-Le Ble 📺 HD"
+        "d": "⏱ 40 mins | 🎭 Futebol, Italian Serie A, Esporte Italian Serie A 📺 HD"
       },
       "next": [
-        {
-          "s": 1798906800,
-          "e": 1798909200,
-          "t": "Roma x Frosinone",
-          "c": "SPORTS",
-          "d": "⏱ 40 mins | 🎭 Futebol, Italian Serie A, Esporte Italian Serie A 📺 HD"
-        },
         {
           "s": 1798909200,
           "e": 1798916400,
           "t": "Real Sociedad x Osasuna",
           "c": "SPORTS",
           "d": "⏱ 120 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Reale Arena 📺 HD"
+        },
+        {
+          "s": 1798916400,
+          "e": 1798917600,
+          "t": "Espanyol x Barcelona",
+          "c": "SPORTS",
+          "d": "⏱ 20 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · RCDE Stadium 📺 HD"
         }
       ]
     },
@@ -2447,24 +2360,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798905099,
-        "e": 1798906846,
-        "t": "Campeonato Brasileiro de Futebol: São Paulo x Remo",
+        "s": 1798906848,
+        "e": 1798908609,
+        "t": "Campeonato Brasileiro de Futebol: Fluminense x Cruzeiro",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798906848,
-          "e": 1798908609,
-          "t": "Campeonato Brasileiro de Futebol: Fluminense x Cruzeiro",
+          "s": 1798908612,
+          "e": 1798910380,
+          "t": "Campeonato Brasileiro de Futebol: Coritiba x Flamengo",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798908612,
-          "e": 1798910380,
-          "t": "Campeonato Brasileiro de Futebol: Coritiba x Flamengo",
+          "s": 1798910382,
+          "e": 1798912120,
+          "t": "Campeonato Brasileiro de Futebol: Atlético-MG x Vasco",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2669,26 +2582,26 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798905600,
-        "e": 1798907400,
-        "t": "Grêmio x Bragantino",
+        "s": 1798907400,
+        "e": 1798909200,
+        "t": "Athletico-PR x Botafogo",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798907400,
-          "e": 1798909200,
-          "t": "Athletico-PR x Botafogo",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798909200,
           "e": 1798912800,
           "t": "Giro da Rodada: Brasileirão",
           "c": "sports (general)",
           "d": "Assista agora o Giro da Rodada com os destaques dos Campeonatos de Futebol."
+        },
+        {
+          "s": 1798912800,
+          "e": 1798914600,
+          "t": "Vitória x Atlético-MG",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2722,26 +2635,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798905024,
-        "e": 1798906787,
-        "t": "Sessão sportv: Armando Marques",
+        "s": 1798906789,
+        "e": 1798908807,
+        "t": "Sessão sportv: Homens De Preto - José Roberto Wright: A Vaidade Tem Razão",
         "c": "sports (general)",
-        "d": "A arbitragem brasileira se divide entre antes e depois de Armando Marques. Nenhum outro árbitro apitou tantas finais de Campeonato Brasileiro quanto ele — foram 12 no total — e..."
+        "d": "José Roberto Wright apitou oito finais de Campeonato Brasileiro e quatro decisões de Copa Libertadores. Foi o árbitro brasileiro na Copa do Mundo de 1990, quando foi eleito o me..."
       },
       "next": [
-        {
-          "s": 1798906789,
-          "e": 1798908807,
-          "t": "Sessão sportv: Homens De Preto - José Roberto Wright: A Vaidade Tem Razão",
-          "c": "sports (general)",
-          "d": "José Roberto Wright apitou oito finais de Campeonato Brasileiro e quatro decisões de Copa Libertadores. Foi o árbitro brasileiro na Copa do Mundo de 1990, quando foi eleito o me..."
-        },
         {
           "s": 1798908809,
           "e": 1798910433,
           "t": "Sessão sportv: Homens De Preto",
           "c": "sports (general)",
           "d": "A Copa do Mundo de 1986, no México, entrou para a história como a Copa de Maradona, mas também foi a Copa de Romualdo Arppi Filho, o segundo brasileiro a apitar uma decisão de M..."
+        },
+        {
+          "s": 1798910437,
+          "e": 1798914827,
+          "t": "Sessão sportv: 1995: No Tempo Dos Bad Boys 1",
+          "c": "sports (general)",
+          "d": "No agitado ano de 1995, o clube mais popular do país pôs em prática um plano tão ousado quanto caótico para celebrar seu centenário. Sem caixa e soterrado em dívidas, o Flamengo..."
         }
       ]
     },
@@ -2818,23 +2731,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798904940,
-        "e": 1798906380,
+        "s": 1798907820,
+        "e": 1798909260,
         "t": "Todo Mundo Odeia o Chris",
-        "d": "Chris percebe que ajudar no trabalho de casa do adorado running back do time da escola e dos seus amigos permite que ele fique junto com o pessoal legal do colégio."
+        "d": "Chris escapa para ir ao cinema com seus amigos e testemunha um tiroteio fora do local."
       },
       "next": [
         {
-          "s": 1798906380,
-          "e": 1798907820,
+          "s": 1798909260,
+          "e": 1798910700,
           "t": "Todo Mundo Odeia o Chris",
-          "d": "Stacy, a nova namorada atrevida de Doc, torna a vida de Chris um verdadeiro inferno, então ele decide que é apenas uma questão de tempo acabar com a relação do casal feliz."
+          "d": "Chris está apenas começando a se encaixar em sua nova escola quando Kelly, a garota mais desajeitada do ensino médio, a quem todo mundo chama de \"Big Bird\", o convida para sair."
         },
         {
-          "s": 1798907820,
-          "e": 1798909260,
-          "t": "Todo Mundo Odeia o Chris",
-          "d": "Chris escapa para ir ao cinema com seus amigos e testemunha um tiroteio fora do local."
+          "s": 1798910700,
+          "e": 1798916700,
+          "t": "Como Treinar o Seu Dragão 2",
+          "d": "Sequência da épica aventura \"Como Treinar o Seu Dragão\", a animação nos leva de volta ao fantástico mundo do heroico Soluço e seu leal dragão Banguela. A dupla inseparável deve..."
         }
       ]
     },
@@ -2843,23 +2756,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798903860,
-        "e": 1798907040,
+        "s": 1798907040,
+        "e": 1798910220,
         "t": "Os Dez Mandamentos",
-        "d": "A batalha entre amalequitas e hebreus continua."
+        "d": "Arão grita, desesperado com a morte de Eliseba. Nadabe, Abiú, Eleazar, Itamar e Oseias se olham apavorados."
       },
       "next": [
-        {
-          "s": 1798907040,
-          "e": 1798910220,
-          "t": "Os Dez Mandamentos",
-          "d": "Arão grita, desesperado com a morte de Eliseba. Nadabe, Abiú, Eleazar, Itamar e Oseias se olham apavorados."
-        },
         {
           "s": 1798910220,
           "e": 1798913400,
           "t": "Os Dez Mandamentos",
           "d": "Moisés fica surpreso com o aviso de Aoliabe e emocionado sai ao encontro de sua família. Ansiosa para conhecer a nora e os netos, Joquebede decide ir atrás de Moisés."
+        },
+        {
+          "s": 1798913400,
+          "e": 1798916220,
+          "t": "Reis",
+          "d": "Davi compõe uma nova música, deixando Mical e Merabe encantadas. Saul diz que Davi agora é seu pajem de armas. Avó de Nabal desaprova seu relacionamento com Abigail. Abigail, ir..."
         }
       ]
     },
@@ -2893,26 +2806,26 @@
       "key": "ufc",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Ufc.br.webp",
       "now": {
-        "s": 1798904465,
-        "e": 1798906883,
-        "t": "Conexão UFC: Paddy Pimblet, Wang Cong, Tommy McMillen e Mackenzie Dern",
+        "s": 1798906883,
+        "e": 1798908384,
+        "t": "Conexão UFC: Maurício Ruffy, Gable Stevenson, Joshua Van e Alexandre Pantoja",
         "c": "SPORTS",
-        "d": "⏱ 40 mins | 🎭 Esporte, Luta Paddy inspira Liverpool; Wang Cong lembra o caminho ao UFC; McMillen revive a estreia; Dern joga pôquer 📺 HD"
+        "d": "⏱ 25 mins | 🎭 Esporte, Luta Ruffy muda de vida; Gable estreia; Joshua Van ensina MMA a Mike Ford da NFL; Pantoja revive o título do UFC 📺 HD"
       },
       "next": [
-        {
-          "s": 1798906883,
-          "e": 1798908384,
-          "t": "Conexão UFC: Maurício Ruffy, Gable Stevenson, Joshua Van e Alexandre Pantoja",
-          "c": "SPORTS",
-          "d": "⏱ 25 mins | 🎭 Esporte, Luta Ruffy muda de vida; Gable estreia; Joshua Van ensina MMA a Mike Ford da NFL; Pantoja revive o título do UFC 📺 HD"
-        },
         {
           "s": 1798908384,
           "e": 1798910256,
           "t": "Conexão UFC: Alexander Volkanovski, Payton Talbott, Marcos Parrumpa e mais",
           "c": "DRAMA",
           "d": "⏱ 31 mins | 🎭 Esporte, Séries Volkanovski treina com Zumbi Coreano; Talbott revive estreia no UFC; Parrumpa revela sua filosofia e mais"
+        },
+        {
+          "s": 1798910256,
+          "e": 1798913862,
+          "t": "Nunes x Aldana",
+          "c": "DRAMA",
+          "d": "⏱ 60 mins | 🎭 Esporte, Séries No UFC 289, a maior lutadora de todos os tempos, Amanda Nunes, retorna ao octógono contra Irene Aldana"
         }
       ]
     },
@@ -2921,26 +2834,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798905300,
-        "e": 1798908000,
-        "t": "O Caminho Estreito para os Confins do Norte",
+        "s": 1798908000,
+        "e": 1798914000,
+        "t": "Meu Malvado Favorito 4",
         "c": "sports (general)",
-        "d": "Dorrigo retorna da guerra e tenta seguir com sua vida sem Amy e muitos de seus amigos que ele perdeu para o campo de prisioneiros de guerra."
+        "d": "Gru, Lucy e suas meninas dão as boas-vindas a Gru Jr., que está determinado a atormentar seu pai, enquanto um novo inimigo aparece e força a família a fugir."
       },
       "next": [
-        {
-          "s": 1798908000,
-          "e": 1798914000,
-          "t": "Meu Malvado Favorito 4",
-          "c": "sports (general)",
-          "d": "Gru, Lucy e suas meninas dão as boas-vindas a Gru Jr., que está determinado a atormentar seu pai, enquanto um novo inimigo aparece e força a família a fugir."
-        },
         {
           "s": 1798914000,
           "e": 1798919100,
           "t": "Minions 2: A Origem de Gru",
           "c": "sports (general)",
           "d": "Em 1976, Gru fracassa ao tentar entrar para um grupo de supervilões e rouba uma pedra preciosa para eles. Em apuros, ele conta com seus fiéis minions para ajudá-lo."
+        },
+        {
+          "s": 1798919100,
+          "e": 1798923600,
+          "t": "Saturday Night Live: Druski / The Strokes",
+          "c": "sports (general)",
+          "d": "Druski apresenta o Saturday Night Live. A banda convidada é The Strokes."
         }
       ]
     },
