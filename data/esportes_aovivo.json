@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798897571,
+  "updatedAt": 1798900612,
   "publicMetadataOnly": true,
   "liveNow": [
     {
@@ -7,16 +7,16 @@
       "sport": "Futebol",
       "league": "Premier League",
       "status": "IN_PROGRESS",
-      "clock": "45'+2'",
+      "clock": "58'",
       "startTime": "2027-01-02T12:30:00Z",
       "homeTeam": {
         "name": "Brighton & Hove Albion",
-        "score": "1",
+        "score": "2",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
       },
       "awayTeam": {
         "name": "Manchester United",
-        "score": "0",
+        "score": "2",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
       },
       "broadcastInfo": "",
@@ -31,7 +31,7 @@
       "sport": "Futebol",
       "league": "La Liga",
       "status": "IN_PROGRESS",
-      "clock": "31'",
+      "clock": "45'+1'",
       "startTime": "2027-01-02T13:00:00Z",
       "homeTeam": {
         "name": "Rayo Vallecano",
@@ -618,6 +618,30 @@
       "venue": "Estadio de la Cerámica"
     },
     {
+      "eventId": "401879183",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-03T14:00:00Z",
+      "homeTeam": {
+        "name": "Chelsea",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "awayTeam": {
+        "name": "Newcastle United",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Stamford Bridge"
+    },
+    {
       "eventId": "401874830",
       "sport": "Futebol",
       "league": "Serie A Itália",
@@ -666,30 +690,6 @@
         "CazéTV"
       ],
       "venue": "Stadio Friuli"
-    },
-    {
-      "eventId": "401879183",
-      "sport": "Futebol",
-      "league": "Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-03T14:00:00Z",
-      "homeTeam": {
-        "name": "Chelsea",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-      },
-      "awayTeam": {
-        "name": "Newcastle United",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "Stamford Bridge"
     },
     {
       "eventId": "401876366",
@@ -2119,26 +2119,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798893000,
-        "e": 1798898400,
-        "t": "Rayo Vallecano x Atletico Madrid",
+        "s": 1798898400,
+        "e": 1798901100,
+        "t": "Arsenal x Ipswich Town",
         "c": "SPORTS",
-        "d": "⏱ 90 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Estadio de Vallecas 📺 HD"
+        "d": "⏱ 45 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 19 · Emirates Stadium 📺 HD"
       },
       "next": [
-        {
-          "s": 1798898400,
-          "e": 1798901100,
-          "t": "Arsenal x Ipswich Town",
-          "c": "SPORTS",
-          "d": "⏱ 45 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 19 · Emirates Stadium 📺 HD"
-        },
         {
           "s": 1798901100,
           "e": 1798903200,
           "t": "Levante x Valencia",
           "c": "SPORTS",
           "d": "⏱ 35 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Ciudad de Valencia 📺 HD"
+        },
+        {
+          "s": 1798903200,
+          "e": 1798906800,
+          "t": "Stade Brestoi x Marseille",
+          "c": "SPORTS",
+          "d": "⏱ 60 mins | 🎭 Futebol, Ligue 1 Ligue 1 · Rodada 15 · Stade Francis-Le Ble 📺 HD"
         }
       ]
     },
@@ -2147,23 +2147,23 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798897200,
-        "e": 1798906199,
+        "s": 1798895247,
+        "e": 1798904133,
         "t": "Bare Knuckle: 97",
         "c": "sports (general)",
         "d": "Evento que reúne atletas em disputas de boxe sem luvas. A competição combina técnica, estratégia e intensidade, proporcionando ao público uma experiência dinâmica e marcada por..."
       },
       "next": [
         {
-          "s": 1798906200,
-          "e": 1798914599,
+          "s": 1798904136,
+          "e": 1798912512,
           "t": "UFC BJJ: 12",
           "c": "sports (general)",
           "d": "UFC BJJ 12 terá como destaque combates eletrizantes e atletas de elite da modalidade em busca da supremacia no tatame."
         },
         {
-          "s": 1798914600,
-          "e": 1798924199,
+          "s": 1798912514,
+          "e": 1798922180,
           "t": "Fms Fight Music Show: FMS 9",
           "c": "sports (general)",
           "d": "FMS 9"
@@ -2175,26 +2175,26 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798892400,
-        "e": 1798900200,
-        "t": "Brighton & Hove Albion x Manchester United - ao vivo",
+        "s": 1798900200,
+        "e": 1798901400,
+        "t": "Sportscenter Abre o Jogo - ao vivo",
         "c": "live broadcast",
-        "d": "Brighton & Hove Albion e Manchester United jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Falmer Stadium."
+        "d": "Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir."
       },
       "next": [
-        {
-          "s": 1798900200,
-          "e": 1798901400,
-          "t": "Sportscenter Abre o Jogo - ao vivo",
-          "c": "live broadcast",
-          "d": "Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir."
-        },
         {
           "s": 1798901400,
           "e": 1798909200,
           "t": "Liverpool x Coventry City - ao vivo",
           "c": "live broadcast",
           "d": "Liverpool e Coventry City jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Anfield, em Merseyside, Inglaterra."
+        },
+        {
+          "s": 1798909200,
+          "e": 1798910400,
+          "t": "Sportscenter Abre o Jogo - ao vivo",
+          "c": "live broadcast",
+          "d": "Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir."
         }
       ]
     },
@@ -2203,23 +2203,23 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798894800,
-        "e": 1798897800,
-        "t": "Clássicos ESPN",
-        "d": "Sinopse não disponível."
+        "s": 1798897800,
+        "e": 1798905600,
+        "t": "Torino x Venezia - ao vivo",
+        "c": "live broadcast",
+        "d": "Torino e Venezia jogam pela 17ª rodada do Primeiro Turno do Campeonato Italiano."
       },
       "next": [
-        {
-          "s": 1798897800,
-          "e": 1798905600,
-          "t": "Torino x Venezia - ao vivo",
-          "c": "live broadcast",
-          "d": "Torino e Venezia jogam pela 17ª rodada do Primeiro Turno do Campeonato Italiano."
-        },
         {
           "s": 1798905600,
           "e": 1798912800,
           "t": "Tênis: United Cup: Itália x Dinamarca",
+          "d": "Sinopse não disponível."
+        },
+        {
+          "s": 1798912800,
+          "e": 1798920000,
+          "t": "Tênis: United Cup: EUA x Cazaquistão",
           "d": "Sinopse não disponível."
         }
       ]
@@ -2229,23 +2229,24 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798894800,
-        "e": 1798898400,
-        "t": "ESPN League",
-        "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
+        "s": 1798898400,
+        "e": 1798902000,
+        "t": "Resenha: Serginho Escadinha, Bicampeão Olímpico de Vôlei",
+        "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
       },
       "next": [
-        {
-          "s": 1798898400,
-          "e": 1798902000,
-          "t": "Resenha: Serginho Escadinha, Bicampeão Olímpico de Vôlei",
-          "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
-        },
         {
           "s": 1798902000,
           "e": 1798909200,
           "t": "Burnley x Sheffield United",
           "d": "Burnley e Sheffield United jogam pela 25ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Turf Moor, em Burnley, Reino Unido."
+        },
+        {
+          "s": 1798909200,
+          "e": 1798912800,
+          "t": "Oklahoma x Wisconsin - ao vivo",
+          "c": "live broadcast",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
     },
@@ -2254,23 +2255,24 @@
       "key": "espn4",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp",
       "now": {
-        "s": 1798891200,
-        "e": 1798898400,
-        "t": "Burnley x Sheffield United",
-        "d": "Burnley e Sheffield United jogam pela 25ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Turf Moor, em Burnley, Reino Unido."
+        "s": 1798899600,
+        "e": 1798901400,
+        "t": "Premier League Stories",
+        "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
       },
       "next": [
         {
-          "s": 1798898400,
-          "e": 1798899600,
-          "t": "Momento ESPN",
-          "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
+          "s": 1798901400,
+          "e": 1798909200,
+          "t": "Brentford x Crystal Palace - ao vivo",
+          "c": "live broadcast",
+          "d": "Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo."
         },
         {
-          "s": 1798899600,
-          "e": 1798901400,
-          "t": "Premier League Stories",
-          "d": "Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês."
+          "s": 1798909200,
+          "e": 1798916400,
+          "t": "Torino x Venezia",
+          "d": "Torino e Venezia jogam pela 17ª rodada do Primeiro Turno do Campeonato Italiano."
         }
       ]
     },
@@ -2304,23 +2306,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798893000,
-        "e": 1798900200,
-        "t": "Wrexham x Blackburn Rovers",
-        "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
+        "s": 1798900200,
+        "e": 1798903800,
+        "t": "Ecos da Libertadores",
+        "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
       },
       "next": [
-        {
-          "s": 1798900200,
-          "e": 1798903800,
-          "t": "Ecos da Libertadores",
-          "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
-        },
         {
           "s": 1798903800,
           "e": 1798912800,
           "t": "Futebol Americano Universitário: Iowa x Notre Dame",
           "d": "Sinopse não disponível."
+        },
+        {
+          "s": 1798912800,
+          "e": 1798921800,
+          "t": "Futebol Americano Universitário: Texas x Wake Forest",
+          "d": "As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor..."
         }
       ]
     },
@@ -2329,24 +2331,24 @@
       "key": "getv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/geTV.br.webp",
       "now": {
-        "s": 1798891200,
-        "e": 1798898399,
-        "t": "Copa Intercontinental Da FIFA 2026™: Palmeiras x Mamelodi Sundowns Fc (Afr)",
+        "s": 1798897274,
+        "e": 1798904341,
+        "t": "Copa Intercontinental Da FIFA 2026™: Palmeiras x Toluca (Mex)",
         "c": "sports (general)",
         "d": "Assista ao Campeonato Intercontinental de Clubes da FIFA no sportv! Os gigantes do futebol mundial em busca do título!"
       },
       "next": [
         {
-          "s": 1798898400,
-          "e": 1798905599,
-          "t": "Copa Intercontinental Da FIFA 2026™: Palmeiras x Toluca (Mex)",
-          "c": "sports (general)",
-          "d": "Assista ao Campeonato Intercontinental de Clubes da FIFA no sportv! Os gigantes do futebol mundial em busca do título!"
+          "s": 1798904343,
+          "e": 1798909777,
+          "t": "VT - Superliga de Vôlei Feminino: Sesi Bauru x Praia Clube",
+          "c": "team sports",
+          "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
         },
         {
-          "s": 1798905600,
-          "e": 1798912799,
-          "t": "VT - Superliga de Vôlei Feminino: Sesi Bauru x Praia Clube",
+          "s": 1798909782,
+          "e": 1798915837,
+          "t": "VT - Superliga de Vôlei Feminino: Brasília x Sesi Bauru",
           "c": "team sports",
           "d": "Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
         }
@@ -2357,24 +2359,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798896600,
-        "e": 1798898399,
-        "t": "Campeonato Brasileiro de Futebol: Atlético-MG x Corinthians",
-        "c": "sports (general)",
-        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        "s": 1798898151,
+        "e": 1798901616,
+        "t": "Retrô - Brasileirão: Internacional x Grêmio",
+        "c": "football/soccer",
+        "d": "Reveja partidas históricas do seu esporte favorito!"
       },
       "next": [
         {
-          "s": 1798898400,
-          "e": 1798901999,
-          "t": "Retrô - Brasileirão: Internacional x Grêmio",
-          "c": "football/soccer",
-          "d": "Reveja partidas históricas do seu esporte favorito!"
+          "s": 1798901619,
+          "e": 1798903357,
+          "t": "Campeonato Brasileiro de Futebol: Coritiba x Flamengo",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798902000,
-          "e": 1798903799,
-          "t": "Campeonato Brasileiro de Futebol: Coritiba x Flamengo",
+          "s": 1798903359,
+          "e": 1798905097,
+          "t": "Campeonato Brasileiro de Futebol: Chapecoense x Palmeiras",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2579,24 +2581,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798896600,
-        "e": 1798898400,
-        "t": "Flamengo x Cruzeiro",
+        "s": 1798900200,
+        "e": 1798902000,
+        "t": "Remo x Fluminense",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798898400,
-          "e": 1798900200,
-          "t": "Corinthians x Coritiba",
+          "s": 1798902000,
+          "e": 1798903800,
+          "t": "Vasco x Palmeiras",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798900200,
-          "e": 1798902000,
-          "t": "Remo x Fluminense",
+          "s": 1798903800,
+          "e": 1798905600,
+          "t": "São Paulo x Chapecoense",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2632,26 +2634,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798896600,
-        "e": 1798898399,
-        "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.1",
+        "s": 1798899519,
+        "e": 1798901088,
+        "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.3",
         "c": "sports (general)",
         "d": "No início dos anos 2000, o Palmeiras atravessou um dos períodos mais difíceis de sua história: dívidas, rebaixamentos e jejum de títulos. Para piorar, o torcedor alviverde assis..."
       },
       "next": [
         {
-          "s": 1798898400,
-          "e": 1798900199,
-          "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.2",
+          "s": 1798901090,
+          "e": 1798903039,
+          "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.4",
           "c": "sports (general)",
           "d": "No início dos anos 2000, o Palmeiras atravessou um dos períodos mais difíceis de sua história: dívidas, rebaixamentos e jejum de títulos. Para piorar, o torcedor alviverde assis..."
         },
         {
-          "s": 1798900200,
-          "e": 1798901999,
-          "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.3",
+          "s": 1798903043,
+          "e": 1798905021,
+          "t": "Sessão sportv: Homens De Preto - Arnaldo Cezar Coelho: Nasceu Pra Ser Artista",
           "c": "sports (general)",
-          "d": "No início dos anos 2000, o Palmeiras atravessou um dos períodos mais difíceis de sua história: dívidas, rebaixamentos e jejum de títulos. Para piorar, o torcedor alviverde assis..."
+          "d": "Das areias de Copacabana ao topo do futebol mundial: Arnaldo Cezar Coelho levou o nome da arbitragem brasileira ao lugar mais alto. Foi o primeiro árbitro sul-americano a apitar..."
         }
       ]
     },
@@ -2660,23 +2662,23 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798892100,
-        "e": 1798900799,
+        "s": 1798891706,
+        "e": 1798900621,
         "t": "VT - Copa Brasil de Vôlei Feminino: Minas x Praia Clube",
         "c": "team sports",
         "d": "A Copa Feminina de Vôlei está no ar, no sportv você assiste todos os detalhes desse jogão. Tá no vôlei, tá no sportv!"
       },
       "next": [
         {
-          "s": 1798900800,
-          "e": 1798907999,
+          "s": 1798900627,
+          "e": 1798909402,
           "t": "VT - Superliga de Vôlei Masculino: Minas x Sesi-Bauru",
           "c": "team sports",
           "d": "Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
         },
         {
-          "s": 1798908000,
-          "e": 1798915199,
+          "s": 1798909405,
+          "e": 1798918745,
           "t": "VT - Liga das Nações de Vôlei Feminino: Turquia x Brasil",
           "c": "team sports",
           "d": "Acompanhe aqui a trajetória das gigantes da Seleção Brasileira de Vôlei em busca do título inédito. Tá na Liga das Nações de Vôlei!"
@@ -2687,21 +2689,26 @@
       "channel": "sportv 3",
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
-      "now": null,
+      "now": {
+        "s": 1798898662,
+        "e": 1798905333,
+        "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.2",
+        "c": "water sports",
+        "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
+      },
       "next": [
         {
-          "s": 1798899000,
-          "e": 1798906199,
-          "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.2",
+          "s": 1798905337,
+          "e": 1798912739,
+          "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.3",
           "c": "water sports",
           "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
         },
         {
-          "s": 1798906200,
-          "e": 1798913399,
-          "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.3",
-          "c": "water sports",
-          "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
+          "s": 1798912741,
+          "e": 1798914770,
+          "t": "1/1 MEU NOME É JOÃO CHIANCA 0",
+          "c": "sports (general)"
         }
       ]
     },
@@ -2723,23 +2730,23 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798897200,
-        "e": 1798898880,
-        "t": "De Olho Na Liga",
-        "d": "O De Olho na Liga é um resumo do que aconteceu de mais importante na semana na Liga dos Campeões da Europa. Os bastidores dos grandes jogos, os personagens mais marcantes das pa..."
+        "s": 1798900440,
+        "e": 1798902000,
+        "t": "Um Maluco no Pedaço",
+        "d": "Quando uma velha amiga vem à cidade, Phil e Vivian precisam decidir entre a sua amizade e a lei."
       },
       "next": [
         {
-          "s": 1798898880,
-          "e": 1798900440,
+          "s": 1798902000,
+          "e": 1798903440,
           "t": "Um Maluco no Pedaço",
-          "d": "O Philip tenta consertar coisas na casa. O Will vai a um programa de jogos e precisa decidir que amigo ele levará."
+          "d": "A mãe de Will vem visitá-lo com o seu novo namorado e o Will não quer dividir a sua mãe com outro homem."
         },
         {
-          "s": 1798900440,
-          "e": 1798902000,
+          "s": 1798903440,
+          "e": 1798904940,
           "t": "Um Maluco no Pedaço",
-          "d": "Quando uma velha amiga vem à cidade, Phil e Vivian precisam decidir entre a sua amizade e a lei."
+          "d": "O Will e o Carlton conseguem um encontro com duas francesas que estão em Los Angeles. Os pais deles viajarão no fim de semana, mas quando a tia do Will aparece inesperadamente,..."
         }
       ]
     },
@@ -2773,23 +2780,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798896840,
-        "e": 1798899780,
+        "s": 1798899780,
+        "e": 1798902660,
         "t": "Major Crimes",
-        "d": "Logo após um tiroteio onde morrem dois oficiais da policia de LA, Major Crimes precisa trabalhar junto ao Deputado em Chefe Fritz Howard do Departamento de Operações Especiais p..."
+        "d": "Nova informação leva a abrir novamente uma velha investigação, forçando ao Capitão Raydor e a divisão Major Crimes a fazer uma parceria com um agente do FBI potencialmente corru..."
       },
       "next": [
-        {
-          "s": 1798899780,
-          "e": 1798902660,
-          "t": "Major Crimes",
-          "d": "Nova informação leva a abrir novamente uma velha investigação, forçando ao Capitão Raydor e a divisão Major Crimes a fazer uma parceria com um agente do FBI potencialmente corru..."
-        },
         {
           "s": 1798902660,
           "e": 1798905540,
           "t": "Major Crimes",
           "d": "Major Crimes precisa decidir se uma vítima foi assassinada ou foi um suicídio. Rusty pede ajuda a Sharon quando ela encontra finalmente o irmão de Alice Herrera."
+        },
+        {
+          "s": 1798905540,
+          "e": 1798908420,
+          "t": "Major Crimes",
+          "d": "O filho de um juiz durão é assassinado, o que leva a equipe a vasculhar os casos atuais do juiz em busca de pistas que levem ao culpado."
         }
       ]
     },
@@ -2798,26 +2805,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798896600,
-        "e": 1798899600,
+        "s": 1798899600,
+        "e": 1798902300,
         "t": "O Caminho Estreito para os Confins do Norte",
         "c": "sports (general)",
-        "d": "Testemunhamos o crescente caso de amor entre Dorrigo e Amy na década de 1940, que contrasta fortemente com seu casamento atual com sua esposa, Ella."
+        "d": "Dorrigo está sob investigação por um procedimento arriscado que realizou, colocando ainda mais pressão em seu casamento."
       },
       "next": [
-        {
-          "s": 1798899600,
-          "e": 1798902300,
-          "t": "O Caminho Estreito para os Confins do Norte",
-          "c": "sports (general)",
-          "d": "Dorrigo está sob investigação por um procedimento arriscado que realizou, colocando ainda mais pressão em seu casamento."
-        },
         {
           "s": 1798902300,
           "e": 1798905300,
           "t": "O Caminho Estreito para os Confins do Norte",
           "c": "sports (general)",
           "d": "O caso de Dorrigo e Amy deve terminar quando Dorrigo é enviado para a guerra, onde, como prisioneiro, ele testemunha um dos crimes mais horrível da vida dele."
+        },
+        {
+          "s": 1798905300,
+          "e": 1798908000,
+          "t": "O Caminho Estreito para os Confins do Norte",
+          "c": "sports (general)",
+          "d": "Dorrigo retorna da guerra e tenta seguir com sua vida sem Amy e muitos de seus amigos que ele perdeu para o campo de prisioneiros de guerra."
         }
       ]
     },
