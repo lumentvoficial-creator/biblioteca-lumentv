@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798876458,
+  "updatedAt": 1798879455,
   "publicMetadataOnly": true,
   "liveNow": [],
   "upcomingToday": [
@@ -31,7 +31,7 @@
     {
       "eventId": "401878728",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T12:30:00Z",
@@ -47,13 +47,8 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "American Express Stadium"
     },
@@ -134,7 +129,7 @@
     {
       "eventId": "401879185",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T15:00:00Z",
@@ -150,20 +145,15 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "Emirates Stadium"
     },
     {
       "eventId": "401879184",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T15:00:00Z",
@@ -179,20 +169,15 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "Gtech Community Stadium"
     },
     {
       "eventId": "401879181",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T15:00:00Z",
@@ -208,20 +193,15 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "Anfield"
     },
     {
       "eventId": "401879179",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T15:00:00Z",
@@ -237,20 +217,15 @@
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "The City Ground"
     },
     {
       "eventId": "401879178",
       "sport": "Futebol",
-      "league": "2026 27 English Premier League",
+      "league": "Premier League",
       "status": "SCHEDULED",
       "clock": "",
       "startTime": "2027-01-02T15:00:00Z",
@@ -262,17 +237,12 @@
       "awayTeam": {
         "name": "Hull City",
         "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+        "logo": ""
       },
       "broadcastInfo": "",
       "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
         "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
+        "Disney+"
       ],
       "venue": "Stadium of Light"
     },
@@ -350,6 +320,30 @@
       "venue": "Olimpico"
     },
     {
+      "eventId": "401878729",
+      "sport": "Futebol",
+      "league": "Premier League",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T17:30:00Z",
+      "homeTeam": {
+        "name": "AFC Bournemouth",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "awayTeam": {
+        "name": "Aston Villa",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "Vitality Stadium"
+    },
+    {
       "eventId": "401882748",
       "sport": "Futebol",
       "league": "La Liga",
@@ -372,35 +366,6 @@
         "Disney+"
       ],
       "venue": "Reale Arena"
-    },
-    {
-      "eventId": "401878729",
-      "sport": "Futebol",
-      "league": "2026 27 English Premier League",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T17:30:00Z",
-      "homeTeam": {
-        "name": "AFC Bournemouth",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-      },
-      "awayTeam": {
-        "name": "Aston Villa",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Vitality Stadium"
     },
     {
       "eventId": "401874986",
@@ -426,6 +391,30 @@
         "CazéTV"
       ],
       "venue": "U-Power Stadium"
+    },
+    {
+      "eventId": "401882754",
+      "sport": "Futebol",
+      "league": "La Liga",
+      "status": "SCHEDULED",
+      "clock": "",
+      "startTime": "2027-01-02T20:00:00Z",
+      "homeTeam": {
+        "name": "Espanyol",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+      },
+      "awayTeam": {
+        "name": "Barcelona",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      },
+      "broadcastInfo": "",
+      "suggestedChannels": [
+        "ESPN",
+        "Disney+"
+      ],
+      "venue": "RCDE Stadium"
     },
     {
       "eventId": "401876363",
@@ -522,30 +511,6 @@
         "ESPN"
       ],
       "venue": "Stade de l'Aube"
-    },
-    {
-      "eventId": "401882754",
-      "sport": "Futebol",
-      "league": "La Liga",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T20:00:00Z",
-      "homeTeam": {
-        "name": "Espanyol",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-      },
-      "awayTeam": {
-        "name": "Barcelona",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "ESPN",
-        "Disney+"
-      ],
-      "venue": "RCDE Stadium"
     },
     {
       "eventId": "401885340",
@@ -2128,23 +2093,23 @@
       "key": "bandsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp",
       "now": {
-        "s": 1798875000,
-        "e": 1798878600,
-        "t": "BWF Telecatch",
-        "d": "A Brazilian Wrestling Federation - BWF realiza o evento Catchmania e você acompanha aqui no BandSports."
+        "s": 1798878600,
+        "e": 1798879500,
+        "t": "Africa Eco Racing",
+        "d": "Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Sene..."
       },
       "next": [
-        {
-          "s": 1798878600,
-          "e": 1798879500,
-          "t": "Africa Eco Racing",
-          "d": "Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Sene..."
-        },
         {
           "s": 1798879500,
           "e": 1798880400,
           "t": "Africa Eco Racing",
           "d": "Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Sene..."
+        },
+        {
+          "s": 1798880400,
+          "e": 1798882200,
+          "t": "Gearing Up",
+          "d": "Tudo sobre as competições mais eletrizantes do universo dos esportes a motor."
         }
       ]
     },
@@ -2153,26 +2118,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798873850,
-        "e": 1798879200,
-        "t": "Replays e compactos",
+        "s": 1798879200,
+        "e": 1798890000,
+        "t": "LUCAS PINHEIRO BRAATHEN NA COPA DO MUNDO DE ESQUI ALPINO | ETAPA DE KRANJSKA GORA",
         "c": "SPORTS",
-        "d": "⏱ 89 mins | 🎭 Esporte Reprises, compactos e melhores momentos dos eventos transmitidos pela Cazé TV. 📺 HD"
+        "d": "⏱ 180 mins | 🎭 Futebol, Esporte ⛷️🇧🇷 **É DIA DE BRASIL NA NEVE!** Acompanhe AO VIVO E COM IMAGENS a etapa de Kranjska Gora, na Eslovênia, pela Copa do Mundo de Esqui Alpino, com..."
       },
       "next": [
-        {
-          "s": 1798879200,
-          "e": 1798890000,
-          "t": "LUCAS PINHEIRO BRAATHEN NA COPA DO MUNDO DE ESQUI ALPINO | ETAPA DE KRANJSKA GORA",
-          "c": "SPORTS",
-          "d": "⏱ 180 mins | 🎭 Futebol, Esporte ⛷️🇧🇷 **É DIA DE BRASIL NA NEVE!** Acompanhe AO VIVO E COM IMAGENS a etapa de Kranjska Gora, na Eslovênia, pela Copa do Mundo de Esqui Alpino, com..."
-        },
         {
           "s": 1798890000,
           "e": 1798893000,
           "t": "Replays e compactos",
           "c": "SPORTS",
           "d": "⏱ 50 mins | 🎭 Esporte As emoções do principal circuito internacional de esqui alpino do mundo, com etapas pelo planeta 📺 HD"
+        },
+        {
+          "s": 1798893000,
+          "e": 1798898400,
+          "t": "Rayo Vallecano x Atletico Madrid",
+          "c": "SPORTS",
+          "d": "⏱ 90 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Estadio de Vallecas 📺 HD"
         }
       ]
     },
@@ -2181,26 +2146,26 @@
       "key": "combate",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp",
       "now": {
-        "s": 1798870976,
-        "e": 1798877893,
-        "t": "VT - Boxe: Baumgardner x Turhan",
+        "s": 1798879200,
+        "e": 1798883999,
+        "t": "Grand Prix De Taekwondo: Astana, Cazaquistão",
         "c": "sports (general)",
-        "d": "Boxe - Baumgardner X Turhan"
+        "d": "Os principais nomes do taekwondo mundial entram em combate em disputas marcadas por velocidade, técnica e golpes impressionantes."
       },
       "next": [
-        {
-          "s": 1798879200,
-          "e": 1798883999,
-          "t": "Grand Prix De Taekwondo: Astana, Cazaquistão",
-          "c": "sports (general)",
-          "d": "Os principais nomes do taekwondo mundial entram em combate em disputas marcadas por velocidade, técnica e golpes impressionantes."
-        },
         {
           "s": 1798884000,
           "e": 1798890899,
           "t": "Mundial Masters De Judô: Dushanbe, Tajiquistão",
           "c": "sports (general)",
           "d": "'A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026."
+        },
+        {
+          "s": 1798890900,
+          "e": 1798897199,
+          "t": "Faixa Brasil: Ao Mundo Bambas 9",
+          "c": "sports (general)",
+          "d": "Primeiro Episódio da Volta Ao Mundo Bambas."
         }
       ]
     },
@@ -2234,21 +2199,22 @@
       "key": "espn2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp",
       "now": {
-        "s": 1798873200,
-        "e": 1798876800,
+        "s": 1798876800,
+        "e": 1798880400,
         "t": "Sportscenter",
         "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
       },
       "next": [
         {
-          "s": 1798876800,
-          "e": 1798880400,
-          "t": "Sportscenter",
-          "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
-        },
-        {
           "s": 1798880400,
           "e": 1798884000,
+          "t": "Tênis: United Cup: EUA x Cazaquistão - ao vivo",
+          "c": "live broadcast",
+          "d": "Sinopse não disponível."
+        },
+        {
+          "s": 1798884000,
+          "e": 1798894800,
           "t": "Tênis: United Cup: EUA x Cazaquistão - ao vivo",
           "c": "live broadcast",
           "d": "Sinopse não disponível."
@@ -2260,23 +2226,23 @@
       "key": "espn3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp",
       "now": {
-        "s": 1798873200,
-        "e": 1798876800,
-        "t": "Sportscenter Americano com Scott Van Pelt",
-        "d": "Comandado por Scott Van Pelt, o SC Americano traz muito carisma e bom humor com as análises e cobertura mais completa das principais ligar que rolam nos Estados Unidos."
+        "s": 1798876800,
+        "e": 1798885800,
+        "t": "Futebol Americano Universitário: Iowa x Notre Dame",
+        "d": "Sinopse não disponível."
       },
       "next": [
-        {
-          "s": 1798876800,
-          "e": 1798885800,
-          "t": "Futebol Americano Universitário: Iowa x Notre Dame",
-          "d": "Sinopse não disponível."
-        },
         {
           "s": 1798885800,
           "e": 1798887600,
           "t": "F1: The Inside Line",
           "d": "Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o b..."
+        },
+        {
+          "s": 1798887600,
+          "e": 1798889400,
+          "t": "NBA Action",
+          "d": "Notícias e destaques da liga de basquete mais importante do planeta. Os jogadores, as partidas e tudo o que você precisa saber sobre o mundo da NBA."
         }
       ]
     },
@@ -2310,23 +2276,23 @@
       "key": "espn5",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp",
       "now": {
-        "s": 1798873200,
-        "e": 1798876800,
-        "t": "NFL: New York Giants x Detroit Lions",
-        "d": "Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vin..."
+        "s": 1798876800,
+        "e": 1798884000,
+        "t": "NBB: Corinthians x União Corinthians",
+        "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
       },
       "next": [
-        {
-          "s": 1798876800,
-          "e": 1798884000,
-          "t": "NBB: Corinthians x União Corinthians",
-          "d": "O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação."
-        },
         {
           "s": 1798884000,
           "e": 1798887600,
           "t": "ESPN League",
           "d": "Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei)."
+        },
+        {
+          "s": 1798887600,
+          "e": 1798896600,
+          "t": "Futebol Americano Universitário: Iowa x Notre Dame",
+          "d": "Sinopse não disponível."
         }
       ]
     },
@@ -2388,26 +2354,26 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798876405,
-        "e": 1798878159,
-        "t": "Campeonato Brasileiro de Futebol: Vitória x Bragantino",
+        "s": 1798878161,
+        "e": 1798879894,
+        "t": "Campeonato Brasileiro de Futebol: São Paulo x Fluminense",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798878161,
-          "e": 1798879894,
-          "t": "Campeonato Brasileiro de Futebol: São Paulo x Fluminense",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798879897,
           "e": 1798882801,
           "t": "Giro da Rodada: Brasileirão 2026",
           "c": "sports (general)",
           "d": "Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol."
+        },
+        {
+          "s": 1798884000,
+          "e": 1798885799,
+          "t": "Campeonato Brasileiro de Futebol: Bahia x Coritiba",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
       ]
     },
@@ -2610,24 +2576,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798875000,
-        "e": 1798878600,
-        "t": "Palmeiras x Fluminense",
+        "s": 1798878600,
+        "e": 1798882200,
+        "t": "Santos x Vasco",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798878600,
-          "e": 1798882200,
-          "t": "Santos x Vasco",
+          "s": 1798882200,
+          "e": 1798885800,
+          "t": "Cruzeiro x Corinthians",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798882200,
-          "e": 1798885800,
-          "t": "Cruzeiro x Corinthians",
+          "s": 1798885800,
+          "e": 1798889400,
+          "t": "Remo x Internacional",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2638,21 +2604,21 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798875840,
-        "e": 1798878420,
-        "t": "C.S.I. Farewell",
-        "d": "Nele, Grissom e Willows retornam para ajudar o time CSI a resolver um caso catastrófico que paralisa toda a Las Vegas."
+        "s": 1798878420,
+        "e": 1798879860,
+        "t": "Operação Fronteira Brasil",
+        "d": "Próximo à fronteira boliviana, agentes da Polícia Rodoviária Federal prendem passageira de ônibus com malas carregadas de drogas."
       },
       "next": [
         {
-          "s": 1798878420,
-          "e": 1798879860,
-          "t": "Operação Fronteira Brasil",
-          "d": "Próximo à fronteira boliviana, agentes da Polícia Rodoviária Federal prendem passageira de ônibus com malas carregadas de drogas."
-        },
-        {
           "s": 1798879860,
           "e": 1798880400,
+          "t": "Hollywood One on One",
+          "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
+        },
+        {
+          "s": 1798880400,
+          "e": 1798881240,
           "t": "Hollywood One on One",
           "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
         }
@@ -2662,13 +2628,7 @@
       "channel": "sportv",
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
-      "now": {
-        "s": 1798875037,
-        "e": 1798878547,
-        "t": "Copa Intercontinental Da FIFA 2026™️: Psg (Fra) x Mamelodi Sundowns Fc (Afr)",
-        "c": "sports (general)",
-        "d": "Assista ao Campeonato Intercontinental de Clubes da FIFA no sportv! Os gigantes do futebol mundial em busca do título!"
-      },
+      "now": null,
       "next": [
         {
           "s": 1798879800,
@@ -2760,21 +2720,21 @@
       "key": "tnt",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp",
       "now": {
-        "s": 1798875480,
-        "e": 1798877520,
+        "s": 1798877520,
+        "e": 1798879620,
         "t": "Hollywood One on One",
         "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
       },
       "next": [
         {
-          "s": 1798877520,
-          "e": 1798879620,
+          "s": 1798879620,
+          "e": 1798880400,
           "t": "Hollywood One on One",
           "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
         },
         {
-          "s": 1798879620,
-          "e": 1798880400,
+          "s": 1798880400,
+          "e": 1798882440,
           "t": "Hollywood One on One",
           "d": "Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade."
         }
@@ -2785,23 +2745,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798875000,
-        "e": 1798877640,
-        "t": "Força de Mulher",
-        "d": "Sarp fica furioso ao descobrir o que aconteceu com seus filhos, e Bahar quer ir até a polícia. Enquanto isso, Piril precisa demonstrar sua inocência."
+        "s": 1798877640,
+        "e": 1798880400,
+        "t": "Yargi: Segredos de Família",
+        "d": "Çnar afirma que não matou ninguém, mas se recusa a responder as demais perguntas do promotor."
       },
       "next": [
-        {
-          "s": 1798877640,
-          "e": 1798880400,
-          "t": "Yargi: Segredos de Família",
-          "d": "Çnar afirma que não matou ninguém, mas se recusa a responder as demais perguntas do promotor."
-        },
         {
           "s": 1798880400,
           "e": 1798883100,
           "t": "O Canto do Pássaro",
           "d": "Seyran descobre o passado de Ferit e fica furiosa. Por outro lado, o plano de Ifakat avança, lento e implacável como uma bomba-relógio."
+        },
+        {
+          "s": 1798883100,
+          "e": 1798885980,
+          "t": "Força de Mulher",
+          "d": "Enver decide pedir desculpas a Sirin, e Piril confessa que não queria brigar com Sarp por causa das fotos, porque pensou que eram falsas."
         }
       ]
     },
@@ -2810,21 +2770,21 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798874460,
-        "e": 1798877040,
+        "s": 1798877040,
+        "e": 1798879560,
         "t": "Major Crimes",
-        "d": "Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon..."
+        "d": "A Capitã Raydor toma as rédeas da divisão de Crimes Graves para o desprazer de Provenza ao investigar um tiroteio em um estacionamento."
       },
       "next": [
         {
-          "s": 1798877040,
-          "e": 1798879560,
-          "t": "Major Crimes",
-          "d": "A Capitã Raydor toma as rédeas da divisão de Crimes Graves para o desprazer de Provenza ao investigar um tiroteio em um estacionamento."
-        },
-        {
           "s": 1798879560,
           "e": 1798880400,
+          "t": "Hollywood One on One",
+          "d": "Entrevistas com personalidades de Hollywood sobre seus novos projetos."
+        },
+        {
+          "s": 1798880400,
+          "e": 1798881360,
           "t": "Hollywood One on One",
           "d": "Entrevistas com personalidades de Hollywood sobre seus novos projetos."
         }
@@ -2848,26 +2808,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798875000,
-        "e": 1798877700,
-        "t": "Ted: Ele Quer Tudo",
+        "s": 1798877700,
+        "e": 1798880400,
+        "t": "House: Amaldiçoado",
         "c": "sports (general)",
-        "d": "À medida que o fim do ano letivo se aproxima, Ted planeja ajudar John a perder a virgindade."
+        "d": "Um garoto acredita estar amaldiçoado e apresenta sintomas parecidos com uma pneumonia. Seu pai, um dos maiores investidores do hospital, pede ajuda a House e sua equipe para dia..."
       },
       "next": [
-        {
-          "s": 1798877700,
-          "e": 1798880400,
-          "t": "House: Amaldiçoado",
-          "c": "sports (general)",
-          "d": "Um garoto acredita estar amaldiçoado e apresenta sintomas parecidos com uma pneumonia. Seu pai, um dos maiores investidores do hospital, pede ajuda a House e sua equipe para dia..."
-        },
         {
           "s": 1798880400,
           "e": 1798881600,
           "t": "Parks and Recreation: The Treaty",
           "c": "sports (general)",
           "d": "Leslie pede a Ben, Andy e April para ajudar a hospedar um Modelo das Nações Unidas na escola secundária local; Chris pede conselhos amorosos para Ann; Ron tenta encontrar um sub..."
+        },
+        {
+          "s": 1798881600,
+          "e": 1798883100,
+          "t": "Parks And Recreation: Smallest Park",
+          "c": "sports (general)",
+          "d": "Leslie usa sua nova atração turística para passar mais tempo com Ben; Ron e April incentivam Andy a continuar sua educação; Chris designa um logotipo para Tom e Jerry."
         }
       ]
     },
@@ -2876,23 +2836,23 @@
       "key": "xsports",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",
       "now": {
-        "s": 1798870500,
-        "e": 1798876800,
-        "t": "Bundesliga Clubs",
-        "d": "A história dos clubes que fazem parte da primeira divisão do futebol da Alemanha."
+        "s": 1798876800,
+        "e": 1798884000,
+        "t": "Diamond League - Décima Quinta Etapa - Bruxelas, Bélgica : Décima Quinta Etapa - Bruxelas, Bélgica",
+        "d": "Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada em diversas etapas pelo planeta."
       },
       "next": [
-        {
-          "s": 1798876800,
-          "e": 1798884000,
-          "t": "Diamond League - Décima Quinta Etapa - Bruxelas, Bélgica : Décima Quinta Etapa - Bruxelas, Bélgica",
-          "d": "Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada em diversas etapas pelo planeta."
-        },
         {
           "s": 1798884000,
           "e": 1798887600,
           "t": "Central Xsports",
           "d": "Dose diária de informação esportiva do Brasil e do mundo."
+        },
+        {
+          "s": 1798887600,
+          "e": 1798891200,
+          "t": "Vasco x Sportivo Luqueño - Copa Libertadores de Futebol de Areia : Vasco x Sportivo Luqueño",
+          "d": "Toda a disputa da principal competição de futebol de areia masculino entre clubes da América do Sul."
         }
       ]
     }
