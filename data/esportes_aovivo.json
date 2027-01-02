@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798891432,
+  "updatedAt": 1798894074,
   "publicMetadataOnly": true,
   "liveNow": [
     {
@@ -7,11 +7,11 @@
       "sport": "Futebol",
       "league": "Serie A Itália",
       "status": "IN_PROGRESS",
-      "clock": "27'",
+      "clock": "45'+2'",
       "startTime": "2027-01-02T11:30:00Z",
       "homeTeam": {
         "name": "Cagliari",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
       },
       "awayTeam": {
@@ -29,35 +29,6 @@
     }
   ],
   "upcomingToday": [
-    {
-      "eventId": "401875057",
-      "sport": "Futebol",
-      "league": "2026 27 Italian Serie A",
-      "status": "SCHEDULED",
-      "clock": "",
-      "startTime": "2027-01-02T11:30:00Z",
-      "homeTeam": {
-        "name": "Cagliari",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
-      },
-      "awayTeam": {
-        "name": "Genoa",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
-      },
-      "broadcastInfo": "",
-      "suggestedChannels": [
-        "CazéTV",
-        "Canal Goat",
-        "SporTV",
-        "ESPN",
-        "BandSports",
-        "Xsports",
-        "OneFootball"
-      ],
-      "venue": "Unipol Domus"
-    },
     {
       "eventId": "401878728",
       "sport": "Futebol",
@@ -461,7 +432,7 @@
       "awayTeam": {
         "name": "Nice",
         "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
+        "logo": ""
       },
       "broadcastInfo": "",
       "suggestedChannels": [
@@ -2148,26 +2119,26 @@
       "key": "cazetv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/CazeTV.br.webp",
       "now": {
-        "s": 1798890000,
-        "e": 1798893000,
-        "t": "Replays e compactos",
+        "s": 1798893000,
+        "e": 1798898400,
+        "t": "Rayo Vallecano x Atletico Madrid",
         "c": "SPORTS",
-        "d": "⏱ 50 mins | 🎭 Esporte As emoções do principal circuito internacional de esqui alpino do mundo, com etapas pelo planeta 📺 HD"
+        "d": "⏱ 90 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Estadio de Vallecas 📺 HD"
       },
       "next": [
-        {
-          "s": 1798893000,
-          "e": 1798898400,
-          "t": "Rayo Vallecano x Atletico Madrid",
-          "c": "SPORTS",
-          "d": "⏱ 90 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Estadio de Vallecas 📺 HD"
-        },
         {
           "s": 1798898400,
           "e": 1798901100,
           "t": "Arsenal x Ipswich Town",
           "c": "SPORTS",
           "d": "⏱ 45 mins | 🎭 Futebol, Esporte, Premier League Premier League · Rodada 19 · Emirates Stadium 📺 HD"
+        },
+        {
+          "s": 1798901100,
+          "e": 1798903200,
+          "t": "Levante x Valencia",
+          "c": "SPORTS",
+          "d": "⏱ 35 mins | 🎭 Futebol, La Liga La Liga · Rodada 18 · Ciudad de Valencia 📺 HD"
         }
       ]
     },
@@ -2204,25 +2175,26 @@
       "key": "espn",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp",
       "now": {
-        "s": 1798888800,
-        "e": 1798892400,
-        "t": "Sportscenter",
-        "d": "O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem a..."
+        "s": 1798892400,
+        "e": 1798900200,
+        "t": "Brighton & Hove Albion x Manchester United - ao vivo",
+        "c": "live broadcast",
+        "d": "Brighton & Hove Albion e Manchester United jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Falmer Stadium."
       },
       "next": [
-        {
-          "s": 1798892400,
-          "e": 1798900200,
-          "t": "Brighton & Hove Albion x Manchester United - ao vivo",
-          "c": "live broadcast",
-          "d": "Brighton & Hove Albion e Manchester United jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Falmer Stadium."
-        },
         {
           "s": 1798900200,
           "e": 1798901400,
           "t": "Sportscenter Abre o Jogo - ao vivo",
           "c": "live broadcast",
           "d": "Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir."
+        },
+        {
+          "s": 1798901400,
+          "e": 1798909200,
+          "t": "Liverpool x Coventry City - ao vivo",
+          "c": "live broadcast",
+          "d": "Liverpool e Coventry City jogam pela 19ª rodada do Primeiro Turno da Campeonato Premier League, no Anfield, em Merseyside, Inglaterra."
         }
       ]
     },
@@ -2334,23 +2306,23 @@
       "key": "espn6",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp",
       "now": {
-        "s": 1798889400,
-        "e": 1798893000,
-        "t": "Resenha: Serginho Escadinha, Bicampeão Olímpico de Vôlei",
-        "d": "Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis."
+        "s": 1798893000,
+        "e": 1798900200,
+        "t": "Wrexham x Blackburn Rovers",
+        "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
       },
       "next": [
-        {
-          "s": 1798893000,
-          "e": 1798900200,
-          "t": "Wrexham x Blackburn Rovers",
-          "d": "Wrexham e Blackburn Rovers jogam pela 24ª rodada do Segundo Turno do Campeonato Inglês 2ª Divisão, no Racecourse Ground, em Wrexham, Reino Unido."
-        },
         {
           "s": 1798900200,
           "e": 1798903800,
           "t": "Ecos da Libertadores",
           "d": "Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte."
+        },
+        {
+          "s": 1798903800,
+          "e": 1798912800,
+          "t": "Futebol Americano Universitário: Iowa x Notre Dame",
+          "d": "Sinopse não disponível."
         }
       ]
     },
@@ -2387,24 +2359,24 @@
       "key": "premiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere.br.webp",
       "now": {
-        "s": 1798891200,
-        "e": 1798892999,
-        "t": "Campeonato Brasileiro de Futebol: Fluminense x Mirassol",
+        "s": 1798893000,
+        "e": 1798894799,
+        "t": "Campeonato Brasileiro de Futebol: Internacional x Vitória",
         "c": "sports (general)",
         "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
         {
-          "s": 1798893000,
-          "e": 1798894799,
-          "t": "Campeonato Brasileiro de Futebol: Internacional x Vitória",
+          "s": 1798894800,
+          "e": 1798896599,
+          "t": "Campeonato Brasileiro de Futebol: Santos x Grêmio",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         },
         {
-          "s": 1798894800,
-          "e": 1798896599,
-          "t": "Campeonato Brasileiro de Futebol: Santos x Grêmio",
+          "s": 1798896600,
+          "e": 1798898399,
+          "t": "Campeonato Brasileiro de Futebol: Atlético-MG x Corinthians",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2609,24 +2581,24 @@
       "key": "premiereclubes",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
       "now": {
-        "s": 1798889400,
-        "e": 1798893000,
-        "t": "Santos x São Paulo",
+        "s": 1798893000,
+        "e": 1798894800,
+        "t": "Atlético-MG x Internacional",
         "c": "sports (general)",
-        "d": "Reveja partidas históricas do seu esporte favorito!"
+        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798893000,
-          "e": 1798894800,
-          "t": "Atlético-MG x Internacional",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798894800,
           "e": 1798896600,
           "t": "Bahia x Vitória",
+          "c": "sports (general)",
+          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798896600,
+          "e": 1798898400,
+          "t": "Flamengo x Cruzeiro",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
         }
@@ -2637,23 +2609,23 @@
       "key": "space",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp",
       "now": {
-        "s": 1798889280,
-        "e": 1798891980,
+        "s": 1798891980,
+        "e": 1798894680,
         "t": "C.S.I",
-        "d": "A equipe investiga quando uma adolescente é baleada e morta durante uma rave no deserto e sua amiga desaparece."
+        "d": "CSI mostra o dia-a-dia de uma equipe de investigadores forenses treinados para resolver crimes analisando minuciosamente as evidências"
       },
       "next": [
-        {
-          "s": 1798891980,
-          "e": 1798894680,
-          "t": "C.S.I",
-          "d": "CSI mostra o dia-a-dia de uma equipe de investigadores forenses treinados para resolver crimes analisando minuciosamente as evidências"
-        },
         {
           "s": 1798894680,
           "e": 1798897500,
           "t": "C.S.I",
           "d": "Grissom e sua equipe, chocados, ao saberem que Warrick foi baleado, imediatamente,iniciam a investigação do crime e terminam por descobrir um segredo chocante sobre seu colega d..."
+        },
+        {
+          "s": 1798897500,
+          "e": 1798905120,
+          "t": "Fuga Para a Vitória",
+          "d": "Comandante de um campo de prisioneiros alemão, forma um time para enfrentar equipe de Aliados e usar a vitória como propaganda nazista, sem desconfiar que seus adversários aceit..."
         }
       ]
     },
@@ -2662,26 +2634,26 @@
       "key": "sportv",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp",
       "now": {
-        "s": 1798889400,
-        "e": 1798892999,
-        "t": "VT - Copa do Brasil Feminina: Internacional x Flamengo",
-        "c": "football/soccer",
-        "d": "Acompanhe as emoções da Copa do Brasil feminina de Futebol."
+        "s": 1798893000,
+        "e": 1798894799,
+        "t": "Sessão sportv: Corinthians x Botafogo",
+        "c": "sports (general)",
+        "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
       },
       "next": [
-        {
-          "s": 1798893000,
-          "e": 1798894799,
-          "t": "Sessão sportv: Corinthians x Botafogo",
-          "c": "sports (general)",
-          "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
-        },
         {
           "s": 1798894800,
           "e": 1798896599,
           "t": "Sessão sportv: Cruzeiro x Palmeiras",
           "c": "sports (general)",
           "d": "Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!"
+        },
+        {
+          "s": 1798896600,
+          "e": 1798898399,
+          "t": "Sessão sportv: A Reinvenção Do Palmeiras Ep.1",
+          "c": "sports (general)",
+          "d": "No início dos anos 2000, o Palmeiras atravessou um dos períodos mais difíceis de sua história: dívidas, rebaixamentos e jejum de títulos. Para piorar, o torcedor alviverde assis..."
         }
       ]
     },
@@ -2690,26 +2662,26 @@
       "key": "sportv2",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp",
       "now": {
-        "s": 1798889400,
-        "e": 1798892099,
-        "t": "Sessão sportv: Sem Bloqueio",
-        "c": "sports (general)",
-        "d": "O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial."
+        "s": 1798892100,
+        "e": 1798900799,
+        "t": "VT - Copa Brasil de Vôlei Feminino: Minas x Praia Clube",
+        "c": "team sports",
+        "d": "A Copa Feminina de Vôlei está no ar, no sportv você assiste todos os detalhes desse jogão. Tá no vôlei, tá no sportv!"
       },
       "next": [
-        {
-          "s": 1798892100,
-          "e": 1798900799,
-          "t": "VT - Copa Brasil de Vôlei Feminino: Minas x Praia Clube",
-          "c": "team sports",
-          "d": "A Copa Feminina de Vôlei está no ar, no sportv você assiste todos os detalhes desse jogão. Tá no vôlei, tá no sportv!"
-        },
         {
           "s": 1798900800,
           "e": 1798907999,
           "t": "VT - Superliga de Vôlei Masculino: Minas x Sesi-Bauru",
           "c": "team sports",
           "d": "Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!"
+        },
+        {
+          "s": 1798908000,
+          "e": 1798915199,
+          "t": "VT - Liga das Nações de Vôlei Feminino: Turquia x Brasil",
+          "c": "team sports",
+          "d": "Acompanhe aqui a trajetória das gigantes da Seleção Brasileira de Vôlei em busca do título inédito. Tá na Liga das Nações de Vôlei!"
         }
       ]
     },
@@ -2717,25 +2689,19 @@
       "channel": "sportv 3",
       "key": "sportv3",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp",
-      "now": {
-        "s": 1798882200,
-        "e": 1798891796,
-        "t": "Fórmula 1: Gp México",
-        "c": "sports (general)",
-        "d": "Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!"
-      },
+      "now": null,
       "next": [
-        {
-          "s": 1798891799,
-          "e": 1798893815,
-          "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.1",
-          "c": "water sports",
-          "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
-        },
         {
           "s": 1798899000,
           "e": 1798906199,
           "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.2",
+          "c": "water sports",
+          "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
+        },
+        {
+          "s": 1798906200,
+          "e": 1798913399,
+          "t": "VT - WSL: Melhores Momentos - Etapa De Filipinas Ep.3",
           "c": "water sports",
           "d": "As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!"
         }
@@ -2784,23 +2750,23 @@
       "key": "tntnovelas",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp",
       "now": {
-        "s": 1798888860,
-        "e": 1798891740,
+        "s": 1798891740,
+        "e": 1798894620,
         "t": "Força de Mulher",
-        "d": "Hatice e Enver não entendem o motivo da felicidade de Nisan e Doruk. Enquanto isso, Enver perde a cabeça com Hatice."
+        "d": "Vezir tem um novo plano para atrair Sarp. E, por algum motivo, Bahar começa a se sentir aliviada após descobrir sobre a família de Sarp."
       },
       "next": [
-        {
-          "s": 1798891740,
-          "e": 1798894620,
-          "t": "Força de Mulher",
-          "d": "Vezir tem um novo plano para atrair Sarp. E, por algum motivo, Bahar começa a se sentir aliviada após descobrir sobre a família de Sarp."
-        },
         {
           "s": 1798894620,
           "e": 1798897500,
           "t": "Força de Mulher",
           "d": "Sarp fica furioso ao descobrir o que aconteceu com seus filhos, e Bahar quer ir até a polícia. Enquanto isso, Piril precisa demonstrar sua inocência."
+        },
+        {
+          "s": 1798897500,
+          "e": 1798900680,
+          "t": "Os Dez Mandamentos",
+          "d": "Caída ao chão, Eliseba sangra e agoniza. Nadabe, Abiú e Itamar se desesperam e partem para o ataque."
         }
       ]
     },
@@ -2809,23 +2775,23 @@
       "key": "tntseries",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp",
       "now": {
-        "s": 1798890840,
-        "e": 1798893840,
+        "s": 1798893840,
+        "e": 1798896840,
         "t": "Person of Interest",
-        "d": "Quando a máquina dá a eles o número de um capanga da máfia, cuja vida corre perigo, Reese e Finch devem decidir se vão intervir ou permitir que a balança da justiça seja equilib..."
+        "d": "Reese deve proteger uma jornalista investigativa através de meios sub-reptícios para evitar tornar-se parte de sua história."
       },
       "next": [
-        {
-          "s": 1798893840,
-          "e": 1798896840,
-          "t": "Person of Interest",
-          "d": "Reese deve proteger uma jornalista investigativa através de meios sub-reptícios para evitar tornar-se parte de sua história."
-        },
         {
           "s": 1798896840,
           "e": 1798899780,
           "t": "Major Crimes",
           "d": "Logo após um tiroteio onde morrem dois oficiais da policia de LA, Major Crimes precisa trabalhar junto ao Deputado em Chefe Fritz Howard do Departamento de Operações Especiais p..."
+        },
+        {
+          "s": 1798899780,
+          "e": 1798902660,
+          "t": "Major Crimes",
+          "d": "Nova informação leva a abrir novamente uma velha investigação, forçando ao Capitão Raydor e a divisão Major Crimes a fazer uma parceria com um agente do FBI potencialmente corru..."
         }
       ]
     },
@@ -2834,26 +2800,26 @@
       "key": "universalpremiere",
       "icon": "https://vinnyoliveira.github.io/epg-br-logos/logos/UniversalPremiere.br.webp",
       "now": {
-        "s": 1798891200,
-        "e": 1798892400,
-        "t": "Parks And Recreation: Dave Returns",
+        "s": 1798893900,
+        "e": 1798896600,
+        "t": "O Caminho Estreito para os Confins do Norte",
         "c": "sports (general)",
-        "d": "Leslie e Ben encontram o ex de Leslie enquanto solicitam um endosso do Chefe de Polícia; Andy lidera a busca de uma música tema da campanha."
+        "d": "Ao escrever um discurso para o lançamento de um livro, o renomado cirurgião e celebrado herói de guerra, Dorrigo Evans, é jogado de volta às memórias de seu tempo como prisionei..."
       },
       "next": [
         {
-          "s": 1798892400,
-          "e": 1798893900,
-          "t": "Parks And Recreation: Sweet Sixteen",
-          "c": "sports (general)",
-          "d": "Depois de perceber que todos esqueceram o aniversário de Jerry, Leslie decide dar-lhe uma festa; Tom fica chocado ao descobrir que Ann não compartilha seu gosto musical."
-        },
-        {
-          "s": 1798893900,
-          "e": 1798896600,
+          "s": 1798896600,
+          "e": 1798899600,
           "t": "O Caminho Estreito para os Confins do Norte",
           "c": "sports (general)",
-          "d": "Ao escrever um discurso para o lançamento de um livro, o renomado cirurgião e celebrado herói de guerra, Dorrigo Evans, é jogado de volta às memórias de seu tempo como prisionei..."
+          "d": "Testemunhamos o crescente caso de amor entre Dorrigo e Amy na década de 1940, que contrasta fortemente com seu casamento atual com sua esposa, Ella."
+        },
+        {
+          "s": 1798899600,
+          "e": 1798902300,
+          "t": "O Caminho Estreito para os Confins do Norte",
+          "c": "sports (general)",
+          "d": "Dorrigo está sob investigação por um procedimento arriscado que realizou, colocando ainda mais pressão em seu casamento."
         }
       ]
     },
